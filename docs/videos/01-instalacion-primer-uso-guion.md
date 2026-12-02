@@ -1,5 +1,8 @@
 # Capítulo 1 — Instalación, primer uso y activación
 
+**Capítulo:** 1 de 12
+**Título del capítulo:** Instalación, primer uso y activación
+**Título para miniatura:** Instala InventarioY y deja tu negocio listo
 **Serie:** InventarioY en 12 capítulos (Uso real, español formal)
 **Duración objetivo:** 6 min 30 s (±30 s)
 **Público:** dueño/a o encargado/a de un negocio cubano (paladar, cafetería, bodega, tienda).
@@ -15,10 +18,10 @@
 
 ### Escena 1 — Apertura (0:00–0:20)
 
-**Imagen:** logo de InventarioY sobre fondo oscuro con destello dorado; luego vista general del escritorio de Windows con el icono del instalador.
-**Texto en pantalla:** “InventarioY · Capítulo 1 · Instalación y primer uso”.
+**Imagen:** logo de InventarioY sobre fondo oscuro con destello dorado. Entra el rótulo del capítulo con animación sobria de 2 segundos; luego vista general del escritorio de Windows con el icono del instalador.
+**Texto en pantalla:** “InventarioY · Capítulo 1” y debajo, en tamaño menor, “Instalación, primer uso y activación”.
 **Narración:**
-> Bienvenidos a InventarioY, el sistema de inventario y punto de venta que funciona sin internet. En este primer capítulo vamos a instalar la aplicación, configurar el negocio y activar la licencia. Al final tendrá todo listo para comenzar a vender.
+> Bienvenidos a InventarioY, el sistema de inventario y punto de venta que funciona sin internet. Este es el capítulo uno: Instalación, primer uso y activación. Vamos a instalar la aplicación, configurar el negocio y activar la licencia. Al final tendrá todo listo para comenzar a vender.
 
 **Subtítulos:** dividir en dos líneas de máximo 42 caracteres.
 
@@ -109,19 +112,20 @@
 ## Subtítulos (base para SRT)
 
 1. Bienvenidos a InventarioY, el sistema que funciona sin internet.
-2. Hoy veremos instalación, configuración y activación.
-3. Requiere Windows 10 u 11 de 64 bits.
-4. La carpeta de entrega incluye instalador, manual y plantilla.
-5. Abra el instalador y siga el asistente.
-6. Si Windows avisa, elija “Más información” y “Ejecutar de todas formas”.
-7. Escriba el nombre del negocio.
-8. Cree un PIN de cuatro dígitos y confírmelo.
-9. Guarde ese PIN en un lugar seguro.
-10. Inicie sesión con el PIN.
-11. La prueba gratuita dura siete días.
-12. Active la licencia con la clave de su vendedor.
-13. Haga un respaldo antes de cargar datos reales.
-14. En el próximo capítulo veremos el inventario.
+2. Capítulo 1: instalación, primer uso y activación.
+3. Vamos a instalar, configurar y activar la licencia.
+4. Requiere Windows 10 u 11 de 64 bits.
+5. La carpeta de entrega incluye instalador, manual y plantilla.
+6. Abra el instalador y siga el asistente.
+7. Si Windows avisa, elija “Más información” y “Ejecutar de todas formas”.
+8. Escriba el nombre del negocio.
+9. Cree un PIN de cuatro dígitos y confírmelo.
+10. Guarde ese PIN en un lugar seguro.
+11. Inicie sesión con el PIN.
+12. La prueba gratuita dura siete días.
+13. Active la licencia con la clave de su vendedor.
+14. Haga un respaldo antes de cargar datos reales.
+15. En el próximo capítulo veremos el inventario.
 
 ---
 
