@@ -128,6 +128,12 @@ export default function PinModal({ isOpen, moduleName, onSuccess, onCancel, isIn
                 setPin(value);
                 setError('');
               }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && pin.length >= 4 && !isVerifying && !blocked) {
+                  e.preventDefault();
+                  handleVerify();
+                }
+              }}
               placeholder="0000"
               aria-label="Ingrese su PIN de al menos 4 dígitos"
               className="h-12 text-center text-2xl font-mono tracking-[0.5em] pr-12"

@@ -26,6 +26,12 @@ export default function MovementsView() {
   const setEndDate = (v: string) => setFilters({ endDate: v });
   const setCurrentPage = (v: number | ((p: number) => number)) => setFilters(prev => ({ ...prev, currentPage: typeof v === 'function' ? v(prev.currentPage) : v }));
   const itemsPerPage = 15;
+  // Snapshot estable: evita que el balance parpadee mientras llegan lotes de movimientos.
+  const [stableMovements, setStableMovements] = useState(movements);
+  useEffect(() => {
+    const id = setTimeout(() => setStableMovements(movements), 300);
+    return () => clearTimeout(id);
+  }, [movements]);
 
   const getProductName = (id: string) => products.find(p => p.id === id)?.name || 'Producto Eliminado';
 
@@ -87,7 +93,7 @@ export default function MovementsView() {
     // esos no descontaron el almacén (la SALIDA original a tránsito ya lo hizo),
     // por lo que no deben descontar el balance del "Disponible".
     // Las ENTRADAS/AJUSTES sin warehouse_id (stock inicial legacy) sí se conservan.
-    const allDesc = [...movements]
+    const allDesc = [...stableMovements]
       .filter(m => !(m.type === 'SALIDA' || m.type === 'MERMA') || (m as any).warehouse_id)
       .sort((a, b) => {
         const dateDiff = new Date(b.date).getTime() - new Date(a.date).getTime();
@@ -111,7 +117,7 @@ export default function MovementsView() {
 
     // Paso 3: Revertir para mostrar más reciente primero
     return withBalance.reverse();
-  }, [movements, searchTerm, typeFilter, startDate, endDate, products, currentWarehouseId]);
+  }, [stableMovements, searchTerm, typeFilter, startDate, endDate, products, currentWarehouseId]);
 
   useEffect(() => {
     setCurrentPage(1);

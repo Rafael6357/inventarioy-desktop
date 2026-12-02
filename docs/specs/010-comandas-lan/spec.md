@@ -20,7 +20,7 @@ y cerrar la comanda al cobrar (el stock se descuenta al cobrar).
 - R1: Crear/eliminar mesas (nombre y zona).
 - R2: Enviar la comanda desde Ventas; si la mesa ya tiene comanda abierta se
   agregan ítems a la misma.
-- R3: Pantalla `/dashboard/kitchen` con polling cada 5 s y avance de estados.
+- R3: Pantalla `/dashboard/cocina` con polling cada 5 s y avance de estados.
 - R4: El cobro cierra la comanda (`delivered`, `sale_id`) y descuenta stock.
 - R5: Módulo `kitchen`; rol personalizado “Cocina” solo ve la pantalla.
 - R6: El envío a cocina no mueve stock.

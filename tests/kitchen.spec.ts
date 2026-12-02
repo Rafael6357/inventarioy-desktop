@@ -229,7 +229,7 @@ test('UI: la pantalla de Cocina muestra la comanda y avanza el estado', async ({
   });
 
   await loginUi(page, '1234');
-  await page.goto(APP_URL + '/dashboard/kitchen', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.goto(APP_URL + '/dashboard/cocina', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForTimeout(2500);
   await dismissPinModal(page);
 
@@ -335,7 +335,7 @@ test('un rol personalizado de Cocina puede operar la pantalla y no vender', asyn
 
   // UI: la pantalla de Cocina abre con su PIN.
   await loginUi(page, '9182');
-  await page.goto(APP_URL + '/dashboard/kitchen', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.goto(APP_URL + '/dashboard/cocina', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForTimeout(2500);
   await dismissPinModal(page, '9182');
   await expect(page.getByRole('heading', { name: 'Cocina' })).toBeVisible({ timeout: 15000 });
@@ -396,6 +396,43 @@ test('UI: agregar ítems a una comanda ya enviada', async ({ page, request }) =>
     return items.length;
   }, { timeout: 15000 }).toBe(2);
 });
+test('UI: cargar comanda y reenviar no duplica los ítems', async ({ page, request }) => {
+  const tableName = `Mesa Dup ${suffix}`;
+  const tableId = await seedTable(request, tableName);
+  const productA = await seedSimpleProduct(request, `Comanda Dup ${suffix}`);
+  const send = await call(request, 'POST', '/api/rpc', {
+    fn: 'kitchen_send',
+    args: { table_id: tableId, items: [{ product_id: productA, name: `Comanda Dup ${suffix}`, quantity: 2, unit_price: 100 }] },
+  });
+  const orderId = send.j.data.order_id;
+
+  await loginUi(page, '1234');
+  await page.goto(APP_URL + '/dashboard/sales', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForTimeout(2500);
+  await dismissPinModal(page);
+
+  const saleType = page.locator('#saleType');
+  if (!(await saleType.isVisible().catch(() => false))) {
+    await page.locator('button').filter({ hasText: 'Total' }).first().click();
+  }
+  await page.locator('#table_select').selectOption({ label: `${tableName} (ocupada)` });
+  await page.getByRole('button', { name: 'Cargar comanda' }).click();
+  await page.waitForTimeout(500);
+  await page.getByRole('button', { name: 'Enviar a cocina' }).click();
+
+  await expect(page.getByText('No hay productos nuevos para enviar a cocina')).toBeVisible({ timeout: 10000 });
+  const items = await queryRows(request, 'kitchen_order_items', [{ op: 'eq', column: 'order_id', value: orderId }]);
+  expect(items.length).toBe(1);
+  expect(Number(items[0].quantity)).toBe(2);
+});
+
+test('UI: /dashboard/kitchen redirige a /dashboard/cocina', async ({ page }) => {
+  await loginUi(page, '1234');
+  await page.goto(APP_URL + '/dashboard/kitchen', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await expect(page).toHaveURL(/\/dashboard\/cocina/, { timeout: 15000 });
+  await expect(page.getByRole('heading', { name: /Cocina/i })).toBeVisible({ timeout: 15000 });
+});
+
 test('otra PC/tablet en la LAN ve la comanda (contexto separado)', async ({ browser, request }) => {
   const tableName = `Mesa LAN ${suffix}`;
   const tableId = await seedTable(request, tableName);
@@ -408,7 +445,7 @@ test('otra PC/tablet en la LAN ve la comanda (contexto separado)', async ({ brow
   const page = await context.newPage();
   try {
     await loginUi(page, '1234');
-    await page.goto(APP_URL + '/dashboard/kitchen', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.goto(APP_URL + '/dashboard/cocina', { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForTimeout(2500);
     await dismissPinModal(page);
     await expect(page.getByText(tableName).first()).toBeVisible({ timeout: 15000 });

@@ -948,6 +948,14 @@ const MIGRATIONS: { version: number; description: string; sql: string }[] = [
     WHERE id IN ('owner', 'economist') AND json_valid(modules);
     `,
   },
+  {
+    version: 20,
+    description: 'Cobro en USD (spec 009): total USD y tasa usada en la venta',
+    sql: `
+    ALTER TABLE sales ADD COLUMN usd_total REAL;
+    ALTER TABLE sales ADD COLUMN exchange_rate REAL;
+    `,
+  },
 ];
 
 export function applyMigrations(db: any): void {

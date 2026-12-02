@@ -142,6 +142,7 @@ export default function SalesView() {
     usd: 0,
     eur: 0,
   });
+  const [chargeInUsd, setChargeInUsd] = useState(false);
   const [paymentError, setPaymentError] = useState<string | null>(null);
   const [paymentWarning, setPaymentWarning] = useState<string | null>(null);
   const [expandedAccounts, setExpandedAccounts] = useState<Set<string>>(new Set());
@@ -809,6 +810,7 @@ export default function SalesView() {
         unit: item.unit,
         displayUnit: normalizeUnit(item.unit) || item.unit,
         is_recipe: item.is_recipe,
+        price_usd: Number(item.price_usd) || 0,
         recipe_snapshot: item.recipe_snapshot
       }];
     });
@@ -891,19 +893,29 @@ export default function SalesView() {
       toast.error('Seleccione una mesa y agregue productos');
       return;
     }
-    const res = await sendKitchenOrder(
-      selectedTableId,
-      cart.map(item => ({
+    // Si ya hay una comanda abierta, enviar solo lo nuevo (evita duplicar).
+    const alreadySent = new Map<string, number>();
+    if (openOrderForSelectedTable) {
+      for (const i of kitchenOrderItems.filter(i => i.order_id === openOrderForSelectedTable.id)) {
+        alreadySent.set(i.product_id, (alreadySent.get(i.product_id) || 0) + (Number(i.quantity) || 0));
+      }
+    }
+    const newItems = cart
+      .map(item => ({
         product_id: item.product_id,
         name: item.name,
-        quantity: item.quantity,
+        quantity: item.quantity - (alreadySent.get(item.product_id) || 0),
         notes: item.discount_reason || null,
         unit_price: item.price,
         is_recipe: item.is_recipe,
         recipe_snapshot: item.recipe_snapshot,
-      })),
-      notes
-    );
+      }))
+      .filter(item => item.quantity > 0);
+    if (newItems.length === 0) {
+      toast.error('No hay productos nuevos para enviar a cocina');
+      return;
+    }
+    const res = await sendKitchenOrder(selectedTableId, newItems, notes);
     if (!res.success) {
       toast.error(res.error || 'No se pudo enviar la comanda');
       return;
@@ -1013,6 +1025,22 @@ export default function SalesView() {
   const subtotal = cart.reduce((sum, item) => sum + itemNet(item), 0);
   const total = Math.max(0, subtotal - Math.min(discount, subtotal));
 
+  // Cobro en USD: usa price_usd del producto si existe; si no, convierte el neto CUP por la tasa.
+  const usdRate = Number(user?.usdRate) || 0;
+  const usdSubtotal = cart.reduce((sum, item) => {
+    const qty = Number(item.quantity) || 0;
+    const priceUsd = Number((item as any).price_usd) || 0;
+    const netCup = itemNet(item);
+    if (priceUsd > 0) return sum + Math.max(0, priceUsd * qty - (usdRate > 0 ? (Number(item.discount) || 0) / usdRate : 0));
+    return sum + (usdRate > 0 ? netCup / usdRate : 0);
+  }, 0);
+  const usdTotal = Math.max(0, Math.round((usdSubtotal - (usdRate > 0 ? discount / usdRate : 0)) * 100) / 100);
+  const saleTotalCup = chargeInUsd && usdRate > 0 ? Math.round(usdTotal * usdRate * 1e6) / 1e6 : total;
+
+  useEffect(() => {
+    if (!showPreview) setChargeInUsd(false);
+  }, [showPreview]);
+
   const handleCheckout = () => {
     if (!user) return;
     if (cart.length === 0) {
@@ -1046,7 +1074,26 @@ export default function SalesView() {
     setIsProcessingSale(true);
 
     // Validar método de pago si no es cuenta casa
-    if (!isAccountHouse) {
+    if (!isAccountHouse && chargeInUsd) {
+      if (usdRate <= 0) {
+        setPaymentError('Configure la tasa de cambio USD en Ajustes para cobrar en USD');
+        setIsProcessingSale(false);
+        return;
+      }
+      const paidUsd = Number(salePaymentMethod.usd) || 0;
+      if (paidUsd + 1e-9 < usdTotal) {
+        const missing = Math.round((usdTotal - paidUsd) * 100) / 100;
+        setPaymentError(paidUsd === 0
+          ? 'Debe especificar el pago en USD para procesar la venta'
+          : `Falta por pagar: ${formatNumber(missing, 2)} USD`);
+        setPaymentWarning(null);
+        setIsProcessingSale(false);
+        return;
+      }
+      setPaymentWarning(paidUsd > usdTotal
+        ? `Sobrepago: ${formatNumber(Math.round((paidUsd - usdTotal) * 100) / 100, 2)} USD de vuelto`
+        : null);
+    } else if (!isAccountHouse) {
       const roundedTotal = Math.round(total * 1e6) / 1e6;
       const usdConverted = user?.usdEnabled ? salePaymentMethod.usd * (user?.usdRate || 0) : 0;
       const eurConverted = user?.eurEnabled ? salePaymentMethod.eur * (user?.eurRate || 0) : 0;
@@ -1082,9 +1129,11 @@ export default function SalesView() {
     // Construir método de pago convertido a CUP
     const usdConverted = user?.usdEnabled ? salePaymentMethod.usd * (user?.usdRate || 0) : 0;
     const eurConverted = user?.eurEnabled ? salePaymentMethod.eur * (user?.eurRate || 0) : 0;
-    const paymentMethod = isAccountHouse 
-      ? 'Cuenta Casa' 
-      : `Efectivo: ${salePaymentMethod.efectivo}${user?.cupTransferEnabled ? `, Transfer: ${salePaymentMethod.transferencia}` : ''}${usdConverted > 0 ? `, USD: ${usdConverted}` : ''}${eurConverted > 0 ? `, EUR: ${eurConverted}` : ''}`;
+    const paymentMethod = isAccountHouse
+      ? 'Cuenta Casa'
+      : chargeInUsd
+        ? `USD: ${Number(salePaymentMethod.usd) || 0} (tasa ${usdRate})`
+        : `Efectivo: ${salePaymentMethod.efectivo}${user?.cupTransferEnabled ? `, Transfer: ${salePaymentMethod.transferencia}` : ''}${usdConverted > 0 ? `, USD: ${usdConverted}` : ''}${eurConverted > 0 ? `, EUR: ${eurConverted}` : ''}`;
 
     const timeoutId = setTimeout(() => {
       setIsProcessingSale(false);
@@ -1098,18 +1147,28 @@ export default function SalesView() {
     try {
       const result = await addSale({
         employee_id: employeeId || user.id,
-        items: cart.map(item => ({
-          product_id: item.product_id,
-          quantity: item.quantity,
-          unit_cost: item.cost,
-          selling_price: item.price,
-          subtotal: itemNet(item),
-          discount: Number(item.discount) || 0,
-          discount_reason: item.discount_reason || null,
-          is_recipe: item.is_recipe,
-          recipe_snapshot: item.recipe_snapshot
-        })),
-        total_amount: total,
+        items: cart.map(item => {
+          const priceUsd = Number((item as any).price_usd) || 0;
+          const sellingPrice = chargeInUsd && usdRate > 0
+            ? (priceUsd > 0 ? Math.round(priceUsd * usdRate * 1e6) / 1e6 : item.price)
+            : item.price;
+          const itemSubtotal = chargeInUsd
+            ? Math.round((sellingPrice * item.quantity - (Number(item.discount) || 0)) * 1e6) / 1e6
+            : itemNet(item);
+          return {
+            product_id: item.product_id,
+            quantity: item.quantity,
+            unit_cost: item.cost,
+            selling_price: sellingPrice,
+            subtotal: itemSubtotal,
+            discount: Number(item.discount) || 0,
+            discount_reason: item.discount_reason || null,
+            is_recipe: item.is_recipe,
+            price_usd: priceUsd,
+            recipe_snapshot: item.recipe_snapshot
+          };
+        }),
+        total_amount: saleTotalCup,
         date: closingDate,
         sale_type: saleType,
         is_account_house: isAccountHouse,
@@ -1119,10 +1178,12 @@ export default function SalesView() {
         price_list_name: activePriceList?.name || null,
         kitchen_order_id: openOrderForSelectedTable?.id || null,
         payment_method: paymentMethod,
-        efectivo: isAccountHouse ? 0 : (Number(salePaymentMethod.efectivo) || 0),
-        transferencia: isAccountHouse ? 0 : (user?.cupTransferEnabled ? (Number(salePaymentMethod.transferencia) || 0) : 0),
-        usd: isAccountHouse ? 0 : (user?.usdEnabled ? (Number(salePaymentMethod.usd) || 0) : 0),
-        eur: isAccountHouse ? 0 : (user?.eurEnabled ? (Number(salePaymentMethod.eur) || 0) : 0),
+        efectivo: isAccountHouse || chargeInUsd ? 0 : (Number(salePaymentMethod.efectivo) || 0),
+        transferencia: isAccountHouse || chargeInUsd ? 0 : (user?.cupTransferEnabled ? (Number(salePaymentMethod.transferencia) || 0) : 0),
+        usd: isAccountHouse ? 0 : (chargeInUsd || user?.usdEnabled ? (Number(salePaymentMethod.usd) || 0) : 0),
+        eur: isAccountHouse || chargeInUsd ? 0 : (user?.eurEnabled ? (Number(salePaymentMethod.eur) || 0) : 0),
+        usd_total: chargeInUsd ? usdTotal : null,
+        exchange_rate: chargeInUsd ? usdRate : null,
       });
 
       if (!result.success) {
@@ -1221,9 +1282,9 @@ setShowTicket(true);
 
   return (
     <>
-    <div className="flex h-[calc(100dvh-8rem)] flex-col gap-6 lg:flex-row">
+    <div className="flex h-[calc(100dvh-8rem)] min-w-0 flex-col gap-6 lg:flex-row">
       {/* Panel Izquierdo - Catálogo de Productos */}
-      <div className="flex flex-1 flex-col rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(255,193,7,0.15)]">
+      <div className="flex w-full min-w-0 flex-1 flex-col overflow-hidden rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(255,193,7,0.15)]">
         <div className="border-b border-border/50 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div className="flex items-center gap-3">
             <h2 className="text-lg font-semibold text-text">Punto de Venta</h2>
@@ -1553,7 +1614,7 @@ setShowTicket(true);
       </div>
 
       {/* Panel Derecho - Carrito y Cobro */}
-      <div className="flex w-full flex-col rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm lg:w-[480px] transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(205,164,52,0.15)]">
+      <div className="flex w-full min-w-0 shrink-0 flex-col rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm lg:w-[440px] xl:w-[480px] transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(205,164,52,0.15)]">
         <div className="border-b border-border/50 p-4">
           <h2 className="text-lg font-semibold text-text flex items-center gap-2">
             <ShoppingCart className="h-5 w-5 text-primary drop-shadow-[0_0_8px_rgba(205,164,52,0.5)]" />
@@ -1942,8 +2003,30 @@ setShowTicket(true);
                 Método de Pago <span className="text-danger">*</span>
               </h4>
               <p className="text-xs text-text-secondary mb-2 md:mb-3">Especifique el desglose del pago realizado por el cliente</p>
+              {user?.usdEnabled && (
+                <label className="flex items-center gap-2 mb-2 text-sm text-text cursor-pointer">
+                  <input
+                    id="charge_in_usd"
+                    type="checkbox"
+                    checked={chargeInUsd}
+                    onChange={e => {
+                      setChargeInUsd(e.target.checked);
+                      setSalePaymentMethod({ efectivo: 0, transferencia: 0, usd: 0, eur: 0 });
+                      setPaymentError(null);
+                      setPaymentWarning(null);
+                    }}
+                  />
+                  Cobrar en USD (precio USD del producto)
+                </label>
+              )}
+              {chargeInUsd && (
+                <p className="text-xs mb-2 text-text-secondary">
+                  Total a cobrar: <span className="font-semibold text-text">${usdTotal.toFixed(2)} USD</span>
+                  {' '}· equivale a ${formatNumber(saleTotalCup, 2)} CUP (1 USD = {usdRate} CUP)
+                </p>
+              )}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-3">
-                <div>
+                <div className={chargeInUsd ? 'hidden' : undefined}>
                   <label className="text-xs text-text-secondary block mb-1">Efectivo (CUP)</label>
                   <NumberInput
                     min={0}
@@ -1960,7 +2043,7 @@ setShowTicket(true);
                     placeholder="0.00"
                   />
                 </div>
-                {user?.cupTransferEnabled && (
+                {user?.cupTransferEnabled && !chargeInUsd && (
                 <div>
                   <label className="text-xs text-text-secondary block mb-1">Transferencia (CUP)</label>
                   <NumberInput
@@ -1979,12 +2062,12 @@ setShowTicket(true);
                   />
                 </div>
                 )}
-                {user?.usdEnabled && (
+                {(user?.usdEnabled || chargeInUsd) && (
                 <div>
-                  <label className="text-xs text-text-secondary block mb-1">USD (1 USD = {user.usdRate} CUP)</label>
+                  <label className="text-xs text-text-secondary block mb-1">{chargeInUsd ? 'USD a cobrar' : 'USD'} (1 USD = {user?.usdRate} CUP)</label>
                   <NumberInput
                     min={0}
-                    max={calculateFieldMax('usd', salePaymentMethod, total, user?.usdRate || 0, user?.eurRate || 0, !!user?.cupTransferEnabled, !!user?.usdEnabled, !!user?.eurEnabled)}
+                    max={chargeInUsd ? usdTotal : calculateFieldMax('usd', salePaymentMethod, total, user?.usdRate || 0, user?.eurRate || 0, !!user?.cupTransferEnabled, !!user?.usdEnabled, !!user?.eurEnabled)}
                     className="font-mono"
                     value={salePaymentMethod.usd || 0}
                     onValueChange={v => {
@@ -1998,7 +2081,7 @@ setShowTicket(true);
                   />
                 </div>
                 )}
-                {user?.eurEnabled && (
+                {user?.eurEnabled && !chargeInUsd && (
                 <div>
                   <label className="text-xs text-text-secondary block mb-1">EUR (1 EUR = {user.eurRate} CUP)</label>
                   <NumberInput

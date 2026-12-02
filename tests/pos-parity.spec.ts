@@ -134,7 +134,7 @@ test('escaneo USB agrega al carrito y descuento por ítem resta del total', asyn
   await expect(page.getByText('-$25.00').first()).toBeVisible({ timeout: 10000 });
 });
 
-test('devolución repone stock, registra movimiento y respeta merma', async ({ request }) => {
+test('devolución repone a tránsito y respeta merma', async ({ request }) => {
   const warehouses = await queryRows(request, 'warehouses', [{ op: 'eq', column: 'user_id', value: 'owner' }]);
   const warehouseId = warehouses.find(w => w.is_main)?.id || warehouses[0]?.id;
   const productId = await seedProductWithTransit(request, `ret qa ${suffix}`, `7599${suffix}2`, warehouseId, 5);
@@ -162,10 +162,13 @@ test('devolución repone stock, registra movimiento y respeta merma', async ({ r
   expect(Number(ret1.j.data.total)).toBe(150);
 
   let pw = await queryRows(request, 'product_warehouse', [{ op: 'eq', column: 'product_id', value: productId }]);
-  expect(Number(pw[0].quantity)).toBe(11);
+  expect(Number(pw[0].quantity)).toBe(10);
 
-  const movements = await queryRows(request, 'movements', [{ op: 'eq', column: 'product_id', value: productId }]);
-  expect(movements.some(m => m.type === 'ENTRADA' && String(m.reason).includes('Devolución'))).toBe(true);
+  // El stock vuelve a TRÁNSITO (no al almacén).
+  let transit = await queryRows(request, 'transit_items', [{ op: 'eq', column: 'product_id', value: productId }]);
+  expect(transit.reduce((s, t) => s + Number(t.remaining || 0), 0)).toBe(4);
+  let prod = await queryRows(request, 'products', [{ op: 'eq', column: 'id', value: productId }]);
+  expect(Number(prod[0].in_transit)).toBe(4);
 
   // Devolver 1 sin reposición (merma): no cambia el stock.
   const ret2 = await call(request, 'POST', '/api/rpc', {
@@ -174,7 +177,7 @@ test('devolución repone stock, registra movimiento y respeta merma', async ({ r
   });
   expect(ret2.j?.data?.success).toBe(true);
   pw = await queryRows(request, 'product_warehouse', [{ op: 'eq', column: 'product_id', value: productId }]);
-  expect(Number(pw[0].quantity)).toBe(11);
+  expect(Number(pw[0].quantity)).toBe(10);
 
   // No se puede devolver más de lo vendido (ya devueltas 2 de 2).
   const ret3 = await call(request, 'POST', '/api/rpc', {
@@ -184,7 +187,7 @@ test('devolución repone stock, registra movimiento y respeta merma', async ({ r
   expect(ret3.j?.error?.code).toBe('INVALID_QTY');
 });
 
-test('anulación repone stock, marca la venta y audita', async ({ request }) => {
+test('anulación repone a tránsito, marca la venta y audita', async ({ request }) => {
   const warehouses = await queryRows(request, 'warehouses', [{ op: 'eq', column: 'user_id', value: 'owner' }]);
   const warehouseId = warehouses.find(w => w.is_main)?.id || warehouses[0]?.id;
   const productId = await seedProductWithTransit(request, `void qa ${suffix}`, `7599${suffix}3`, warehouseId, 4);
@@ -213,7 +216,12 @@ test('anulación repone stock, marca la venta y audita', async ({ request }) => 
   expect(sales[0].void_reason).toBe('Error de cobro');
 
   const pw = await queryRows(request, 'product_warehouse', [{ op: 'eq', column: 'product_id', value: productId }]);
-  expect(Number(pw[0].quantity)).toBe(13);
+  expect(Number(pw[0].quantity)).toBe(10);
+
+  let transit = await queryRows(request, 'transit_items', [{ op: 'eq', column: 'product_id', value: productId }]);
+  expect(transit.reduce((s, t) => s + Number(t.remaining || 0), 0)).toBe(4);
+  const prod = await queryRows(request, 'products', [{ op: 'eq', column: 'id', value: productId }]);
+  expect(Number(prod[0].in_transit)).toBe(4);
 
   const logs = await queryRows(request, 'action_logs', [{ op: 'eq', column: 'module', value: 'sales' }]);
   expect(logs.some(l => l.action === 'ANULAR')).toBe(true);
@@ -345,4 +353,18 @@ test('Caja se bloquea cuando el turno ya está cerrado', async ({ page, request 
       filters: [{ op: 'eq', column: 'id', value: closingId }],
     });
   }
+});
+
+test('UI: el carrito no se recorta en 1280px', async ({ page }) => {
+  await ensureLoggedIn(page);
+  await page.goto(APP_URL + '/dashboard/sales', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForTimeout(2500);
+  await dismissPinModal(page);
+
+  const cart = page.locator('div').filter({ hasText: 'Carrito Actual' }).first();
+  const box = await cart.boundingBox();
+  expect(box).toBeTruthy();
+  expect((box!.x + box!.width)).toBeLessThanOrEqual(1281);
+  const noHScroll = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1);
+  expect(noHScroll).toBe(true);
 });

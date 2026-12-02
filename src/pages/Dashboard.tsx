@@ -124,7 +124,7 @@ export default function Dashboard() {
     { name: 'Cierres de Caja', href: '/dashboard/closings', icon: DollarSign },
     // PRODUCCIÓN
     { name: 'Recetas', href: '/dashboard/recipes', icon: ChefHat },
-    { name: 'Cocina', href: '/dashboard/kitchen', icon: ChefHat },
+    { name: 'Cocina', href: '/dashboard/cocina', icon: ChefHat },
     { name: 'Consumo', href: '/dashboard/consumption', icon: TrendingUp },
     // ANÁLISIS
     { name: 'Análisis', href: '/dashboard/analysis', icon: BarChart3 },
@@ -547,7 +547,8 @@ export default function Dashboard() {
                 <Route path="/closings" element={<DailyClosingsView />} />
                 <Route path="/hr" element={<HRView />} />
                 <Route path="/recipes" element={<RecipesView />} />
-                <Route path="/kitchen" element={<KitchenView />} />
+                <Route path="/cocina" element={<KitchenView />} />
+                <Route path="/kitchen" element={<Navigate to="/dashboard/cocina" replace />} />
                 <Route path="/consumption" element={<ConsumptionView />} />
                 <Route path="/analysis" element={<AnalysisView />} />
                 <Route path="/charts" element={<ChartsView />} />

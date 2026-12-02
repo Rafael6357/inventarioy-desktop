@@ -338,6 +338,7 @@ const MODULE_BY_PATH: Record<string, string> = {
   '/filtered': 'filtered',
   '/settings': 'settings',
   '/action-logs': 'hr',
+  '/cocina': 'kitchen',
   '/kitchen': 'kitchen',
 };
 
@@ -430,13 +431,11 @@ const TABLE_MODULES: Record<string, TableModuleRule> = {
   cajas: 'settings',
 };
 
-// Repone stock al almacén principal (usado por devoluciones y anulación de ventas).
-// Mantiene la misma semántica que una ENTRADA manual: actualiza product_warehouse,
-// products.quantity, costo promedio ponderado y registra el movimiento.
-function restoreStockToWarehouse(
+// Repone stock a TRANSITO (devoluciones y anulación): la venta consumió tránsito,
+// por lo que el stock vuelve como lote de tránsito disponible, no al almacén.
+function restoreStockToTransit(
   productId: string,
   qty: number,
-  unitCost: number,
   reason: string,
   now: string,
   warehouseId: string | null
@@ -445,36 +444,19 @@ function restoreStockToWarehouse(
   const product = getRaw<any>('SELECT * FROM products WHERE id = ?', [productId]);
   if (!product) return;
 
-  let currentQty = Number(product.quantity || 0);
-  if (warehouseId) {
-    const pw = getRaw<any>('SELECT * FROM product_warehouse WHERE product_id = ? AND warehouse_id = ?', [productId, warehouseId]);
-    currentQty = pw ? Number(pw.quantity) : 0;
-    if (pw) {
-      runRaw('UPDATE product_warehouse SET quantity = ?, updated_at = ? WHERE id = ?', [currentQty + qty, now, pw.id]);
-    } else {
-      runRaw(
-        'INSERT INTO product_warehouse (id, product_id, warehouse_id, quantity, in_transit, updated_at) VALUES (?, ?, ?, ?, 0, ?)',
-        [crypto.randomUUID(), productId, warehouseId, qty, now]
-      );
-    }
-  }
-
-  const newQty = currentQty + qty;
-  const unit = Number(unitCost) || Number(product.cost) || 0;
-  const newCost = newQty > 0
-    ? ((currentQty * Number(product.cost || 0)) + (qty * unit)) / newQty
-    : Number(product.cost || 0);
-  runRaw('UPDATE products SET quantity = ?, cost = ?, updated_at = ? WHERE id = ?', [newQty, newCost, now, productId]);
-
   runRaw(
-    `INSERT INTO movements (id, user_id, product_id, type, quantity, unit, date, cost, reason, status, warehouse_id, created_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    [crypto.randomUUID(), 'owner', productId, 'ENTRADA', qty, product.unit || 'u', now, unit, reason, 'NORMAL', warehouseId, now]
+    `INSERT INTO transit_items (id, user_id, product_id, quantity, consumed, remaining, reason, sent_date, created_at, warehouse_id)
+     VALUES (?, ?, ?, ?, 0, ?, ?, ?, ?, ?)`,
+    [crypto.randomUUID(), 'owner', productId, qty, qty, reason, now, now, warehouseId]
+  );
+  runRaw(
+    'UPDATE products SET in_transit = COALESCE(in_transit, 0) + ?, updated_at = ? WHERE id = ?',
+    [qty, now, productId]
   );
 }
 
-// Repone los ingredientes de una receta vendida (según el snapshot de la venta).
-function restoreRecipeIngredients(
+// Repone los ingredientes de una receta vendida a tránsito.
+function restoreRecipeIngredientsToTransit(
   snapshot: any,
   soldQty: number,
   reason: string,
@@ -484,11 +466,9 @@ function restoreRecipeIngredients(
   const ingredients = snapshot?.ingredients;
   if (!Array.isArray(ingredients)) return;
   for (const ing of ingredients) {
-    const qty = Number(ing.quantity) * Number(soldQty);
-    restoreStockToWarehouse(ing.product_id, qty, Number(ing.unit_cost) || 0, reason, now, warehouseId);
+    restoreStockToTransit(ing.product_id, Number(ing.quantity) * Number(soldQty), reason, now, warehouseId);
   }
 }
-
 function insertSalesAudit(role: string, action: string, details: Record<string, any>): void {
   const now = new Date().toISOString();
   runRaw(
@@ -1225,13 +1205,16 @@ export async function createServer(config: ServerConfig): Promise<FastifyInstanc
           const saleId = crypto.randomUUID();
           const registerId = sess?.register_id || null;
           runRaw(
-            `INSERT INTO sales (id, user_id, employee_id, total_amount, date, sale_type, is_account_house, notes, discount, payment_method, efectivo, transferencia, usd, eur, register_id, shift, price_list_id, price_list_name, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            `INSERT INTO sales (id, user_id, employee_id, total_amount, date, sale_type, is_account_house, notes, discount, payment_method, efectivo, transferencia, usd, eur, register_id, shift, price_list_id, price_list_name, usd_total, exchange_rate, created_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
             [
               saleId, 'owner', sale.employee_id || null, sale.total_amount, sale.date, sale.sale_type || 'SALON',
               sale.is_account_house ? 1 : 0, sale.notes || null, sale.discount || 0, sale.payment_method || null,
               sale.efectivo || 0, sale.transferencia || 0, sale.usd || 0, sale.eur || 0, registerId, saleShift,
-              sale.price_list_id || null, sale.price_list_name || null, now,
+              sale.price_list_id || null, sale.price_list_name || null,
+              sale.usd_total != null ? Number(sale.usd_total) : null,
+              sale.exchange_rate != null ? Number(sale.exchange_rate) : null,
+              now,
             ]
           );
           const saleItems = (sale.items || []).map((item: any) => ({
@@ -1453,9 +1436,9 @@ export async function createServer(config: ServerConfig): Promise<FastifyInstanc
             if (item.is_recipe) {
               let snapshot: any = null;
               try { snapshot = item.recipe_snapshot ? JSON.parse(item.recipe_snapshot) : null; } catch { snapshot = null; }
-              restoreRecipeIngredients(snapshot, Number(item.quantity), label, now, warehouseId);
+              restoreRecipeIngredientsToTransit(snapshot, Number(item.quantity), label, now, warehouseId);
             } else {
-              restoreStockToWarehouse(item.product_id, Number(item.quantity), Number(item.unit_cost) || 0, label, now, warehouseId);
+              restoreStockToTransit(item.product_id, Number(item.quantity), label, now, warehouseId);
             }
           }
 
@@ -1546,9 +1529,9 @@ export async function createServer(config: ServerConfig): Promise<FastifyInstanc
               if (saleItem.is_recipe) {
                 let snapshot: any = null;
                 try { snapshot = saleItem.recipe_snapshot ? JSON.parse(saleItem.recipe_snapshot) : null; } catch { snapshot = null; }
-                restoreRecipeIngredients(snapshot, qty, label, now, warehouseId);
+                restoreRecipeIngredientsToTransit(snapshot, qty, label, now, warehouseId);
               } else {
-                restoreStockToWarehouse(saleItem.product_id, qty, Number(saleItem.unit_cost) || 0, label, now, warehouseId);
+                restoreStockToTransit(saleItem.product_id, qty, label, now, warehouseId);
               }
             }
           }

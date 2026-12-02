@@ -145,9 +145,9 @@ Opcionalmente puede activar **dos turnos** (por ejemplo, mañana y tarde) para t
 
 **Descuento por ítem:** en el carrito escriba el descuento en CUP y su motivo. El total y el ticket lo reflejan.
 
-**Devoluciones:** en **Cierre de Caja → Ventas del turno**, pulse el icono de devolución, elija las cantidades y si el producto **vuelve al stock** o se registra como **merma**.
+**Devoluciones:** en **Cierre de Caja → Ventas del turno**, pulse el icono de devolución, elija las cantidades y si el producto **vuelve al tránsito** (queda disponible para nuevas ventas) o se registra como **merma**.
 
-**Anulación:** el icono de anulación (dueño/supervisor) pide un motivo obligatorio; repone el stock y la venta deja de contar en totales y cierres.
+**Anulación:** el icono de anulación (dueño/supervisor) pide un motivo obligatorio; repone los productos al tránsito y la venta deja de contar en totales y cierres.
 
 **Caja del turno:** el botón **Caja** permite registrar retiros, ingresos y propinas durante el turno. En el cierre también puede indicar **fondo inicial**, **retiros**, **ingresos** y **propinas**: el **fondo inicial** es el efectivo con el que abre la caja, los **retiros** el dinero que se saca, los **ingresos** el que se agrega y las **propinas** se registran aparte (no cambian el efectivo esperado). El "Total en Caja" se calcula con esos movimientos.
 
@@ -156,7 +156,14 @@ Opcionalmente puede activar **dos turnos** (por ejemplo, mañana y tarde) para t
 **Turno cerrado:** una vez registrado el cierre del turno no se pueden añadir movimientos de caja, devoluciones ni anulaciones de ese turno.
 **Listas de precios:** en **Configuración → Listas de precios** cree sus listas (por ejemplo Minorista y Mayorista), marque la predeterminada y asigne qué roles usan cada una. En **Almacén → Editar producto → Precios** puede fijar el precio por lista y un precio en USD de referencia. En **Ventas** se aplica automáticamente la lista del rol y se muestra "Lista: …".
 
-**Comandas a cocina:** cree las mesas en **Configuración → Mesas**. En **Ventas** elija la mesa, agregue los productos y pulse **Enviar a cocina**. La pantalla **Cocina** (menú lateral, o `/dashboard/kitchen` desde otra PC/tablet en la misma red) muestra las comandas y permite avanzar **Iniciar → Listo → Entregado**. Al cobrar la mesa se registra la venta y se descuenta el stock.
+**Comandas a cocina: cree las mesas en **Configuración → Mesas**. En **Ventas** elija la mesa, agregue los productos y pulse **Enviar a cocina**. Cada mesa mantiene **una sola comanda abierta**; si agrega productos después, al volver a enviar solo se mandan los **nuevos** (no se duplican). La pantalla **Cocina** (menú lateral, o `/dashboard/cocina` desde otra PC/tablet en la misma red) muestra las comandas y permite avanzar **Iniciar → Listo → Entregado**. Al cobrar la mesa se registra la venta, se descuenta el stock del tránsito y la comanda queda cerrada.
+
+**Cobro en USD:** si el producto tiene un **precio en USD** (Almacén → Editar producto → Precios), en el resumen de la venta puede marcar **Cobrar en USD**. El total se calcula con el precio USD de cada producto (los que no lo tengan se convierten por la tasa configurada) y se muestra el equivalente en CUP. La venta guarda el **total en USD** y la **tasa usada** para auditoría. Si el total en USD no coincide con el total de la lista en CUP, revise la tasa antes de confirmar.
+
+**Roles y PIN:** en **Configuración → PIN** puede crear PIN por empleado y elegir qué módulos ve cada rol. Al entrar a un módulo protegido la aplicación pide el PIN; si el rol no tiene permiso, muestra el aviso correspondiente. El dueño puede entrar a Configuración y a todos los módulos.
+
+**Listas por rol:** la lista de precios se asigna automáticamente según el rol con el que se identificó el vendedor. Si un rol no tiene lista asignada se usa la lista predeterminada. Puede cambiar la asignación en cualquier momento desde Configuración.
+
 ## 13. Soporte y actualizaciones
 
 - **Soporte:** incluido según las condiciones de su contrato (ver hoja de entrega).

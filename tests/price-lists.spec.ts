@@ -326,6 +326,7 @@ test('la venta en USD guarda el monto y la lista', async ({ request }) => {
         items: [{ product_id: productId, quantity: 1, unit_cost: 50, selling_price: 150, subtotal: 150, is_recipe: false }],
         total_amount: 150, date: new Date().toISOString(), sale_type: 'VENTA_RAPIDA',
         discount: 0, payment_method: 'USD: 2', efectivo: 0, usd: 2,
+        usd_total: 2, exchange_rate: 75,
         price_list_id: listId, price_list_name: `USD QA ${suffix}`,
       },
     },
@@ -333,5 +334,54 @@ test('la venta en USD guarda el monto y la lista', async ({ request }) => {
   expect(saleRes.j?.data?.success).toBe(true);
   const rows = await queryRows(request, 'sales', [{ op: 'eq', column: 'id', value: saleRes.j.data.sale.id }]);
   expect(Number(rows[0].usd)).toBe(2);
+  expect(Number(rows[0].usd_total)).toBe(2);
+  expect(Number(rows[0].exchange_rate)).toBe(75);
   expect(rows[0].price_list_id).toBe(listId);
+});
+
+test('UI: cobrar en USD usa price_usd, guarda tasa y total CUP', async ({ page, request }) => {
+  await call(request, 'POST', '/api/query', {
+    table: 'user_session', method: 'update',
+    data: { usdEnabled: 1, usdRate: 75 },
+    filters: [{ op: 'eq', column: 'id', value: 'owner' }],
+  });
+  const { productId } = await seedProduct(request, `usd ui ${suffix}`, 300);
+  await call(request, 'POST', '/api/query', {
+    table: 'products', method: 'update', data: { price_usd: 3.5 },
+    filters: [{ op: 'eq', column: 'id', value: productId }],
+  });
+
+  try {
+    await loginUi(page, '1234');
+    await page.goto(APP_URL + '/dashboard/sales', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(2500);
+    await dismissPinModal(page);
+
+    await page.locator('button', { hasText: `usd ui ${suffix}` }).first().click();
+    await page.getByRole('button', { name: 'Agregar Venta' }).click();
+    const preview = page.locator('.modal-backdrop').filter({ hasText: 'Resumen de Venta' });
+    await expect(preview).toBeVisible({ timeout: 10000 });
+
+    await preview.locator('#charge_in_usd').check();
+    await expect(preview.getByText('Total a cobrar: $3.50 USD')).toBeVisible();
+    const usdInput = preview.locator('label', { hasText: 'USD a cobrar' }).locator('..').locator('input').first();
+    await usdInput.fill('3.50');
+    await preview.getByRole('button', { name: 'Confirmar Venta' }).click();
+
+    await expect.poll(async () => {
+      const rows = await queryRows(request, 'sales', [{ op: 'eq', column: 'total_amount', value: 262.5 }]);
+      return rows.length;
+    }, { timeout: 20000 }).toBeGreaterThan(0);
+    const rows = await queryRows(request, 'sales', [{ op: 'eq', column: 'total_amount', value: 262.5 }]);
+    const sale = rows[rows.length - 1];
+    expect(Number(sale.usd_total)).toBe(3.5);
+    expect(Number(sale.exchange_rate)).toBe(75);
+    expect(sale.payment_method).toContain('USD');
+  } finally {
+    await call(request, 'POST', '/api/query', {
+      table: 'user_session', method: 'update',
+      data: { usdEnabled: 0, usdRate: 0 },
+      filters: [{ op: 'eq', column: 'id', value: 'owner' }],
+    });
+  }
 });

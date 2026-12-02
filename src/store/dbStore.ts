@@ -184,6 +184,7 @@ export interface Sale {
     discount?: number;
     discount_reason?: string | null;
     is_recipe?: boolean;
+    price_usd?: number;
     recipe_snapshot?: {
       name: string;
       ingredients: {
@@ -209,6 +210,8 @@ export interface Sale {
   shift?: string;
   price_list_id?: string | null;
   price_list_name?: string | null;
+  usd_total?: number | null;
+  exchange_rate?: number | null;
   kitchen_order_id?: string | null;
   voided_at?: string | null;
   void_reason?: string | null;
@@ -312,6 +315,7 @@ export const MODULE_ROLES: Record<string, string[]> = {
   '/analysis': ['owner', 'economist'],
   '/charts': ['owner', 'economist'],
   '/filtered': ['owner', 'economist'],
+  '/cocina': ['owner', 'economist'],
   '/kitchen': ['owner', 'economist'],
   '/settings': ['owner'],
   '/action-logs': ['owner', 'economist'],
@@ -332,6 +336,7 @@ export const MODULE_BY_PATH: Record<string, string> = {
   '/filtered': 'filtered',
   '/settings': 'settings',
   '/action-logs': 'hr',
+  '/cocina': 'kitchen',
   '/kitchen': 'kitchen',
 };
 
@@ -2253,6 +2258,8 @@ addProduct: async (product) => {
         eur: sale.eur || 0,
         price_list_id: sale.price_list_id || null,
         price_list_name: sale.price_list_name || null,
+        usd_total: sale.usd_total ?? null,
+        exchange_rate: sale.exchange_rate ?? null,
         created_at: new Date().toISOString(),
       };
       const saleItems = sale.items.map(item => ({
@@ -3597,7 +3604,7 @@ deletePendingAccount: async (accountId: string) => {
             localStorage.setItem('verifiedRole', data.role);
             localStorage.setItem('verifiedRoleName', data.pin_name || '');
             localStorage.setItem('verifiedModules', JSON.stringify(modules));
-            await get().fetchAll();
+            get().fetchAll().catch(() => {});
             return { success: true, verifiedRole: data.role };
           }
           return {
@@ -3673,7 +3680,7 @@ deletePendingAccount: async (accountId: string) => {
             localStorage.setItem('verifiedRole', data.role);
             localStorage.setItem('verifiedRoleName', data.pin_name || '');
             localStorage.setItem('verifiedModules', JSON.stringify(modules));
-            await get().fetchAll();
+            get().fetchAll().catch(() => {});
             return { success: true, role: data.role };
           }
           return {
