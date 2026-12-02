@@ -32,3 +32,5 @@ tests/guia-report-data.json
 *.rar
 
 docs/*.html
+
+tools/
