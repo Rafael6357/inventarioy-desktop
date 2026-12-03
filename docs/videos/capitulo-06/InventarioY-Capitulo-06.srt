@@ -1,0 +1,96 @@
+1
+00:00:00,050 --> 00:00:03,365
+Capítulo 6: Precios múltiples y cobro en USD.
+
+2
+00:00:03,445 --> 00:00:08,646
+Puede tener una lista minorista, una mayorista y precios de referencia
+
+3
+00:00:08,726 --> 00:00:09,826
+en USD.
+
+4
+00:00:10,331 --> 00:00:14,784
+En Configuración cree sus listas de precios, marque la predeterminada
+
+5
+00:00:14,864 --> 00:00:16,952
+y asigne qué roles usan cada una.
+
+6
+00:00:17,032 --> 00:00:21,288
+En Ventas se aplica automáticamente la lista del rol con el que se
+
+7
+00:00:21,368 --> 00:00:22,799
+identificó el vendedor.
+
+8
+00:00:22,879 --> 00:00:26,149
+Si un rol no tiene lista, se usa la predeterminada.
+
+9
+00:00:26,929 --> 00:00:30,774
+En el resumen de la venta puede marcar Cobrar en USD.
+
+10
+00:00:30,854 --> 00:00:35,365
+El sistema usa el precio en USD del producto si existe; si no,
+
+11
+00:00:35,445 --> 00:00:39,141
+convierte el precio en CUP por la tasa configurada.
+
+12
+00:00:39,221 --> 00:00:44,250
+La venta guarda el total en USD y la tasa usada para poder auditar el
+
+13
+00:00:44,330 --> 00:00:45,430
+cobro.
+
+14
+00:00:45,919 --> 00:00:49,859
+El precio por lista se configura producto por producto.
+
+15
+00:00:49,939 --> 00:00:54,683
+Si un producto no tiene precio en la lista, se usa su precio base.
+
+16
+00:00:54,763 --> 00:00:59,800
+El precio en USD es independiente: se usa cuando marca Cobrar en USD y
+
+17
+00:00:59,880 --> 00:01:03,674
+permite fijar un valor estable aunque cambie la tasa.
+
+18
+00:01:03,754 --> 00:01:07,694
+Revise que la tasa configurada coincida con la del día.
+
+19
+00:01:08,474 --> 00:01:13,549
+Recuerde: asigne cada lista a los roles correctos; mantenga una lista
+
+20
+00:01:13,629 --> 00:01:17,733
+predeterminada; y actualice la tasa USD antes de cobrar.
+
+21
+00:01:17,813 --> 00:01:22,664
+La venta guarda la lista, el total en USD y la tasa usada, así los
+
+22
+00:01:22,744 --> 00:01:27,670
+reportes conservan el histórico aunque los precios cambien después.
+
+23
+00:01:28,450 --> 00:01:29,939
+Fin del capítulo 6.
+
+24
+00:01:30,019 --> 00:01:35,060
+En el próximo capítulo: Devoluciones, caja y cierre del turno.
+

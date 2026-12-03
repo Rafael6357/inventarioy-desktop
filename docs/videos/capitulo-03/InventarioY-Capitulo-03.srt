@@ -1,0 +1,104 @@
+1
+00:00:00,050 --> 00:00:03,065
+Capítulo 3: Importar inventario desde Excel.
+
+2
+00:00:03,145 --> 00:00:07,917
+Si ya tiene el inventario en Excel, no necesita escribir producto por
+
+3
+00:00:07,997 --> 00:00:09,097
+producto.
+
+4
+00:00:09,541 --> 00:00:12,736
+Abra Inventario y pulse Importar inventario.
+
+5
+00:00:12,816 --> 00:00:17,424
+Descargue la plantilla, llene una fila por producto y guarde el
+
+6
+00:00:17,504 --> 00:00:20,624
+archivo como CSV o directamente como Excel.
+
+7
+00:00:20,704 --> 00:00:25,461
+Solo el nombre es obligatorio; puede completar categoría, unidad,
+
+8
+00:00:25,541 --> 00:00:29,330
+cantidad, costo, precio, stock mínimo y descripción.
+
+9
+00:00:30,110 --> 00:00:34,471
+Antes de importar, revise la vista previa: las filas válidas, los
+
+10
+00:00:34,551 --> 00:00:38,092
+duplicados que se omiten y los errores con su motivo.
+
+11
+00:00:38,172 --> 00:00:42,874
+Los productos se crean con su stock inicial registrado como movimiento
+
+12
+00:00:42,954 --> 00:00:44,054
+de entrada.
+
+13
+00:00:43,774 --> 00:00:48,134
+Para listas grandes, importe por partes y haga un respaldo antes.
+
+14
+00:00:48,914 --> 00:00:53,918
+La plantilla acepta coma para los decimales y no usa separador de
+
+15
+00:00:53,998 --> 00:00:55,098
+miles.
+
+16
+00:00:54,937 --> 00:01:00,019
+Las unidades permitidas son gramo, kilogramo, libra, onza, unidad,
+
+17
+00:01:00,099 --> 00:01:02,912
+mililitro, litro, galón, saco y lata.
+
+18
+00:01:02,992 --> 00:01:08,153
+Si escribe otra unidad, el producto se carga como unidad y la vista
+
+19
+00:01:08,233 --> 00:01:11,594
+previa muestra un aviso para que lo corrija.
+
+20
+00:01:12,374 --> 00:01:16,846
+Recuerde: haga un respaldo antes de importar; revise la vista previa
+
+21
+00:01:16,926 --> 00:01:21,330
+antes de confirmar; y no repita productos que ya existen, porque se
+
+22
+00:01:21,410 --> 00:01:22,510
+omiten.
+
+23
+00:01:22,214 --> 00:01:26,552
+Si tiene más de dos mil filas, importe por partes para mantener el
+
+24
+00:01:26,632 --> 00:01:27,732
+control.
+
+25
+00:01:28,135 --> 00:01:29,560
+Fin del capítulo 3.
+
+26
+00:01:29,640 --> 00:01:33,282
+En el próximo capítulo: Movimientos y tránsito.
+

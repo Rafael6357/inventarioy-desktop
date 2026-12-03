@@ -1,0 +1,196 @@
+1
+00:00:00,050 --> 00:00:01,150
+InventarioY.
+
+2
+00:00:01,119 --> 00:00:05,580
+Capítulo uno: instalación, primer uso y activación.
+
+3
+00:00:06,360 --> 00:00:10,765
+InventarioY se instala en una computadora con Windows diez u once,
+
+4
+00:00:10,845 --> 00:00:12,463
+de sesenta y cuatro bits.
+
+5
+00:00:12,543 --> 00:00:15,657
+No necesita conexión a internet para funcionar.
+
+6
+00:00:15,737 --> 00:00:20,209
+En la carpeta de entrega encontrará el instalador, el manual de uso
+
+7
+00:00:20,289 --> 00:00:22,044
+y la plantilla de licencia.
+
+8
+00:00:22,124 --> 00:00:26,392
+Guarde esa carpeta en un lugar seguro, porque la necesitará para
+
+9
+00:00:26,472 --> 00:00:28,159
+activar y para reinstalar.
+
+10
+00:00:28,939 --> 00:00:31,231
+Abra el instalador con doble clic.
+
+11
+00:00:31,311 --> 00:00:35,767
+Si Windows muestra un aviso de seguridad, pulse Más información y
+
+12
+00:00:35,847 --> 00:00:38,070
+después Ejecutar de todas formas.
+
+13
+00:00:38,150 --> 00:00:42,605
+Avance en el asistente, elija la carpeta de instalación o deje la
+
+14
+00:00:42,685 --> 00:00:45,885
+que propone el sistema, y espere a que termine.
+
+15
+00:00:45,965 --> 00:00:49,932
+Al finalizar, abra InventarioY desde el acceso directo del
+
+16
+00:00:50,012 --> 00:00:52,514
+escritorio o desde el menú de inicio.
+
+17
+00:00:53,294 --> 00:00:57,049
+La primera vez se abre la pantalla de configuración.
+
+18
+00:00:57,129 --> 00:00:59,409
+Escriba el nombre de su negocio.
+
+19
+00:00:59,489 --> 00:01:02,580
+Para el ejemplo usaremos Paladar La Cubana.
+
+20
+00:01:02,660 --> 00:01:07,447
+Después cree un PIN de cuatro dígitos y repítalo para confirmarlo.
+
+21
+00:01:07,527 --> 00:01:12,462
+Ese PIN será su llave de entrada, así que anótelo en un lugar seguro
+
+22
+00:01:12,542 --> 00:01:13,715
+y no lo comparta.
+
+23
+00:01:13,795 --> 00:01:15,780
+Pulse Configurar y Comenzar.
+
+24
+00:01:16,560 --> 00:01:19,559
+Al terminar, la aplicación pedirá su PIN.
+
+25
+00:01:19,639 --> 00:01:21,136
+Escríbalo y confirme.
+
+26
+00:01:21,216 --> 00:01:26,017
+Si aparece una ventana de identificación, introduzca el mismo PIN
+
+27
+00:01:26,097 --> 00:01:27,744
+para entrar como dueño.
+
+28
+00:01:27,824 --> 00:01:30,372
+Ya está dentro del panel principal.
+
+29
+00:01:30,452 --> 00:01:34,953
+Desde el menú lateral podrá abrir el almacén, las ventas, los
+
+30
+00:01:35,033 --> 00:01:37,281
+movimientos y la configuración.
+
+31
+00:01:38,061 --> 00:01:41,094
+La aplicación incluye una prueba de siete días.
+
+32
+00:01:41,174 --> 00:01:45,532
+Para continuar después de ese período, pulse Activar licencia en el
+
+33
+00:01:45,612 --> 00:01:46,712
+aviso superior.
+
+34
+00:01:46,605 --> 00:01:50,036
+Pegue la clave que le entregó su vendedor y confirme.
+
+35
+00:01:50,116 --> 00:01:54,143
+Si la clave es válida, el aviso desaparece y la licencia queda
+
+36
+00:01:54,223 --> 00:01:55,323
+activada.
+
+37
+00:01:55,018 --> 00:01:59,442
+Guarde la clave junto al comprobante de compra, porque la necesitará
+
+38
+00:01:59,522 --> 00:02:01,231
+si reinstala la aplicación.
+
+39
+00:02:02,011 --> 00:02:05,825
+Antes de empezar a cargar productos, haga un respaldo.
+
+40
+00:02:05,905 --> 00:02:09,936
+Vaya a Configuración y abra la sección Respaldo de Datos.
+
+41
+00:02:10,016 --> 00:02:11,522
+Pulse Respaldar ahora.
+
+42
+00:02:11,602 --> 00:02:16,065
+La aplicación guarda la copia en la carpeta indicada y conserva
+
+43
+00:02:16,145 --> 00:02:18,085
+varias versiones anteriores.
+
+44
+00:02:18,165 --> 00:02:22,917
+Repita este respaldo cada semana o antes de una importación grande.
+
+45
+00:02:23,697 --> 00:02:28,836
+Con la aplicación instalada, el negocio creado y la licencia activa,
+
+46
+00:02:28,916 --> 00:02:30,218
+ya puede comenzar.
+
+47
+00:02:30,298 --> 00:02:35,437
+En el próximo capítulo veremos cómo crear productos, materias primas
+
+48
+00:02:35,517 --> 00:02:39,966
+y recetas, y cómo cargar su inventario inicial desde Excel.
+
+49
+00:02:40,046 --> 00:02:41,146
+Nos vemos allí.
+

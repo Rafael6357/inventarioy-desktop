@@ -1,0 +1,104 @@
+1
+00:00:00,050 --> 00:00:03,804
+Capítulo 7: Devoluciones, caja y cierre del turno.
+
+2
+00:00:03,884 --> 00:00:09,095
+Las devoluciones, la anulación y los movimientos de caja quedan en el
+
+3
+00:00:09,175 --> 00:00:10,398
+cierre del turno.
+
+4
+00:00:11,178 --> 00:00:15,508
+En Cierre de Caja revise las ventas del turno, los descuentos y las
+
+5
+00:00:15,588 --> 00:00:16,688
+devoluciones.
+
+6
+00:00:16,444 --> 00:00:20,971
+Desde cada venta puede registrar una devolución o anularla pidiendo un
+
+7
+00:00:21,051 --> 00:00:22,151
+motivo.
+
+8
+00:00:21,841 --> 00:00:25,974
+La devolución con reposición devuelve el producto a tránsito; la
+
+9
+00:00:26,054 --> 00:00:28,738
+anulación también repone y deja auditoría.
+
+10
+00:00:29,518 --> 00:00:34,325
+El botón Caja permite registrar retiros, ingresos y propinas durante
+
+11
+00:00:34,405 --> 00:00:35,505
+el turno.
+
+12
+00:00:35,267 --> 00:00:39,211
+En el cierre indique el fondo inicial y los movimientos.
+
+13
+00:00:39,291 --> 00:00:44,242
+El total en caja se calcula con las ventas, el fondo, los retiros, los
+
+14
+00:00:44,322 --> 00:00:46,254
+ingresos y las devoluciones.
+
+15
+00:00:46,334 --> 00:00:51,212
+Si el efectivo contado no coincide, el sistema muestra la diferencia.
+
+16
+00:00:51,992 --> 00:00:56,103
+Dentro del cierre, cada venta del turno muestra sus totales y los
+
+17
+00:00:56,183 --> 00:00:59,649
+iconos para registrar una devolución o anular la venta.
+
+18
+00:00:59,729 --> 00:01:04,162
+La devolución pide las cantidades y si el producto vuelve a tránsito o
+
+19
+00:01:04,242 --> 00:01:05,645
+se registra como merma.
+
+20
+00:01:05,725 --> 00:01:09,320
+La anulación pide un motivo obligatorio y deja auditoría.
+
+21
+00:01:10,100 --> 00:01:14,652
+Recuerde: registre el fondo inicial al abrir; anote cada retiro,
+
+22
+00:01:14,732 --> 00:01:18,705
+ingreso o propina; y cuente el efectivo antes de cerrar.
+
+23
+00:01:18,785 --> 00:01:23,771
+Si hay diferencia, revise los movimientos y las devoluciones del turno
+
+24
+00:01:23,851 --> 00:01:25,870
+antes de confirmar el cierre.
+
+25
+00:01:26,650 --> 00:01:28,040
+Fin del capítulo 7.
+
+26
+00:01:28,120 --> 00:01:32,529
+En el próximo capítulo: Recetas y control de ingredientes.
+

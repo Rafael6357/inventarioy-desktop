@@ -4,7 +4,7 @@
 **Título del capítulo:** Instalación, primer uso y activación
 **Título para miniatura:** Instala InventarioY y deja tu negocio listo
 **Serie:** InventarioY en 12 capítulos (Uso real, español formal)
-**Duración objetivo:** 6 min 30 s (±30 s)
+**Duración objetivo:** 2 min 45 s (video piloto generado: 2:42)
 **Público:** dueño/a o encargado/a de un negocio cubano (paladar, cafetería, bodega, tienda).
 **Negocio demo:** Paladar La Cubana (datos ficticios).
 **Voz:** Piper `es_MX-claude-high` (femenina, neutra). Se ajusta velocidad a 1.0 y silencio entre frases 0.25 s.

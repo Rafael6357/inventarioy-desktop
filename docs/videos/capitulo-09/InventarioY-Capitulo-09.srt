@@ -1,0 +1,96 @@
+1
+00:00:00,050 --> 00:00:02,948
+Capítulo 9: Comandas y pantalla de Cocina.
+
+2
+00:00:03,028 --> 00:00:07,911
+Las comandas conectan la venta con la cocina y se actualizan en la red
+
+3
+00:00:07,991 --> 00:00:09,091
+local.
+
+4
+00:00:09,541 --> 00:00:13,426
+Cree las mesas en Configuración, con su nombre y zona.
+
+5
+00:00:13,506 --> 00:00:16,656
+Cada mesa mantiene una sola comanda abierta.
+
+6
+00:00:16,736 --> 00:00:21,575
+Si agrega productos después, al reenviar solo se mandan los nuevos,
+
+7
+00:00:21,655 --> 00:00:24,512
+sin duplicar lo que ya estaba en cocina.
+
+8
+00:00:25,292 --> 00:00:29,372
+En Ventas elija la mesa, agregue los productos y pulse Enviar a
+
+9
+00:00:29,452 --> 00:00:30,552
+cocina.
+
+10
+00:00:30,244 --> 00:00:34,588
+Puede cargar una comanda existente para cobrarla o seguir agregando
+
+11
+00:00:34,668 --> 00:00:35,768
+ítems.
+
+12
+00:00:35,461 --> 00:00:39,739
+Al cobrar la mesa se registra la venta, se descuenta el stock y la
+
+13
+00:00:39,819 --> 00:00:41,191
+comanda queda cerrada.
+
+14
+00:00:41,971 --> 00:00:46,575
+La pantalla Cocina muestra las comandas pendientes, en preparación y
+
+15
+00:00:46,655 --> 00:00:47,755
+listas.
+
+16
+00:00:47,481 --> 00:00:50,707
+Avance el estado con Iniciar, Listo y Entregado.
+
+17
+00:00:50,787 --> 00:00:55,114
+Se actualiza cada cinco segundos y puede abrirse desde otra PC o
+
+18
+00:00:55,194 --> 00:00:56,698
+tablet en la misma red.
+
+19
+00:00:57,478 --> 00:01:02,603
+Recuerde: una sola comanda abierta por mesa; envíe solo los productos
+
+20
+00:01:02,683 --> 00:01:05,545
+nuevos; y avance los estados en Cocina.
+
+21
+00:01:05,625 --> 00:01:10,524
+Al cobrar la mesa, la comanda se cierra y la venta queda enlazada.
+
+22
+00:01:10,604 --> 00:01:15,050
+Si cancela una comanda, la mesa queda libre para abrir otra.
+
+23
+00:01:15,830 --> 00:01:17,413
+Fin del capítulo 9.
+
+24
+00:01:17,493 --> 00:01:22,579
+En el próximo capítulo: Roles, PIN y permisos del personal.
+

@@ -34,3 +34,17 @@ tests/guia-report-data.json
 docs/*.html
 
 tools/
+
+# Videos: conservar solo entregables ligeros; los fuentes pesados quedan locales.
+docs/videos/_assets/
+docs/videos/**/raw/
+docs/videos/**/audio/
+docs/videos/**/slides/
+docs/videos/**/build/
+docs/videos/**/shots/
+docs/videos/**/*.mp4
+docs/videos/**/*.webm
+docs/videos/**/contact*.jpg
+docs/videos/**/frame-*.jpg
+docs/videos/**/*-last.jpg
+docs/videos/**/debug-*.png

@@ -1,0 +1,92 @@
+1
+00:00:00,050 --> 00:00:02,187
+Capítulo 5: Punto de venta.
+
+2
+00:00:02,267 --> 00:00:07,277
+El POS reúne catálogo, carrito, descuentos y cobro en una sola
+
+3
+00:00:07,357 --> 00:00:08,457
+pantalla.
+
+4
+00:00:09,042 --> 00:00:13,283
+En Ventas busque el producto por nombre, SKU o código de barras.
+
+5
+00:00:13,363 --> 00:00:17,064
+También puede usar un lector USB o la cámara del equipo.
+
+6
+00:00:17,144 --> 00:00:21,655
+El catálogo muestra el precio de la lista que corresponde a su rol y
+
+7
+00:00:21,735 --> 00:00:23,815
+el stock disponible en tránsito.
+
+8
+00:00:24,595 --> 00:00:27,618
+Pulse un producto para agregarlo al carrito.
+
+9
+00:00:27,698 --> 00:00:32,483
+Ajuste la cantidad según la unidad, aplique un descuento por ítem con
+
+10
+00:00:32,563 --> 00:00:34,880
+su motivo, o un descuento general.
+
+11
+00:00:34,960 --> 00:00:38,335
+El total y la ganancia se recalculan al instante.
+
+12
+00:00:39,115 --> 00:00:42,148
+Al pulsar Agregar Venta se abre el resumen.
+
+13
+00:00:42,228 --> 00:00:46,781
+Elija el tipo de venta, el vendedor y el cliente si corresponde.
+
+14
+00:00:46,861 --> 00:00:51,631
+Registre el desglose del pago en efectivo, transferencia, USD o EUR
+
+15
+00:00:51,711 --> 00:00:53,296
+según la configuración.
+
+16
+00:00:53,376 --> 00:00:57,350
+Si falta dinero, el sistema lo avisa antes de confirmar.
+
+17
+00:00:58,130 --> 00:01:02,598
+Recuerde: verifique la lista de precios del rol antes de cobrar; use
+
+18
+00:01:02,678 --> 00:01:06,878
+el lector o la cámara para evitar errores de código; y revise el
+
+19
+00:01:06,958 --> 00:01:08,082
+desglose del pago.
+
+20
+00:01:08,162 --> 00:01:12,764
+Si el cliente paga con USD, el sistema muestra el equivalente en CUP y
+
+21
+00:01:12,844 --> 00:01:15,038
+valida el faltante o el sobrepago.
+
+22
+00:01:15,818 --> 00:01:17,320
+Fin del capítulo 5.
+
+23
+00:01:17,400 --> 00:01:22,068
+En el próximo capítulo: Precios múltiples y cobro en USD.
+

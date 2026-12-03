@@ -1,0 +1,104 @@
+1
+00:00:00,050 --> 00:00:03,753
+Capítulo 12: Respaldos, reportes y buenas prácticas.
+
+2
+00:00:03,833 --> 00:00:08,628
+Un respaldo semanal y una revisión de reportes mantienen el negocio
+
+3
+00:00:08,708 --> 00:00:09,808
+bajo control.
+
+4
+00:00:10,354 --> 00:00:13,237
+En Configuración abra Respaldo de Datos.
+
+5
+00:00:13,317 --> 00:00:17,162
+Pulse Respaldar ahora para crear una copia inmediata.
+
+6
+00:00:17,242 --> 00:00:22,347
+La aplicación conserva varias copias y permite restaurar una anterior.
+
+7
+00:00:22,427 --> 00:00:27,087
+Haga respaldos semanales y antes de una importación grande o una
+
+8
+00:00:27,167 --> 00:00:28,267
+actualización.
+
+9
+00:00:28,904 --> 00:00:33,094
+En Gráficos revise la evolución de ventas y los productos más
+
+10
+00:00:33,174 --> 00:00:34,274
+vendidos.
+
+11
+00:00:34,014 --> 00:00:37,224
+En Análisis compare períodos y detecte cambios.
+
+12
+00:00:37,304 --> 00:00:41,915
+Los reportes de Ventas, Cierres, Inventario y Movimientos se pueden
+
+13
+00:00:41,995 --> 00:00:43,875
+imprimir o guardar como PDF.
+
+14
+00:00:44,655 --> 00:00:49,535
+Use esta información para decidir compras, ajustar precios y detectar
+
+15
+00:00:49,615 --> 00:00:50,715
+mermas.
+
+16
+00:00:50,478 --> 00:00:54,926
+Mantenga la licencia activa, los PIN actualizados y un respaldo
+
+17
+00:00:55,006 --> 00:00:56,106
+reciente.
+
+18
+00:00:55,869 --> 00:01:00,821
+Con esas prácticas, InventarioY acompaña el crecimiento de su negocio.
+
+19
+00:01:01,601 --> 00:01:06,387
+Recuerde: respalde cada semana y antes de cambios importantes; revise
+
+20
+00:01:06,467 --> 00:01:11,041
+los reportes al cerrar el mes; y mantenga la licencia y los PIN al
+
+21
+00:01:11,121 --> 00:01:12,221
+día.
+
+22
+00:01:11,967 --> 00:01:16,541
+Guarde una copia del respaldo fuera del equipo, por ejemplo en una
+
+23
+00:01:16,621 --> 00:01:20,913
+memoria USB, para proteger los datos ante una falla del disco.
+
+24
+00:01:21,693 --> 00:01:23,048
+Fin del capítulo 12.
+
+25
+00:01:23,128 --> 00:01:27,499
+Con estas prácticas, InventarioY acompaña el crecimiento de su
+
+26
+00:01:27,579 --> 00:01:28,679
+negocio.
+
