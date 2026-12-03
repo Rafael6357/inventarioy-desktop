@@ -48,15 +48,15 @@ const SCENES = [
     text: 'Abra el instalador con doble clic. Si Windows muestra un aviso de seguridad, pulse Más información y después Ejecutar de todas formas. Avance en el asistente, elija la carpeta de instalación o deje la que propone el sistema, y espere a que termine. Al finalizar, abra InventarioY desde el acceso directo del escritorio o desde el menú de inicio.',
   },
   {
-    id: '03-setup', kind: 'clip', source: 'setup.webm', zoom: 1.45,
+    id: '03-setup', kind: 'clip', source: 'setup.webm',
     text: 'La primera vez se abre la pantalla de configuración. Escriba el nombre de su negocio. Para el ejemplo usaremos Paladar La Cubana. Después cree un PIN de cuatro dígitos y repítalo para confirmarlo. Ese PIN será su llave de entrada, así que anótelo en un lugar seguro y no lo comparta. Pulse Configurar y Comenzar.',
   },
   {
-    id: '04-login', kind: 'clip', source: 'login.webm', zoom: 1.45,
+    id: '04-login', kind: 'clip', source: 'login.webm',
     text: 'Al terminar, la aplicación pedirá su PIN. Escríbalo y confirme. Si aparece una ventana de identificación, introduzca el mismo PIN para entrar como dueño. Ya está dentro del panel principal. Desde el menú lateral podrá abrir el almacén, las ventas, los movimientos y la configuración.',
   },
   {
-    id: '05-license', kind: 'clip', source: 'license.webm', extraSource: 'dashboard-after.webm', zoom: 1.35,
+    id: '05-license', kind: 'clip', source: 'license.webm', extraSource: 'dashboard-after.webm',
     text: 'La aplicación incluye una prueba de siete días. Para continuar después de ese período, pulse Activar licencia en el aviso superior. Pegue la clave que le entregó su vendedor y confirme. Si la clave es válida, el aviso desaparece y la licencia queda activada. Guarde la clave junto al comprobante de compra, porque la necesitará si reinstala la aplicación.',
   },
   {
