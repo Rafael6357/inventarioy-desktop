@@ -6,6 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { chromium } from 'playwright';
 import { chapters } from './serie-capitulos.mjs';
 import { extras } from './serie-extras.mjs';
+import { buildEntries, writeAss, writeSrt } from './subtitle-style.mjs';
 
 const ROOT = process.cwd();
 const FF = path.join(ROOT, 'tools/ffmpeg/ffmpeg-9.1-essentials_build/bin/ffmpeg.exe');
@@ -175,7 +176,7 @@ for (const ch of list) {
     } else {
       if (!fs.existsSync(s.image)) throw new Error(`Falta captura ${s.image}`);
       run(FF, ['-y', '-loop', '1', '-i', s.image, '-t', String(dur),
-        '-vf', `scale=1920:1080,zoompan=z='min(1.0+0.00035*on,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=30,format=yuv420p,fade=t=in:st=0:d=0.35,fade=t=out:st=${(dur - 0.45).toFixed(3)}:d=0.45`,
+        '-vf', `scale=1920:1080,format=yuv420p,fade=t=in:st=0:d=0.35,fade=t=out:st=${(dur - 0.45).toFixed(3)}:d=0.45`,
         '-r', '30', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', out]);
     }
     built.push({ ...s, file: out, dur });
@@ -195,29 +196,19 @@ for (const ch of list) {
   run(FF, ['-y', ...inputs, '-filter_complex', `${filters};${concat}`, '-map', '[out]', '-ar', '48000', '-ac', '2', narration]);
 
   // 5) Subtítulos.
-  const srt = path.join(base, `InventarioY-Capitulo-${ch.id}.srt`);
-  let idx = 1, t0 = 0, srtText = '';
-  for (const b of built) {
-    const parts = chunks(b.text);
-    const weights = parts.map((p) => Math.max(12, p.length));
-    const totalW = weights.reduce((a, c) => a + c, 0);
-    let cursor = t0 + 0.05;
-    for (let i = 0; i < parts.length; i++) {
-      const d = (weights[i] / totalW) * b.audioDur;
-      srtText += `${idx++}\n${fmt(cursor)} --> ${fmt(cursor + Math.max(1.1, d - 0.08))}\n${parts[i]}\n\n`;
-      cursor += d;
-    }
-    t0 += b.dur;
-  }
-  fs.writeFileSync(srt, srtText, 'utf8');
+  const ass = path.join(base, `InventarioY-Capitulo-${ch.id}.ass`);
+const srt = path.join(base, `InventarioY-Capitulo-${ch.id}.srt`);
+const entries = buildEntries(built);
+await writeAss(entries, ass);
+await writeSrt(entries, srt);
 
   // 6) Exportación final.
   const final = path.join(base, `InventarioY-Capitulo-${ch.id}.mp4`);
-  const subsRel = path.relative(ROOT, srt).replace(/\\/g, '/');
+  const subsRel = path.relative(ROOT, ass).replace(/\\/g, '/');
   run(FF, ['-y', '-i', videoOnly, '-i', narration, '-stream_loop', '-1', '-i', MUSIC,
     '-filter_complex', '[1:a]volume=1.0[n];[2:a]volume=0.24[m];[n][m]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[a]',
     '-map', '0:v', '-map', '[a]',
-    '-vf', `subtitles=${subsRel}:force_style='FontName=Arial,FontSize=12,PrimaryColour=&H00FFFFFF,OutlineColour=&H00101010,BorderStyle=1,Outline=2,Shadow=0,MarginV=22,MarginL=90,MarginR=90,Alignment=2'`,
+    '-vf', `subtitles=${subsRel}`,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
     '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', final]);
   console.log(`[OK] ${final} (${total.toFixed(1)}s)`);

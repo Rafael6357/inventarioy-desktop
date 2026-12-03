@@ -1,196 +1,216 @@
 1
-00:00:00,050 --> 00:00:01,150
+00:00:00,050 --> 00:00:01,250
 InventarioY.
 
 2
 00:00:01,119 --> 00:00:05,580
-Capítulo uno: instalación, primer uso y activación.
+Capítulo uno: instalación,
+primer uso y activación.
 
 3
-00:00:06,360 --> 00:00:10,765
-InventarioY se instala en una computadora con Windows diez u once,
+00:00:06,360 --> 00:00:11,631
+InventarioY se instala en una computadora
+con Windows diez u once, de sesenta y
 
 4
-00:00:10,845 --> 00:00:12,463
-de sesenta y cuatro bits.
+00:00:11,711 --> 00:00:12,911
+cuatro bits.
 
 5
-00:00:12,543 --> 00:00:15,657
-No necesita conexión a internet para funcionar.
+00:00:12,524 --> 00:00:15,628
+No necesita conexión a
+internet para funcionar.
 
 6
-00:00:15,737 --> 00:00:20,209
-En la carpeta de entrega encontrará el instalador, el manual de uso
+00:00:15,708 --> 00:00:20,505
+En la carpeta de entrega encontrará
+el instalador, el manual de uso y la
 
 7
-00:00:20,289 --> 00:00:22,044
-y la plantilla de licencia.
+00:00:20,585 --> 00:00:21,995
+plantilla de licencia.
 
 8
-00:00:22,124 --> 00:00:26,392
-Guarde esa carpeta en un lugar seguro, porque la necesitará para
+00:00:22,075 --> 00:00:27,346
+Guarde esa carpeta en un lugar seguro,
+porque la necesitará para activar y para
 
 9
-00:00:26,472 --> 00:00:28,159
-activar y para reinstalar.
+00:00:27,426 --> 00:00:28,626
+reinstalar.
 
 10
 00:00:28,939 --> 00:00:31,231
 Abra el instalador con doble clic.
 
 11
-00:00:31,311 --> 00:00:35,767
-Si Windows muestra un aviso de seguridad, pulse Más información y
+00:00:31,311 --> 00:00:36,325
+Si Windows muestra un aviso de seguridad,
+pulse Más información y después
 
 12
-00:00:35,847 --> 00:00:38,070
-después Ejecutar de todas formas.
+00:00:36,405 --> 00:00:38,070
+Ejecutar de todas formas.
 
 13
-00:00:38,150 --> 00:00:42,605
-Avance en el asistente, elija la carpeta de instalación o deje la
+00:00:38,150 --> 00:00:43,652
+Avance en el asistente, elija la carpeta
+de instalación o deje la que propone el
 
 14
-00:00:42,685 --> 00:00:45,885
-que propone el sistema, y espere a que termine.
+00:00:43,732 --> 00:00:45,885
+sistema, y espere a que termine.
 
 15
-00:00:45,965 --> 00:00:49,932
-Al finalizar, abra InventarioY desde el acceso directo del
+00:00:45,965 --> 00:00:51,467
+Al finalizar, abra InventarioY desde el
+acceso directo del escritorio o desde el
 
 16
-00:00:50,012 --> 00:00:52,514
-escritorio o desde el menú de inicio.
+00:00:51,547 --> 00:00:52,747
+menú de inicio.
 
 17
-00:00:53,294 --> 00:00:57,049
-La primera vez se abre la pantalla de configuración.
+00:00:53,294 --> 00:00:57,012
+La primera vez se abre la
+pantalla de configuración.
 
 18
-00:00:57,129 --> 00:00:59,409
+00:00:57,092 --> 00:00:59,348
 Escriba el nombre de su negocio.
 
 19
-00:00:59,489 --> 00:01:02,580
+00:00:59,428 --> 00:01:02,489
 Para el ejemplo usaremos Paladar La Cubana.
 
 20
-00:01:02,660 --> 00:01:07,447
-Después cree un PIN de cuatro dígitos y repítalo para confirmarlo.
+00:01:02,569 --> 00:01:07,309
+Después cree un PIN de cuatro
+dígitos y repítalo para confirmarlo.
 
 21
-00:01:07,527 --> 00:01:12,462
-Ese PIN será su llave de entrada, así que anótelo en un lugar seguro
+00:01:07,389 --> 00:01:12,859
+Ese PIN será su llave de entrada, así
+que anótelo en un lugar seguro y no lo
 
 22
-00:01:12,542 --> 00:01:13,715
-y no lo comparta.
+00:01:12,939 --> 00:01:14,139
+comparta.
 
 23
-00:01:13,795 --> 00:01:15,780
+00:01:13,815 --> 00:01:15,780
 Pulse Configurar y Comenzar.
 
 24
-00:01:16,560 --> 00:01:19,559
+00:01:16,560 --> 00:01:19,548
 Al terminar, la aplicación pedirá su PIN.
 
 25
-00:01:19,639 --> 00:01:21,136
+00:01:19,628 --> 00:01:21,119
 Escríbalo y confirme.
 
 26
-00:01:21,216 --> 00:01:26,017
-Si aparece una ventana de identificación, introduzca el mismo PIN
+00:01:21,199 --> 00:01:26,880
+Si aparece una ventana de identificación,
+introduzca el mismo PIN para entrar
 
 27
-00:01:26,097 --> 00:01:27,744
-para entrar como dueño.
+00:01:26,960 --> 00:01:28,160
+como dueño.
 
 28
-00:01:27,824 --> 00:01:30,372
+00:01:27,858 --> 00:01:30,397
 Ya está dentro del panel principal.
 
 29
-00:01:30,452 --> 00:01:34,953
-Desde el menú lateral podrá abrir el almacén, las ventas, los
+00:01:30,477 --> 00:01:36,233
+Desde el menú lateral podrá abrir el
+almacén, las ventas, los movimientos y la
 
 30
-00:01:35,033 --> 00:01:37,281
-movimientos y la configuración.
+00:01:36,313 --> 00:01:37,513
+configuración.
 
 31
-00:01:38,061 --> 00:01:41,094
-La aplicación incluye una prueba de siete días.
+00:01:38,061 --> 00:01:41,085
+La aplicación incluye
+una prueba de siete días.
 
 32
-00:01:41,174 --> 00:01:45,532
-Para continuar después de ese período, pulse Activar licencia en el
+00:01:41,165 --> 00:01:45,907
+Para continuar después de ese período,
+pulse Activar licencia en el aviso
 
 33
-00:01:45,612 --> 00:01:46,712
-aviso superior.
+00:01:45,987 --> 00:01:47,187
+superior.
 
 34
-00:01:46,605 --> 00:01:50,036
-Pegue la clave que le entregó su vendedor y confirme.
+00:01:46,779 --> 00:01:50,200
+Pegue la clave que le entregó
+su vendedor y confirme.
 
 35
-00:01:50,116 --> 00:01:54,143
-Si la clave es válida, el aviso desaparece y la licencia queda
+00:01:50,280 --> 00:01:54,956
+Si la clave es válida, el aviso
+desaparece y la licencia queda activada.
 
 36
-00:01:54,223 --> 00:01:55,323
-activada.
+00:01:55,036 --> 00:01:59,645
+Guarde la clave junto al comprobante
+de compra, porque la necesitará si
 
 37
-00:01:55,018 --> 00:01:59,442
-Guarde la clave junto al comprobante de compra, porque la necesitará
+00:01:59,725 --> 00:02:01,231
+reinstala la aplicación.
 
 38
-00:01:59,522 --> 00:02:01,231
-si reinstala la aplicación.
+00:02:02,011 --> 00:02:05,812
+Antes de empezar a cargar
+productos, haga un respaldo.
 
 39
-00:02:02,011 --> 00:02:05,825
-Antes de empezar a cargar productos, haga un respaldo.
+00:02:05,892 --> 00:02:09,908
+Vaya a Configuración y abra
+la sección Respaldo de Datos.
 
 40
-00:02:05,905 --> 00:02:09,936
-Vaya a Configuración y abra la sección Respaldo de Datos.
-
-41
-00:02:10,016 --> 00:02:11,522
+00:02:09,988 --> 00:02:11,489
 Pulse Respaldar ahora.
 
+41
+00:02:11,569 --> 00:02:17,239
+La aplicación guarda la copia en la carpeta
+indicada y conserva varias versiones
+
 42
-00:02:11,602 --> 00:02:16,065
-La aplicación guarda la copia en la carpeta indicada y conserva
+00:02:17,319 --> 00:02:18,519
+anteriores.
 
 43
-00:02:16,145 --> 00:02:18,085
-varias versiones anteriores.
+00:02:18,181 --> 00:02:22,917
+Repita este respaldo cada semana
+o antes de una importación grande.
 
 44
-00:02:18,165 --> 00:02:22,917
-Repita este respaldo cada semana o antes de una importación grande.
+00:02:23,697 --> 00:02:29,450
+Con la aplicación instalada, el negocio
+creado y la licencia activa, ya puede
 
 45
-00:02:23,697 --> 00:02:28,836
-Con la aplicación instalada, el negocio creado y la licencia activa,
+00:02:29,530 --> 00:02:30,730
+comenzar.
 
 46
-00:02:28,916 --> 00:02:30,218
-ya puede comenzar.
+00:02:30,439 --> 00:02:36,344
+En el próximo capítulo veremos cómo crear
+productos, materias primas y recetas,
 
 47
-00:02:30,298 --> 00:02:35,437
-En el próximo capítulo veremos cómo crear productos, materias primas
+00:02:36,424 --> 00:02:39,981
+y cómo cargar su inventario
+inicial desde Excel.
 
 48
-00:02:35,517 --> 00:02:39,966
-y recetas, y cómo cargar su inventario inicial desde Excel.
-
-49
-00:02:40,046 --> 00:02:41,146
+00:02:40,061 --> 00:02:41,261
 Nos vemos allí.
-

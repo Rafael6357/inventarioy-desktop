@@ -1,92 +1,101 @@
 1
 00:00:00,050 --> 00:00:04,929
-Capítulo 11: Multi-caja: varias PC y tablets en la misma red.
+Capítulo 11: Multi-caja: varias
+PC y tablets en la misma red.
 
 2
 00:00:05,009 --> 00:00:09,969
-Varias cajas pueden vender al mismo tiempo sin duplicar stock.
+Varias cajas pueden vender al
+mismo tiempo sin duplicar stock.
 
 3
 00:00:10,749 --> 00:00:14,952
-En Configuración registre cada caja o punto de cobro del local.
+En Configuración registre cada
+caja o punto de cobro del local.
 
 4
-00:00:15,032 --> 00:00:19,371
-Cada dispositivo elige su caja al conectar por la red local y las
+00:00:15,032 --> 00:00:20,323
+Cada dispositivo elige su caja al conectar
+por la red local y las ventas quedan
 
 5
-00:00:19,451 --> 00:00:22,363
-ventas quedan etiquetadas para los reportes.
+00:00:20,403 --> 00:00:22,363
+etiquetadas para los reportes.
 
 6
-00:00:23,143 --> 00:00:27,887
-La PC principal sirve la aplicación a las tablets y celulares de la
+00:00:23,143 --> 00:00:28,702
+La PC principal sirve la aplicación a
+las tablets y celulares de la misma red.
 
 7
-00:00:27,967 --> 00:00:29,067
-misma red.
+00:00:28,782 --> 00:00:34,268
+El servidor valida el stock de forma
+atómica: si dos cajas intentan vender la
 
 8
-00:00:28,831 --> 00:00:33,575
-El servidor valida el stock de forma atómica: si dos cajas intentan
+00:00:34,348 --> 00:00:36,871
+última unidad, solo una lo consigue.
 
 9
-00:00:33,655 --> 00:00:36,887
-vender la última unidad, solo una lo consigue.
+00:00:36,951 --> 00:00:40,703
+Sin la PC principal encendida,
+las demás no conectan.
 
 10
-00:00:36,967 --> 00:00:40,703
-Sin la PC principal encendida, las demás no conectan.
+00:00:41,483 --> 00:00:46,498
+La misma red local permite que la
+pantalla de Cocina y las cajas compartan
 
 11
-00:00:41,483 --> 00:00:45,810
-La misma red local permite que la pantalla de Cocina y las cajas
+00:00:46,578 --> 00:00:48,702
+comandas y stock en tiempo real.
 
 12
-00:00:45,890 --> 00:00:48,702
-compartan comandas y stock en tiempo real.
+00:00:48,782 --> 00:00:52,076
+La PC principal debe estar
+encendida y conectada.
 
 13
-00:00:48,782 --> 00:00:52,076
-La PC principal debe estar encendida y conectada.
+00:00:52,156 --> 00:00:57,240
+Configure una caja por dispositivo para
+que las ventas y los cierres queden
 
 14
-00:00:52,156 --> 00:00:56,758
-Configure una caja por dispositivo para que las ventas y los cierres
+00:00:57,320 --> 00:00:59,031
+separados en los reportes.
 
 15
-00:00:56,838 --> 00:00:59,031
-queden separados en los reportes.
+00:00:59,811 --> 00:01:05,222
+Recuerde: una caja por dispositivo;
+todos en la misma red; y la PC principal
 
 16
-00:00:59,811 --> 00:01:04,652
-Recuerde: una caja por dispositivo; todos en la misma red; y la PC
+00:01:05,302 --> 00:01:06,502
+encendida.
 
 17
-00:01:04,732 --> 00:01:06,144
-principal encendida.
+00:01:06,169 --> 00:01:11,435
+No exponga la aplicación a internet:
+está diseñada para la red interna del
 
 18
-00:01:06,224 --> 00:01:11,364
-No exponga la aplicación a internet: está diseñada para la red interna
+00:01:11,515 --> 00:01:12,715
+negocio.
 
 19
-00:01:11,444 --> 00:01:12,544
-del negocio.
+00:01:12,382 --> 00:01:17,432
+Si una tablet no conecta, revise la
+dirección IP y el firewall de la PC
 
 20
-00:01:12,339 --> 00:01:17,330
-Si una tablet no conecta, revise la dirección IP y el firewall de la
+00:01:17,512 --> 00:01:18,712
+principal.
 
 21
-00:01:17,410 --> 00:01:18,510
-PC principal.
-
-22
 00:01:19,079 --> 00:01:20,549
 Fin del capítulo 11.
 
-23
+22
 00:01:20,629 --> 00:01:25,434
-En el próximo capítulo: Respaldos, reportes y buenas prácticas.
-
+En el próximo capítulo: Respaldos,
+reportes y buenas prácticas.

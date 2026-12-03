@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:04.93,Default,,0,0,0,,{\blur1.5}Capítulo 11: Multi-caja: varias\NPC y tablets en la misma red.
+Dialogue: 0,0:00:05.01,0:00:09.97,Default,,0,0,0,,{\blur1.5}Varias cajas pueden vender al\Nmismo tiempo sin duplicar stock.
+Dialogue: 0,0:00:10.75,0:00:14.95,Default,,0,0,0,,{\blur1.5}En Configuración registre cada\Ncaja o punto de cobro del local.
+Dialogue: 0,0:00:15.03,0:00:20.32,Default,,0,0,0,,{\blur1.5}Cada dispositivo elige su caja al conectar\Npor la red local y las ventas quedan
+Dialogue: 0,0:00:20.40,0:00:22.36,Default,,0,0,0,,{\blur1.5}etiquetadas para los reportes.
+Dialogue: 0,0:00:23.14,0:00:28.70,Default,,0,0,0,,{\blur1.5}La PC principal sirve la aplicación a\Nlas tablets y celulares de la misma red.
+Dialogue: 0,0:00:28.78,0:00:34.27,Default,,0,0,0,,{\blur1.5}El servidor valida el stock de forma\Natómica: si dos cajas intentan vender la
+Dialogue: 0,0:00:34.35,0:00:36.87,Default,,0,0,0,,{\blur1.5}última unidad, solo una lo consigue.
+Dialogue: 0,0:00:36.95,0:00:40.70,Default,,0,0,0,,{\blur1.5}Sin la PC principal encendida,\Nlas demás no conectan.
+Dialogue: 0,0:00:41.48,0:00:46.50,Default,,0,0,0,,{\blur1.5}La misma red local permite que la\Npantalla de Cocina y las cajas compartan
+Dialogue: 0,0:00:46.58,0:00:48.70,Default,,0,0,0,,{\blur1.5}comandas y stock en tiempo real.
+Dialogue: 0,0:00:48.78,0:00:52.08,Default,,0,0,0,,{\blur1.5}La PC principal debe estar\Nencendida y conectada.
+Dialogue: 0,0:00:52.16,0:00:57.24,Default,,0,0,0,,{\blur1.5}Configure una caja por dispositivo para\Nque las ventas y los cierres queden
+Dialogue: 0,0:00:57.32,0:00:59.03,Default,,0,0,0,,{\blur1.5}separados en los reportes.
+Dialogue: 0,0:00:59.81,0:01:05.22,Default,,0,0,0,,{\blur1.5}Recuerde: una caja por dispositivo;\Ntodos en la misma red; y la PC principal
+Dialogue: 0,0:01:05.30,0:01:06.50,Default,,0,0,0,,{\blur1.5}encendida.
+Dialogue: 0,0:01:06.17,0:01:11.44,Default,,0,0,0,,{\blur1.5}No exponga la aplicación a internet:\Nestá diseñada para la red interna del
+Dialogue: 0,0:01:11.52,0:01:12.72,Default,,0,0,0,,{\blur1.5}negocio.
+Dialogue: 0,0:01:12.38,0:01:17.43,Default,,0,0,0,,{\blur1.5}Si una tablet no conecta, revise la\Ndirección IP y el firewall de la PC
+Dialogue: 0,0:01:17.51,0:01:18.71,Default,,0,0,0,,{\blur1.5}principal.
+Dialogue: 0,0:01:19.08,0:01:20.55,Default,,0,0,0,,{\blur1.5}Fin del capítulo 11.
+Dialogue: 0,0:01:20.63,0:01:25.43,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Respaldos,\Nreportes y buenas prácticas.

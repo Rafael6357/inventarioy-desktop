@@ -1,96 +1,105 @@
 1
-00:00:00,050 --> 00:00:02,812
+00:00:00,050 --> 00:00:02,678
 Capítulo 2: Inventario y productos.
 
 2
-00:00:02,892 --> 00:00:08,496
-El catálogo es la base de todo el sistema: productos, materias primas,
+00:00:02,758 --> 00:00:08,866
+El catálogo es la base de todo el sistema:
+productos, materias primas, precios y
 
 3
-00:00:08,576 --> 00:00:09,795
-precios y stock.
+00:00:08,946 --> 00:00:10,146
+stock.
 
 4
-00:00:10,575 --> 00:00:14,970
-La pantalla Almacén muestra el disponible, el tránsito, el costo
+00:00:10,575 --> 00:00:15,879
+La pantalla Almacén muestra el disponible,
+el tránsito, el costo unitario, el
 
 5
-00:00:15,050 --> 00:00:18,676
-unitario, el total y los parámetros de cada producto.
+00:00:15,959 --> 00:00:18,676
+total y los parámetros de cada producto.
 
 6
-00:00:18,756 --> 00:00:23,221
-Use los filtros para encontrar un artículo por nombre, categoría,
+00:00:18,756 --> 00:00:24,269
+Use los filtros para encontrar un artículo
+por nombre, categoría, estado o tipo,
 
 7
-00:00:23,301 --> 00:00:26,717
-estado o tipo, y revise las alertas de stock bajo.
+00:00:24,349 --> 00:00:26,717
+y revise las alertas de stock bajo.
 
 8
 00:00:27,497 --> 00:00:32,151
-En Inventario registre productos individuales o materias primas.
+En Inventario registre productos
+individuales o materias primas.
 
 9
-00:00:32,231 --> 00:00:37,108
-Complete el nombre, la categoría, la unidad de medida, el costo, el
+00:00:32,231 --> 00:00:37,847
+Complete el nombre, la categoría, la
+unidad de medida, el costo, el precio de
 
 10
-00:00:37,188 --> 00:00:41,176
-precio de venta, el stock mínimo y la cantidad inicial.
+00:00:37,927 --> 00:00:41,176
+venta, el stock mínimo
+y la cantidad inicial.
 
 11
 00:00:41,256 --> 00:00:45,985
-Marque si es gasto variable o consumo directo cuando corresponda.
+Marque si es gasto variable o
+consumo directo cuando corresponda.
 
 12
-00:00:46,765 --> 00:00:51,467
-Cada producto guarda su costo, su precio base, el precio por lista y
+00:00:46,765 --> 00:00:52,289
+Cada producto guarda su costo, su precio
+base, el precio por lista y un precio
 
 13
-00:00:51,547 --> 00:00:53,648
-un precio de referencia en USD.
+00:00:52,369 --> 00:00:53,798
+de referencia en USD.
 
 14
-00:00:53,728 --> 00:00:58,360
-Al editarlo puede ajustar el stock mínimo, el punto de reorden y la
+00:00:53,878 --> 00:00:59,043
+Al editarlo puede ajustar el stock
+mínimo, el punto de reorden y la foto.
 
 15
-00:00:58,440 --> 00:00:59,540
-foto.
+00:00:59,123 --> 00:01:04,575
+Mantenga el costo actualizado: las
+recetas y los reportes de ganancia lo usan
 
 16
-00:00:59,283 --> 00:01:04,056
-Mantenga el costo actualizado: las recetas y los reportes de ganancia
+00:01:04,655 --> 00:01:06,658
+para calcular el margen real.
 
 17
-00:01:04,136 --> 00:01:06,658
-lo usan para calcular el margen real.
+00:01:07,438 --> 00:01:12,610
+Recuerde: use una unidad de medida
+coherente para comprar y vender; revise el
 
 18
-00:01:07,438 --> 00:01:11,985
-Recuerde: use una unidad de medida coherente para comprar y vender;
+00:01:12,690 --> 00:01:17,521
+stock mínimo para recibir alertas; y
+actualice el costo cuando cambie el
 
 19
-00:01:12,065 --> 00:01:16,473
-revise el stock mínimo para recibir alertas; y actualice el costo
+00:01:17,601 --> 00:01:18,801
+proveedor.
 
 20
-00:01:16,553 --> 00:01:18,337
-cuando cambie el proveedor.
+00:01:18,420 --> 00:01:23,319
+Un catálogo ordenado hace que las
+ventas, las recetas y los reportes sean
 
 21
-00:01:18,417 --> 00:01:23,033
-Un catálogo ordenado hace que las ventas, las recetas y los reportes
+00:01:23,399 --> 00:01:24,599
+confiables.
 
 22
-00:01:23,113 --> 00:01:24,213
-sean confiables.
-
-23
 00:01:24,917 --> 00:01:26,335
 Fin del capítulo 2.
 
-24
+23
 00:01:26,415 --> 00:01:30,750
-En el próximo capítulo: Importar inventario desde Excel.
-
+En el próximo capítulo:
+Importar inventario desde Excel.

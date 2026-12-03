@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.62,Default,,0,0,0,,{\blur1.5}Capítulo 4: Movimientos y tránsito.
+Dialogue: 0,0:00:02.70,0:00:06.93,Default,,0,0,0,,{\blur1.5}Cada cambio de stock queda\Nregistrado y se puede auditar.
+Dialogue: 0,0:00:07.71,0:00:12.12,Default,,0,0,0,,{\blur1.5}En Movimientos consulte entradas,\Nsalidas, mermas y ajustes.
+Dialogue: 0,0:00:12.20,0:00:17.29,Default,,0,0,0,,{\blur1.5}La columna Balance muestra el stock\Njusto después de cada movimiento.
+Dialogue: 0,0:00:17.37,0:00:23.28,Default,,0,0,0,,{\blur1.5}Puede filtrar por producto, tipo y fecha,\Nexportar a Excel o generar un PDF para
+Dialogue: 0,0:00:23.36,0:00:24.56,Default,,0,0,0,,{\blur1.5}imprimir.
+Dialogue: 0,0:00:24.96,0:00:30.08,Default,,0,0,0,,{\blur1.5}Cuando envía mercancía a producción o a\Ncocina, el producto sale del almacén y
+Dialogue: 0,0:00:30.16,0:00:31.36,Default,,0,0,0,,{\blur1.5}entra en tránsito.
+Dialogue: 0,0:00:31.37,0:00:36.56,Default,,0,0,0,,{\blur1.5}Las ventas consumen ese tránsito; por\Neso el disponible del almacén no baja dos
+Dialogue: 0,0:00:36.64,0:00:37.84,Default,,0,0,0,,{\blur1.5}veces.
+Dialogue: 0,0:00:37.44,0:00:41.77,Default,,0,0,0,,{\blur1.5}Las devoluciones con reposición\Nvuelven a tránsito, no al almacén.
+Dialogue: 0,0:00:42.55,0:00:47.79,Default,,0,0,0,,{\blur1.5}El disponible es lo que nunca salió del\Nalmacén; el tránsito es lo que ya salió
+Dialogue: 0,0:00:47.87,0:00:49.55,Default,,0,0,0,,{\blur1.5}hacia producción o cocina.
+Dialogue: 0,0:00:49.63,0:00:52.98,Default,,0,0,0,,{\blur1.5}La venta descuenta del\Ntránsito, no del disponible.
+Dialogue: 0,0:00:53.06,0:00:57.63,Default,,0,0,0,,{\blur1.5}Por eso, antes de vender, asegúrese\Nde que el producto tenga tránsito
+Dialogue: 0,0:00:57.71,0:00:58.91,Default,,0,0,0,,{\blur1.5}suficiente.
+Dialogue: 0,0:00:58.52,0:01:02.14,Default,,0,0,0,,{\blur1.5}Si no lo tiene, registre una\Nsalida a tránsito primero.
+Dialogue: 0,0:01:02.92,0:01:08.04,Default,,0,0,0,,{\blur1.5}Recuerde: toda entrada, salida, merma\No ajuste debe quedar registrada con su
+Dialogue: 0,0:01:08.12,0:01:09.32,Default,,0,0,0,,{\blur1.5}motivo.
+Dialogue: 0,0:01:08.94,0:01:14.12,Default,,0,0,0,,{\blur1.5}Revise el balance después de cada\Noperación y use los filtros para auditar un
+Dialogue: 0,0:01:14.20,0:01:15.40,Default,,0,0,0,,{\blur1.5}producto.
+Dialogue: 0,0:01:15.02,0:01:20.07,Default,,0,0,0,,{\blur1.5}Un movimiento mal registrado se corrige\Ncon otro movimiento, no borrando el
+Dialogue: 0,0:01:20.15,0:01:21.35,Default,,0,0,0,,{\blur1.5}historial.
+Dialogue: 0,0:01:21.67,0:01:23.26,Default,,0,0,0,,{\blur1.5}Fin del capítulo 4.
+Dialogue: 0,0:01:23.34,0:01:26.69,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Punto de venta.

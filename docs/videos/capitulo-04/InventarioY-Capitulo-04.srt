@@ -4,91 +4,105 @@ Capítulo 4: Movimientos y tránsito.
 
 2
 00:00:02,697 --> 00:00:06,927
-Cada cambio de stock queda registrado y se puede auditar.
+Cada cambio de stock queda
+registrado y se puede auditar.
 
 3
-00:00:07,707 --> 00:00:12,182
-En Movimientos consulte entradas, salidas, mermas y ajustes.
+00:00:07,707 --> 00:00:12,120
+En Movimientos consulte entradas,
+salidas, mermas y ajustes.
 
 4
-00:00:12,262 --> 00:00:17,419
-La columna Balance muestra el stock justo después de cada movimiento.
+00:00:12,200 --> 00:00:17,287
+La columna Balance muestra el stock
+justo después de cada movimiento.
 
 5
-00:00:17,499 --> 00:00:22,581
-Puede filtrar por producto, tipo y fecha, exportar a Excel o generar
+00:00:17,367 --> 00:00:23,277
+Puede filtrar por producto, tipo y fecha,
+exportar a Excel o generar un PDF para
 
 6
-00:00:22,661 --> 00:00:24,175
-un PDF para imprimir.
+00:00:23,357 --> 00:00:24,557
+imprimir.
 
 7
-00:00:24,955 --> 00:00:29,527
-Cuando envía mercancía a producción o a cocina, el producto sale del
+00:00:24,955 --> 00:00:30,085
+Cuando envía mercancía a producción o a
+cocina, el producto sale del almacén y
 
 8
-00:00:29,607 --> 00:00:31,442
-almacén y entra en tránsito.
+00:00:30,165 --> 00:00:31,365
+entra en tránsito.
 
 9
-00:00:31,522 --> 00:00:36,231
-Las ventas consumen ese tránsito; por eso el disponible del almacén no
+00:00:31,367 --> 00:00:36,563
+Las ventas consumen ese tránsito; por
+eso el disponible del almacén no baja dos
 
 10
-00:00:36,311 --> 00:00:37,411
-baja dos veces.
+00:00:36,643 --> 00:00:37,843
+veces.
 
 11
-00:00:37,337 --> 00:00:41,772
-Las devoluciones con reposición vuelven a tránsito, no al almacén.
+00:00:37,444 --> 00:00:41,772
+Las devoluciones con reposición
+vuelven a tránsito, no al almacén.
 
 12
-00:00:42,552 --> 00:00:47,188
-El disponible es lo que nunca salió del almacén; el tránsito es lo que
+00:00:42,552 --> 00:00:47,794
+El disponible es lo que nunca salió del
+almacén; el tránsito es lo que ya salió
 
 13
-00:00:47,268 --> 00:00:49,546
-ya salió hacia producción o cocina.
+00:00:47,874 --> 00:00:49,546
+hacia producción o cocina.
 
 14
 00:00:49,626 --> 00:00:52,982
-La venta descuenta del tránsito, no del disponible.
+La venta descuenta del
+tránsito, no del disponible.
 
 15
 00:00:53,062 --> 00:00:57,631
-Por eso, antes de vender, asegúrese de que el producto tenga tránsito
+Por eso, antes de vender, asegúrese
+de que el producto tenga tránsito
 
 16
-00:00:57,711 --> 00:00:58,811
+00:00:57,711 --> 00:00:58,911
 suficiente.
 
 17
 00:00:58,519 --> 00:01:02,145
-Si no lo tiene, registre una salida a tránsito primero.
+Si no lo tiene, registre una
+salida a tránsito primero.
 
 18
-00:01:02,925 --> 00:01:07,747
-Recuerde: toda entrada, salida, merma o ajuste debe quedar registrada
+00:01:02,925 --> 00:01:08,040
+Recuerde: toda entrada, salida, merma
+o ajuste debe quedar registrada con su
 
 19
-00:01:07,827 --> 00:01:08,927
-con su motivo.
+00:01:08,120 --> 00:01:09,320
+motivo.
 
 20
-00:01:08,822 --> 00:01:13,431
-Revise el balance después de cada operación y use los filtros para
+00:01:08,940 --> 00:01:14,123
+Revise el balance después de cada
+operación y use los filtros para auditar un
 
 21
-00:01:13,511 --> 00:01:14,852
-auditar un producto.
+00:01:14,203 --> 00:01:15,403
+producto.
 
 22
-00:01:14,932 --> 00:01:19,328
-Un movimiento mal registrado se corrige con otro movimiento, no
+00:01:15,024 --> 00:01:20,070
+Un movimiento mal registrado se corrige
+con otro movimiento, no borrando el
 
 23
-00:01:19,408 --> 00:01:20,891
-borrando el historial.
+00:01:20,150 --> 00:01:21,350
+historial.
 
 24
 00:01:21,671 --> 00:01:23,261
@@ -97,4 +111,3 @@ Fin del capítulo 4.
 25
 00:01:23,341 --> 00:01:26,690
 En el próximo capítulo: Punto de venta.
-

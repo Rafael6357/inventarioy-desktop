@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { chromium } from 'playwright';
+import { buildEntries, writeAss, writeSrt } from './subtitle-style.mjs';
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'docs/videos/capitulo-01');
@@ -207,8 +208,7 @@ function makeClipSegment(s, audioDur) {
   }
   const srcDur = probe(input);
   const pad = Math.max(0, dur - srcDur);
-  const zoomVf = s.zoom ? `scale=${Math.round(1920 * s.zoom)}:${Math.round(1080 * s.zoom)}:flags=lanczos,crop=1920:1080:(iw-1920)/2:(ih-1080)/2,` : '';
-  const vf = `fps=30,${zoomVf}scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,tpad=stop_mode=clone:stop_duration=${pad.toFixed(3)},trim=duration=${dur.toFixed(3)},setpts=PTS-STARTPTS,format=yuv420p,fade=t=in:st=0:d=0.3,fade=t=out:st=${(dur - 0.4).toFixed(3)}:d=0.4`;
+  const vf = `fps=30,scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,tpad=stop_mode=clone:stop_duration=${pad.toFixed(3)},trim=duration=${dur.toFixed(3)},setpts=PTS-STARTPTS,format=yuv420p,fade=t=in:st=0:d=0.3,fade=t=out:st=${(dur - 0.4).toFixed(3)}:d=0.4`;
   ff(['-y', '-i', input, '-t', String(dur), '-vf', vf, '-r', '30', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', out], s.id);
   return { file: out, dur, srcDur };
 }
@@ -241,53 +241,18 @@ ff(['-y', '-f', 'lavfi', '-i', `aevalsrc=${musicExpr}:s=48000:d=${total.toFixed(
 
 // ---------- 5. Subtítulos y exportación ----------
 console.log('[5/5] Subtítulos y MP4 final…');
+const ass = path.join(OUT, 'InventarioY-Capitulo-01.ass');
 const srt = path.join(OUT, 'InventarioY-Capitulo-01.srt');
-let srtIndex = 1;
-let t0 = 0;
-const fmt = (sec) => {
-  const h = Math.floor(sec / 3600);
-  const m = Math.floor((sec % 3600) / 60);
-  const s = Math.floor(sec % 60);
-  const ms = Math.round((sec - Math.floor(sec)) * 1000);
-  return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms).padStart(3, '0')}`;
-};
-function chunks(text, max = 68) {
-  const sentences = text.replace(/\s+/g, ' ').trim().split(/(?<=[.!?])\s+/);
-  const out = [];
-  for (const sentence of sentences) {
-    if (sentence.length <= max) { out.push(sentence); continue; }
-    const words = sentence.split(' ');
-    let line = '';
-    for (const w of words) {
-      if ((line + ' ' + w).trim().length > max) { out.push(line.trim()); line = w; }
-      else line += ' ' + w;
-    }
-    if (line.trim()) out.push(line.trim());
-  }
-  return out;
-}
-let srtText = '';
-for (const b of built) {
-  const parts = chunks(b.text);
-  const usable = b.audioDur;
-  const weights = parts.map((p) => Math.max(12, p.length));
-  const totalW = weights.reduce((a, c) => a + c, 0);
-  let cursor = t0 + 0.05;
-  for (let i = 0; i < parts.length; i++) {
-    const d = (weights[i] / totalW) * usable;
-    srtText += `${srtIndex++}\n${fmt(cursor)} --> ${fmt(cursor + Math.max(1.1, d - 0.08))}\n${parts[i]}\n\n`;
-    cursor += d;
-  }
-  t0 += b.dur;
-}
-fs.writeFileSync(srt, srtText, 'utf8');
+const entries = buildEntries(built);
+await writeAss(entries, ass);
+await writeSrt(entries, srt);
 
 const final = path.join(OUT, 'InventarioY-Capitulo-01.mp4');
-const subsRel = path.relative(ROOT, srt).replace(/\\/g, '/');
+const subsRel = path.relative(ROOT, ass).replace(/\\/g, '/');
 ff(['-y', '-i', videoOnly, '-i', narration, '-i', music,
   '-filter_complex', `[1:a]volume=1.0[n];[2:a]volume=0.30[m];[n][m]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[a]`,
   '-map', '0:v', '-map', '[a]',
-  '-vf', `subtitles=${subsRel}:force_style='FontName=Arial,FontSize=13,PrimaryColour=&H00FFFFFF,OutlineColour=&H00101010,BorderStyle=1,Outline=2,Shadow=0,MarginV=22,MarginL=90,MarginR=90,Alignment=2'`,
+  '-vf', `subtitles=${subsRel}`,
   '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
   '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', final], 'final');
 
