@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.59,Default,,0,0,0,,{\blur1.5}Capítulo 15: Cuentas\Npendientes y Cuenta Casa.
+Dialogue: 0,0:00:03.67,0:00:09.26,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Crear cuenta,\NAgregar ítems, Cobrar o cancelar.
+Dialogue: 0,0:00:10.04,0:00:13.86,Default,,0,0,0,,{\blur1.5}La sección Clientes Pendientes\Nagrupa las ventas no cobradas.
+Dialogue: 0,0:00:13.94,0:00:18.97,Default,,0,0,0,,{\blur1.5}Cree una cuenta con el nombre del cliente,\Nagregue productos, edite cantidades y
+Dialogue: 0,0:00:19.05,0:00:20.25,Default,,0,0,0,,{\blur1.5}consulte el total.
+Dialogue: 0,0:00:20.20,0:00:24.72,Default,,0,0,0,,{\blur1.5}La Cuenta Casa se usa para consumos\Ninternos del negocio y también queda
+Dialogue: 0,0:00:24.80,0:00:27.40,Default,,0,0,0,,{\blur1.5}pendiente hasta que se cobra o se cancela.
+Dialogue: 0,0:00:28.18,0:00:33.31,Default,,0,0,0,,{\blur1.5}Al cobrar una cuenta pendiente se registra\Nla venta, se descuenta el tránsito y
+Dialogue: 0,0:00:33.39,0:00:35.08,Default,,0,0,0,,{\blur1.5}se elige el método de pago.
+Dialogue: 0,0:00:35.16,0:00:37.78,Default,,0,0,0,,{\blur1.5}Si el cliente cancela, indique el motivo.
+Dialogue: 0,0:00:37.86,0:00:42.59,Default,,0,0,0,,{\blur1.5}Revise periódicamente las cuentas\Nabiertas para evitar deudas olvidadas y
+Dialogue: 0,0:00:42.67,0:00:43.91,Default,,0,0,0,,{\blur1.5}diferencias en caja.
+Dialogue: 0,0:00:44.69,0:00:46.42,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 15.
+Dialogue: 0,0:00:46.50,0:00:50.73,Default,,0,0,0,,{\blur1.5}Recuerde: Crear cuenta, Agregar\Nítems, Cobrar o cancelar.
+Dialogue: 0,0:00:50.81,0:00:56.70,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:56.78,0:00:57.98,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:58.38,0:00:59.92,Default,,0,0,0,,{\blur1.5}Fin del capítulo 15.
+Dialogue: 0,0:01:00.00,0:01:04.69,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NDevoluciones y anulación de ventas.

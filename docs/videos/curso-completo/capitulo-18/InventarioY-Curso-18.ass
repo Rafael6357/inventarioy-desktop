@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.48,Default,,0,0,0,,{\blur1.5}Capítulo 18: Cierres de caja y doble turno.
+Dialogue: 0,0:00:03.56,0:00:08.69,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Cierre\Npor turno, Doble turno, Bloqueo.
+Dialogue: 0,0:00:09.47,0:00:14.90,Default,,0,0,0,,{\blur1.5}El cierre resume ventas, descuentos,\Ndevoluciones, fondo y movimientos.
+Dialogue: 0,0:00:14.98,0:00:19.24,Default,,0,0,0,,{\blur1.5}Revise el desglose por moneda,\Nagregue notas y confirme.
+Dialogue: 0,0:00:19.32,0:00:24.67,Default,,0,0,0,,{\blur1.5}Al cerrar, el turno queda bloqueado:\Nno admite ventas, devoluciones ni
+Dialogue: 0,0:00:24.75,0:00:27.38,Default,,0,0,0,,{\blur1.5}movimientos de caja de ese período.
+Dialogue: 0,0:00:28.16,0:00:33.70,Default,,0,0,0,,{\blur1.5}Si el negocio trabaja mañana y tarde,\Nactive el doble turno y defina la hora de
+Dialogue: 0,0:00:33.78,0:00:34.98,Default,,0,0,0,,{\blur1.5}corte.
+Dialogue: 0,0:00:34.64,0:00:40.26,Default,,0,0,0,,{\blur1.5}Las ventas se clasifican automáticamente\Ny puede cerrar cada turno por separado.
+Dialogue: 0,0:00:40.34,0:00:44.88,Default,,0,0,0,,{\blur1.5}Los reportes muestran ambos turnos\Nsin mezclar responsabilidades.
+Dialogue: 0,0:00:45.66,0:00:47.46,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 18.
+Dialogue: 0,0:00:47.54,0:00:51.30,Default,,0,0,0,,{\blur1.5}Recuerde: Cierre por turno,\NDoble turno, Bloqueo.
+Dialogue: 0,0:00:51.38,0:00:57.49,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:57.57,0:00:58.77,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:59.21,0:01:00.72,Default,,0,0,0,,{\blur1.5}Fin del capítulo 18.
+Dialogue: 0,0:01:00.80,0:01:04.70,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NListas de precios por rol.

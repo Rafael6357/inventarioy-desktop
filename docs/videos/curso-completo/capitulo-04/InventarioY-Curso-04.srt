@@ -1,0 +1,90 @@
+1
+00:00:00,050 --> 00:00:03,936
+Capítulo 4: Respaldo,
+restauración y modo offline.
+
+2
+00:00:04,016 --> 00:00:10,201
+En este capítulo veremos Respaldo manual,
+Restauración, Funcionamiento offline.
+
+3
+00:00:10,981 --> 00:00:13,861
+En Configuración abra Respaldo de Datos.
+
+4
+00:00:13,941 --> 00:00:18,226
+Elija la carpeta, la frecuencia
+y cuántas copias conservar.
+
+5
+00:00:18,306 --> 00:00:22,147
+Pulse Respaldar ahora para
+crear una copia inmediata.
+
+6
+00:00:22,227 --> 00:00:27,992
+Haga respaldos semanales y antes de una
+importación grande, una actualización o
+
+7
+00:00:28,072 --> 00:00:29,472
+un cambio de equipo.
+
+8
+00:00:29,552 --> 00:00:32,653
+Guarde una copia fuera del disco principal.
+
+9
+00:00:33,433 --> 00:00:38,558
+InventarioY trabaja en local: no depende
+de internet para vender, cobrar o
+
+10
+00:00:38,638 --> 00:00:39,838
+consultar.
+
+11
+00:00:39,482 --> 00:00:45,028
+El modo offline no significa perder
+funciones; significa que la información vive
+
+12
+00:00:45,108 --> 00:00:46,308
+en su equipo.
+
+13
+00:00:46,022 --> 00:00:51,498
+Si restaura un respaldo, la app crea una
+copia de seguridad antes de reemplazar
+
+14
+00:00:51,578 --> 00:00:53,327
+los datos y luego recarga.
+
+15
+00:00:54,107 --> 00:00:55,730
+Resumen del capítulo 4.
+
+16
+00:00:55,810 --> 00:01:00,469
+Recuerde: Respaldo manual,
+Restauración, Funcionamiento offline.
+
+17
+00:01:00,549 --> 00:01:06,319
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+18
+00:01:06,399 --> 00:01:07,599
+quedó bien.
+
+19
+00:01:07,988 --> 00:01:09,459
+Fin del capítulo 4.
+
+20
+00:01:09,539 --> 00:01:14,029
+En el próximo capítulo:
+Almacén: control del stock real.

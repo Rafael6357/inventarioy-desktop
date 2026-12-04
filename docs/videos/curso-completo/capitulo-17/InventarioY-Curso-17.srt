@@ -1,0 +1,79 @@
+1
+00:00:00,050 --> 00:00:04,758
+Capítulo 17: Caja: fondo,
+retiros, ingresos y propinas.
+
+2
+00:00:04,838 --> 00:00:09,981
+En este capítulo veremos Fondo
+inicial, Movimientos, Arqueo.
+
+3
+00:00:10,761 --> 00:00:15,486
+El botón Caja registra retiros,
+ingresos y propinas durante el turno.
+
+4
+00:00:15,566 --> 00:00:18,828
+El fondo inicial es el
+efectivo con el que abre.
+
+5
+00:00:18,908 --> 00:00:24,190
+Los retiros sacan dinero, los ingresos
+lo agregan y las propinas se registran
+
+6
+00:00:24,270 --> 00:00:27,394
+aparte porque no cambian
+el efectivo esperado.
+
+7
+00:00:27,474 --> 00:00:29,900
+Cada movimiento queda con su motivo.
+
+8
+00:00:30,680 --> 00:00:34,668
+En el cierre indique fondo,
+retiros, ingresos y propinas.
+
+9
+00:00:34,748 --> 00:00:39,805
+La app calcula el total esperado con
+ventas, devoluciones y movimientos.
+
+10
+00:00:39,885 --> 00:00:45,299
+Si el efectivo contado no coincide,
+muestra la diferencia para que investigue
+
+11
+00:00:45,379 --> 00:00:46,579
+antes de cerrar.
+
+12
+00:00:47,221 --> 00:00:49,019
+Resumen del capítulo 17.
+
+13
+00:00:49,099 --> 00:00:52,540
+Recuerde: Fondo inicial,
+Movimientos, Arqueo.
+
+14
+00:00:52,620 --> 00:00:58,721
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+15
+00:00:58,801 --> 00:01:00,001
+quedó bien.
+
+16
+00:01:00,440 --> 00:01:02,162
+Fin del capítulo 17.
+
+17
+00:01:02,242 --> 00:01:07,027
+En el próximo capítulo:
+Cierres de caja y doble turno.

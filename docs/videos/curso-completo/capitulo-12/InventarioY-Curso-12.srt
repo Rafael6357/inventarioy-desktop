@@ -1,0 +1,105 @@
+1
+00:00:00,050 --> 00:00:03,907
+Capítulo 12: Punto de
+venta: catálogo y carrito.
+
+2
+00:00:03,987 --> 00:00:09,237
+En este capítulo veremos Búsqueda
+y escáner, Carrito, Descuentos.
+
+3
+00:00:10,017 --> 00:00:13,563
+En Ventas busque por nombre,
+SKU o código de barras.
+
+4
+00:00:13,643 --> 00:00:16,561
+Use el lector USB, la cámara o el buscador.
+
+5
+00:00:16,641 --> 00:00:21,791
+El catálogo muestra el precio de la
+lista del rol y el tránsito disponible.
+
+6
+00:00:21,871 --> 00:00:27,229
+Pulse un producto para agregarlo al
+carrito y ajuste la cantidad respetando su
+
+7
+00:00:27,309 --> 00:00:28,509
+unidad.
+
+8
+00:00:28,846 --> 00:00:33,137
+El carrito calcula subtotal,
+ganancia y total en tiempo real.
+
+9
+00:00:33,217 --> 00:00:37,723
+Aplique descuento por ítem con
+su motivo o un descuento general.
+
+10
+00:00:37,803 --> 00:00:41,592
+El total se actualiza y el
+ticket refleja cada ajuste.
+
+11
+00:00:41,672 --> 00:00:47,325
+Antes de cobrar, revise cantidades y
+precios: el POS no permite vender más de lo
+
+12
+00:00:47,405 --> 00:00:48,973
+disponible en tránsito.
+
+13
+00:00:49,753 --> 00:00:52,892
+Al pulsar Agregar Venta se abre el resumen.
+
+14
+00:00:52,972 --> 00:00:55,887
+Elija tipo de venta, vendedor y cliente.
+
+15
+00:00:55,967 --> 00:00:58,956
+Registre el desglose del pago y confirme.
+
+16
+00:00:59,036 --> 00:01:02,700
+Si falta dinero o hay
+sobrepago, el sistema avisa.
+
+17
+00:01:02,780 --> 00:01:06,967
+El ticket y el PDF quedan
+listos para imprimir o guardar.
+
+18
+00:01:07,747 --> 00:01:09,426
+Resumen del capítulo 12.
+
+19
+00:01:09,506 --> 00:01:13,089
+Recuerde: Búsqueda y
+escáner, Carrito, Descuentos.
+
+20
+00:01:13,169 --> 00:01:18,878
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+21
+00:01:18,958 --> 00:01:20,158
+quedó bien.
+
+22
+00:01:20,537 --> 00:01:22,299
+Fin del capítulo 12.
+
+23
+00:01:22,379 --> 00:01:28,378
+En el próximo capítulo: Pagos:
+efectivo, transferencia, USD y EUR.

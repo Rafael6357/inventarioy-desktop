@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:05.22,Default,,0,0,0,,{\blur1.5}Capítulo 29: RRHH III: préstamos,\Nliquidaciones y exportes.
+Dialogue: 0,0:00:05.30,0:00:11.18,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Deducciones,\NLiquidaciones, Exportaciones.
+Dialogue: 0,0:00:11.96,0:00:17.83,Default,,0,0,0,,{\blur1.5}En Deducciones registre préstamos,\Ncréditos, inasistencias, sanciones u otros.
+Dialogue: 0,0:00:17.91,0:00:21.12,Default,,0,0,0,,{\blur1.5}Defina monto total, cuota mensual y motivo.
+Dialogue: 0,0:00:21.20,0:00:25.01,Default,,0,0,0,,{\blur1.5}La cuota se descuenta\Nautomáticamente en la nómina.
+Dialogue: 0,0:00:25.09,0:00:29.52,Default,,0,0,0,,{\blur1.5}Consulte saldo pendiente y\Nestado para no cobrar dos veces.
+Dialogue: 0,0:00:30.30,0:00:35.98,Default,,0,0,0,,{\blur1.5}Liquidaciones calcula vacaciones\Npendientes, auxilio de despido y preaviso al
+Dialogue: 0,0:00:36.06,0:00:37.26,Default,,0,0,0,,{\blur1.5}cese.
+Dialogue: 0,0:00:36.95,0:00:41.21,Default,,0,0,0,,{\blur1.5}Revise la fecha, el salario y\Nlos días antes de confirmar.
+Dialogue: 0,0:00:41.29,0:00:46.97,Default,,0,0,0,,{\blur1.5}Al terminar, exporte la nómina a Excel,\Nel modelo TA-6 y la planilla TSS para
+Dialogue: 0,0:00:47.05,0:00:49.06,Default,,0,0,0,,{\blur1.5}sus reportes y obligaciones.
+Dialogue: 0,0:00:49.84,0:00:51.63,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 29.
+Dialogue: 0,0:00:51.71,0:00:55.67,Default,,0,0,0,,{\blur1.5}Recuerde: Deducciones,\NLiquidaciones, Exportaciones.
+Dialogue: 0,0:00:55.75,0:01:01.82,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:01:01.90,0:01:03.10,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:01:03.53,0:01:05.21,Default,,0,0,0,,{\blur1.5}Fin del capítulo 29.
+Dialogue: 0,0:01:05.29,0:01:09.34,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NConfiguración avanzada.

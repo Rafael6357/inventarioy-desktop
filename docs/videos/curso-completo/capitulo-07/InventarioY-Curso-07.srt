@@ -1,0 +1,74 @@
+1
+00:00:00,050 --> 00:00:03,537
+Capítulo 7: Importar inventario desde Excel.
+
+2
+00:00:03,617 --> 00:00:08,483
+En este capítulo veremos Plantilla,
+Vista previa, Duplicados.
+
+3
+00:00:09,263 --> 00:00:13,833
+En Inventario pulse Importar
+inventario y descargue la plantilla.
+
+4
+00:00:13,913 --> 00:00:18,054
+Llene una fila por producto;
+solo el nombre es obligatorio.
+
+5
+00:00:18,134 --> 00:00:21,488
+Guarde como CSV o Excel
+y seleccione el archivo.
+
+6
+00:00:21,568 --> 00:00:27,068
+La app revisa cada fila antes de importar
+y muestra los errores con su motivo.
+
+7
+00:00:27,848 --> 00:00:33,034
+En la vista previa revise las filas
+válidas, los duplicados que se omiten y las
+
+8
+00:00:33,114 --> 00:00:35,367
+advertencias de unidad o decimales.
+
+9
+00:00:35,447 --> 00:00:40,366
+Los productos importados crean su stock
+inicial como movimiento de entrada.
+
+10
+00:00:40,446 --> 00:00:44,699
+Para listas grandes, importe por
+partes y haga un respaldo antes.
+
+11
+00:00:45,479 --> 00:00:47,194
+Resumen del capítulo 7.
+
+12
+00:00:47,274 --> 00:00:50,783
+Recuerde: Plantilla,
+Vista previa, Duplicados.
+
+13
+00:00:50,863 --> 00:00:56,948
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+14
+00:00:57,028 --> 00:00:58,228
+quedó bien.
+
+15
+00:00:58,664 --> 00:01:00,281
+Fin del capítulo 7.
+
+16
+00:01:00,361 --> 00:01:06,087
+En el próximo capítulo: Movimientos:
+entradas, salidas y ajustes.

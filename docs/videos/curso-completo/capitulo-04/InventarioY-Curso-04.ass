@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.94,Default,,0,0,0,,{\blur1.5}Capítulo 4: Respaldo,\Nrestauración y modo offline.
+Dialogue: 0,0:00:04.02,0:00:10.20,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Respaldo manual,\NRestauración, Funcionamiento offline.
+Dialogue: 0,0:00:10.98,0:00:13.86,Default,,0,0,0,,{\blur1.5}En Configuración abra Respaldo de Datos.
+Dialogue: 0,0:00:13.94,0:00:18.23,Default,,0,0,0,,{\blur1.5}Elija la carpeta, la frecuencia\Ny cuántas copias conservar.
+Dialogue: 0,0:00:18.31,0:00:22.15,Default,,0,0,0,,{\blur1.5}Pulse Respaldar ahora para\Ncrear una copia inmediata.
+Dialogue: 0,0:00:22.23,0:00:27.99,Default,,0,0,0,,{\blur1.5}Haga respaldos semanales y antes de una\Nimportación grande, una actualización o
+Dialogue: 0,0:00:28.07,0:00:29.47,Default,,0,0,0,,{\blur1.5}un cambio de equipo.
+Dialogue: 0,0:00:29.55,0:00:32.65,Default,,0,0,0,,{\blur1.5}Guarde una copia fuera del disco principal.
+Dialogue: 0,0:00:33.43,0:00:38.56,Default,,0,0,0,,{\blur1.5}InventarioY trabaja en local: no depende\Nde internet para vender, cobrar o
+Dialogue: 0,0:00:38.64,0:00:39.84,Default,,0,0,0,,{\blur1.5}consultar.
+Dialogue: 0,0:00:39.48,0:00:45.03,Default,,0,0,0,,{\blur1.5}El modo offline no significa perder\Nfunciones; significa que la información vive
+Dialogue: 0,0:00:45.11,0:00:46.31,Default,,0,0,0,,{\blur1.5}en su equipo.
+Dialogue: 0,0:00:46.02,0:00:51.50,Default,,0,0,0,,{\blur1.5}Si restaura un respaldo, la app crea una\Ncopia de seguridad antes de reemplazar
+Dialogue: 0,0:00:51.58,0:00:53.33,Default,,0,0,0,,{\blur1.5}los datos y luego recarga.
+Dialogue: 0,0:00:54.11,0:00:55.73,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 4.
+Dialogue: 0,0:00:55.81,0:01:00.47,Default,,0,0,0,,{\blur1.5}Recuerde: Respaldo manual,\NRestauración, Funcionamiento offline.
+Dialogue: 0,0:01:00.55,0:01:06.32,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:01:06.40,0:01:07.60,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:01:07.99,0:01:09.46,Default,,0,0,0,,{\blur1.5}Fin del capítulo 4.
+Dialogue: 0,0:01:09.54,0:01:14.03,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NAlmacén: control del stock real.

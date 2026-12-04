@@ -1,0 +1,77 @@
+1
+00:00:00,050 --> 00:00:04,058
+Capítulo 24: Análisis y
+auditoría de inventario.
+
+2
+00:00:04,138 --> 00:00:08,402
+En este capítulo veremos
+KPIs, Auditoría, Rotación.
+
+3
+00:00:09,182 --> 00:00:14,149
+Análisis muestra valor del inventario,
+ingresos, ganancia bruta y alertas.
+
+4
+00:00:14,229 --> 00:00:19,537
+La Auditoría de Inventario permite elegir
+un producto y un rango de fechas para
+
+5
+00:00:19,617 --> 00:00:21,311
+ver todos sus movimientos.
+
+6
+00:00:21,391 --> 00:00:25,812
+Úsela para explicar una diferencia
+de stock o revisar un faltante.
+
+7
+00:00:26,592 --> 00:00:30,965
+La Rotación de Inventario indica
+velocidad de venta y cobertura.
+
+8
+00:00:31,045 --> 00:00:36,114
+Compare productos para decidir qué
+comprar, qué promocionar y qué dejar de
+
+9
+00:00:36,194 --> 00:00:37,394
+pedir.
+
+10
+00:00:37,029 --> 00:00:42,237
+No mire una sola cifra: combine rotación,
+margen y stock disponible antes de
+
+11
+00:00:42,317 --> 00:00:43,517
+decidir.
+
+12
+00:00:43,852 --> 00:00:45,681
+Resumen del capítulo 24.
+
+13
+00:00:45,761 --> 00:00:48,544
+Recuerde: KPIs, Auditoría, Rotación.
+
+14
+00:00:48,624 --> 00:00:54,827
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+15
+00:00:54,907 --> 00:00:56,107
+quedó bien.
+
+16
+00:00:56,561 --> 00:00:58,154
+Fin del capítulo 24.
+
+17
+00:00:58,234 --> 00:01:02,753
+En el próximo capítulo:
+Gráficos y evolución de ventas.

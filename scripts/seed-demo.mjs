@@ -143,5 +143,36 @@ for (const [type, amount, reason, days] of [['INGRESO', 5000, 'Fondo inicial', 0
   try { cash.run(uid('cash'), daysAgo(days), type, amount, reason, daysAgo(days)); } catch { /* esquema alterno */ }
 }
 
+// RRHH demo: departamentos, empleados y documentos.
+for (const [id, name] of [['dep-cocina', 'Cocina'], ['dep-salon', 'Salón'], ['dep-admin', 'Administración']]) {
+  db.prepare(`INSERT OR IGNORE INTO departments (id,user_id,name,created_at) VALUES (?, 'owner', ?, ?)`).run(id, name, iso());
+}
+const insEmp = db.prepare(`INSERT OR REPLACE INTO employees (id,user_id,name,role,salary,phone,email,nit_id,category,photo_url,hire_date,created_at,person_type,base_contribution,contract_type,contract_end_date,expediente,vacation_balance)
+  VALUES (?, 'owner', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, 'natural', ?, 'indefinido', NULL, ?, ?)`);
+insEmp.run('emp-yeni', 'Yeni Rodríguez', 'Cajera', 6500, '+53 5555 0101', 'yeni@paladar.local', '85010112345', 'Salón', daysAgo(420), iso(), 6500, 'EXP-001', 12);
+insEmp.run('emp-marta', 'Marta Pérez', 'Cocinera', 7200, '+53 5555 0102', 'marta@paladar.local', '85020223456', 'Cocina', daysAgo(730), iso(), 7200, 'EXP-002', 18);
+insEmp.run('emp-luis', 'Luis García', 'Supervisor', 8500, '+53 5555 0103', 'luis@paladar.local', '85030334567', 'Administración', daysAgo(365), iso(), 8500, 'EXP-003', 8);
+insEmp.run('emp-ana', 'Ana Torres', 'Económica', 9500, '+53 5555 0104', 'ana@paladar.local', '85040445678', 'Administración', daysAgo(900), iso(), 9500, 'EXP-004', 20);
+for (const [id, emp, name, type] of [['doc-1', 'emp-yeni', 'Contrato de trabajo', 'contrato'], ['doc-2', 'emp-marta', 'Certificado médico', 'certificado']]) {
+  db.prepare(`INSERT OR IGNORE INTO employee_documents (id,user_id,employee_id,name,doc_type,file_url,file_name,file_size,created_at)
+    VALUES (?, 'owner', ?, ?, ?, '', ?, 0, ?)`).run(id, emp, name, type, `${name}.pdf`, iso());
+}
+
+// Cajas demo.
+for (const [id, name] of [['caja-1', 'Caja 1 - Salón'], ['caja-2', 'Caja 2 - Terraza']]) {
+  db.prepare(`INSERT OR REPLACE INTO cajas (id,user_id,name,is_active,created_at,updated_at) VALUES (?, 'owner', ?, 1, ?, ?)`).run(id, name, iso(), iso());
+}
+
+// Cuentas pendientes demo.
+const paItems = JSON.stringify([{ product_id: 'p-arroz', product_name: 'Arroz grano largo', quantity: 2, unit_price: 180, subtotal: 360, is_recipe: false }]);
+const paItems2 = JSON.stringify([{ product_id: 'p-pollo', product_name: 'Pollo en piezas', quantity: 1, unit_price: 420, subtotal: 420, is_recipe: false }]);
+db.prepare(`INSERT OR REPLACE INTO pending_accounts (id,user_id,client_name,items,total_amount,status,is_account_house,sale_type,created_at,created_at_local,updated_at)
+  VALUES (?, 'owner', ?, ?, ?, 'pending', 0, 'SALON', ?, ?, ?)`).run('pa-demo-1', 'Juan Pérez', paItems, 360, daysAgo(0), daysAgo(0), daysAgo(0));
+db.prepare(`INSERT OR REPLACE INTO pending_accounts (id,user_id,client_name,items,total_amount,status,is_account_house,sale_type,created_at,created_at_local,updated_at)
+  VALUES (?, 'owner', ?, ?, ?, 'pending', 1, 'SALON', ?, ?, ?)`).run('pa-demo-2', 'Cuenta Casa', paItems2, 420, daysAgo(0), daysAgo(0), daysAgo(0));
+
+// Tasas y monedas demo.
+db.prepare(`UPDATE user_session SET eurEnabled = 1, eurRate = 110, zelleEnabled = 1, zelleRate = 75 WHERE id = 'owner'`).run();
+
 db.close();
-console.log('[seed] Datos demo listos: 12 productos, 2 recetas, 3 mesas, 2 listas, 3 ventas, 1 comanda.');
+console.log('[seed] Datos demo listos: 12 productos, 2 recetas, 3 mesas, 2 listas, 3 ventas, 1 comanda, RRHH y cuentas demo.');

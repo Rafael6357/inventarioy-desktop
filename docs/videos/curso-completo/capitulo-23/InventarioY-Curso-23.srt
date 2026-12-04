@@ -1,0 +1,74 @@
+1
+00:00:00,050 --> 00:00:04,027
+Capítulo 23: Centro Filtrado:
+encontrar y comparar.
+
+2
+00:00:04,107 --> 00:00:08,959
+En este capítulo veremos Tipo
+de producto, Stock, Exportación.
+
+3
+00:00:09,739 --> 00:00:14,313
+El Centro Filtrado permite combinar
+categoría, tipo, estado y stock.
+
+4
+00:00:14,393 --> 00:00:19,379
+Encuentre materias primas, productos
+individuales, consumo directo o gasto
+
+5
+00:00:19,459 --> 00:00:20,659
+variable.
+
+6
+00:00:20,280 --> 00:00:25,197
+Use los totales para decidir compras
+y detectar productos sin movimiento.
+
+7
+00:00:25,977 --> 00:00:30,744
+Combine el Centro Filtrado con Consumo:
+primero identifique el grupo de
+
+8
+00:00:30,824 --> 00:00:34,839
+productos y después revise
+cuánto se consumió en el período.
+
+9
+00:00:34,919 --> 00:00:40,232
+Esa combinación revela fugas, recetas
+costosas y productos que necesitan ajuste
+
+10
+00:00:40,312 --> 00:00:41,512
+de precio.
+
+11
+00:00:41,831 --> 00:00:43,508
+Resumen del capítulo 23.
+
+12
+00:00:43,588 --> 00:00:46,948
+Recuerde: Tipo de producto,
+Stock, Exportación.
+
+13
+00:00:47,028 --> 00:00:52,730
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+14
+00:00:52,810 --> 00:00:54,010
+quedó bien.
+
+15
+00:00:54,389 --> 00:00:55,961
+Fin del capítulo 23.
+
+16
+00:00:56,041 --> 00:01:00,836
+En el próximo capítulo: Análisis
+y auditoría de inventario.

@@ -1,0 +1,84 @@
+1
+00:00:00,050 --> 00:00:03,889
+Capítulo 1: Instalación,
+entrega y primer arranque.
+
+2
+00:00:03,969 --> 00:00:09,574
+En este capítulo veremos Requisitos y
+entrega, Instalación, Primer inicio.
+
+3
+00:00:10,354 --> 00:00:16,072
+Antes de instalar revise la carpeta de
+entrega: instalador, manual y plantilla
+
+4
+00:00:16,152 --> 00:00:17,352
+de licencia.
+
+5
+00:00:17,044 --> 00:00:22,464
+InventarioY funciona en Windows 10 u
+11 de 64 bits y no necesita internet.
+
+6
+00:00:22,544 --> 00:00:28,188
+Abra el instalador, acepte el aviso de
+Windows si aparece y elija la carpeta.
+
+7
+00:00:28,268 --> 00:00:32,350
+Al terminar, abra la aplicación
+desde el acceso directo.
+
+8
+00:00:33,130 --> 00:00:36,910
+En el primer arranque verá
+la pantalla de configuración.
+
+9
+00:00:36,990 --> 00:00:42,010
+Escriba el nombre del negocio, cree
+un PIN de cuatro dígitos y confírmelo.
+
+10
+00:00:42,090 --> 00:00:44,215
+Ese PIN será la llave del dueño.
+
+11
+00:00:44,295 --> 00:00:49,660
+Después active la licencia con la clave
+del vendedor: si es válida, el aviso de
+
+12
+00:00:49,740 --> 00:00:54,139
+prueba desaparece y la app queda
+habilitada para guardar cambios.
+
+13
+00:00:54,919 --> 00:00:56,525
+Resumen del capítulo 1.
+
+14
+00:00:56,605 --> 00:01:00,851
+Recuerde: Requisitos y entrega,
+Instalación, Primer inicio.
+
+15
+00:01:00,931 --> 00:01:06,642
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:01:06,722 --> 00:01:07,922
+quedó bien.
+
+17
+00:01:08,302 --> 00:01:09,743
+Fin del capítulo 1.
+
+18
+00:01:09,823 --> 00:01:14,389
+En el próximo capítulo:
+Configuración inicial del negocio.

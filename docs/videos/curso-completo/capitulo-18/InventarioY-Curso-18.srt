@@ -1,0 +1,73 @@
+1
+00:00:00,050 --> 00:00:03,475
+Capítulo 18: Cierres de caja y doble turno.
+
+2
+00:00:03,555 --> 00:00:08,692
+En este capítulo veremos Cierre
+por turno, Doble turno, Bloqueo.
+
+3
+00:00:09,472 --> 00:00:14,897
+El cierre resume ventas, descuentos,
+devoluciones, fondo y movimientos.
+
+4
+00:00:14,977 --> 00:00:19,239
+Revise el desglose por moneda,
+agregue notas y confirme.
+
+5
+00:00:19,319 --> 00:00:24,666
+Al cerrar, el turno queda bloqueado:
+no admite ventas, devoluciones ni
+
+6
+00:00:24,746 --> 00:00:27,380
+movimientos de caja de ese período.
+
+7
+00:00:28,160 --> 00:00:33,705
+Si el negocio trabaja mañana y tarde,
+active el doble turno y defina la hora de
+
+8
+00:00:33,785 --> 00:00:34,985
+corte.
+
+9
+00:00:34,639 --> 00:00:40,255
+Las ventas se clasifican automáticamente
+y puede cerrar cada turno por separado.
+
+10
+00:00:40,335 --> 00:00:44,883
+Los reportes muestran ambos turnos
+sin mezclar responsabilidades.
+
+11
+00:00:45,663 --> 00:00:47,463
+Resumen del capítulo 18.
+
+12
+00:00:47,543 --> 00:00:51,301
+Recuerde: Cierre por turno,
+Doble turno, Bloqueo.
+
+13
+00:00:51,381 --> 00:00:57,488
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+14
+00:00:57,568 --> 00:00:58,768
+quedó bien.
+
+15
+00:00:59,208 --> 00:01:00,721
+Fin del capítulo 18.
+
+16
+00:01:00,801 --> 00:01:04,704
+En el próximo capítulo:
+Listas de precios por rol.

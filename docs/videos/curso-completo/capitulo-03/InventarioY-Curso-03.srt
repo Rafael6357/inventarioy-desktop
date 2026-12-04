@@ -1,0 +1,82 @@
+1
+00:00:00,050 --> 00:00:03,688
+Capítulo 3: Licencia, estados y renovación.
+
+2
+00:00:03,768 --> 00:00:09,481
+En este capítulo veremos Prueba de
+7 días, Activación, Vencimiento.
+
+3
+00:00:10,261 --> 00:00:12,845
+La app incluye una prueba de siete días.
+
+4
+00:00:12,925 --> 00:00:18,106
+El banner superior indica cuántos días
+quedan y permite activar la licencia con
+
+5
+00:00:18,186 --> 00:00:21,102
+el código de negocio y
+la clave del vendedor.
+
+6
+00:00:21,182 --> 00:00:26,430
+Guarde la clave y el comprobante de compra:
+los necesitará si reinstala o cambia
+
+7
+00:00:26,510 --> 00:00:27,710
+de equipo.
+
+8
+00:00:28,009 --> 00:00:33,362
+En Configuración puede consultar el rol,
+el código del negocio, la licencia y la
+
+9
+00:00:33,442 --> 00:00:34,642
+fecha de validez.
+
+10
+00:00:34,597 --> 00:00:39,475
+Si la licencia vence, la app pasa a
+modo de solo lectura: puede consultar
+
+11
+00:00:39,555 --> 00:00:43,618
+información, pero no guardar
+ventas ni cambios hasta renovar.
+
+12
+00:00:43,698 --> 00:00:46,811
+Planifique la renovación
+antes del vencimiento.
+
+13
+00:00:47,591 --> 00:00:49,278
+Resumen del capítulo 3.
+
+14
+00:00:49,358 --> 00:00:53,272
+Recuerde: Prueba de 7 días,
+Activación, Vencimiento.
+
+15
+00:00:53,352 --> 00:00:59,341
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:00:59,421 --> 00:01:00,621
+quedó bien.
+
+17
+00:01:01,043 --> 00:01:02,562
+Fin del capítulo 3.
+
+18
+00:01:02,642 --> 00:01:07,780
+En el próximo capítulo: Respaldo,
+restauración y modo offline.

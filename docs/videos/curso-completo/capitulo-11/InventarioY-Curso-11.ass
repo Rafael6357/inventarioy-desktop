@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.03,Default,,0,0,0,,{\blur1.5}Capítulo 11: Consumo y Centro Filtrado.
+Dialogue: 0,0:00:03.11,0:00:09.01,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Consumo directo,\NGasto variable, Filtros avanzados.
+Dialogue: 0,0:00:09.79,0:00:15.03,Default,,0,0,0,,{\blur1.5}Consumo analiza lo que se gastó en\Nrecetas, el consumo directo y los gastos
+Dialogue: 0,0:00:15.11,0:00:16.73,Default,,0,0,0,,{\blur1.5}variables en el período.
+Dialogue: 0,0:00:16.81,0:00:21.98,Default,,0,0,0,,{\blur1.5}Compare ingredientes, detecte desvíos\Ny revise qué productos consumen más.
+Dialogue: 0,0:00:22.06,0:00:26.45,Default,,0,0,0,,{\blur1.5}Use el rango de fechas para cerrar\Nun día, una semana o un mes.
+Dialogue: 0,0:00:27.23,0:00:32.18,Default,,0,0,0,,{\blur1.5}El Centro Filtrado reúne productos\Npor tipo, categoría, estado y stock.
+Dialogue: 0,0:00:32.26,0:00:37.56,Default,,0,0,0,,{\blur1.5}Sirve para encontrar rápido materias\Nprimas, productos individuales, consumo
+Dialogue: 0,0:00:37.64,0:00:39.33,Default,,0,0,0,,{\blur1.5}directo o gasto variable.
+Dialogue: 0,0:00:39.41,0:00:44.14,Default,,0,0,0,,{\blur1.5}Combine filtros y revise totales\Nantes de comprar o ajustar precios.
+Dialogue: 0,0:00:44.92,0:00:46.62,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 11.
+Dialogue: 0,0:00:46.70,0:00:51.16,Default,,0,0,0,,{\blur1.5}Recuerde: Consumo directo, Gasto\Nvariable, Filtros avanzados.
+Dialogue: 0,0:00:51.24,0:00:57.03,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:57.11,0:00:58.31,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:58.70,0:01:00.38,Default,,0,0,0,,{\blur1.5}Fin del capítulo 11.
+Dialogue: 0,0:01:00.46,0:01:05.57,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Punto\Nde venta: catálogo y carrito.

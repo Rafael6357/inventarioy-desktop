@@ -1,0 +1,81 @@
+1
+00:00:00,050 --> 00:00:04,500
+Capítulo 8: Movimientos:
+entradas, salidas y ajustes.
+
+2
+00:00:04,580 --> 00:00:10,654
+En este capítulo veremos Tipos de
+movimiento, Mermas y ajustes, Balance.
+
+3
+00:00:11,434 --> 00:00:16,833
+Cada entrada, salida, merma o ajuste
+queda registrado con fecha, usuario y
+
+4
+00:00:16,913 --> 00:00:18,113
+motivo.
+
+5
+00:00:17,802 --> 00:00:22,757
+La columna Balance muestra el stock
+justo después de ese movimiento.
+
+6
+00:00:22,837 --> 00:00:28,533
+Use los filtros por producto, tipo y
+fecha para auditar; exporte a Excel o PDF
+
+7
+00:00:28,613 --> 00:00:30,236
+para revisar con calma.
+
+8
+00:00:31,016 --> 00:00:35,007
+Una salida a tránsito baja el
+disponible y sube el tránsito.
+
+9
+00:00:35,087 --> 00:00:37,790
+Una merma descuenta sin pasar a tránsito.
+
+10
+00:00:37,870 --> 00:00:40,436
+Un ajuste corrige diferencias contadas.
+
+11
+00:00:40,516 --> 00:00:45,729
+No borre movimientos para corregir:
+registre el movimiento contrario y deje el
+
+12
+00:00:45,809 --> 00:00:48,240
+historial completo para la auditoría.
+
+13
+00:00:49,020 --> 00:00:50,726
+Resumen del capítulo 8.
+
+14
+00:00:50,806 --> 00:00:55,150
+Recuerde: Tipos de movimiento,
+Mermas y ajustes, Balance.
+
+15
+00:00:55,230 --> 00:01:01,283
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:01:01,363 --> 00:01:02,563
+quedó bien.
+
+17
+00:01:02,994 --> 00:01:04,402
+Fin del capítulo 8.
+
+18
+00:01:04,482 --> 00:01:08,943
+En el próximo capítulo: Tránsito
+y abastecimiento interno.

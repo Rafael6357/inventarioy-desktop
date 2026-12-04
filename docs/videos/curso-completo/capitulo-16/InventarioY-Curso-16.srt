@@ -1,0 +1,81 @@
+1
+00:00:00,050 --> 00:00:03,938
+Capítulo 16: Devoluciones
+y anulación de ventas.
+
+2
+00:00:04,018 --> 00:00:08,402
+En este capítulo veremos
+Devolución, Merma, Anulación.
+
+3
+00:00:09,182 --> 00:00:14,485
+Desde una venta del turno puede registrar
+una devolución: elija cantidades y si
+
+4
+00:00:14,565 --> 00:00:18,234
+el producto vuelve a tránsito
+o se registra como merma.
+
+5
+00:00:18,314 --> 00:00:23,686
+La devolución con reposición no sube al
+almacén, porque la venta había consumido
+
+6
+00:00:23,766 --> 00:00:24,966
+tránsito.
+
+7
+00:00:24,583 --> 00:00:26,207
+El motivo queda auditado.
+
+8
+00:00:26,987 --> 00:00:31,875
+La anulación pide un motivo obligatorio
+y solo la pueden hacer dueño o
+
+9
+00:00:31,955 --> 00:00:33,155
+supervisor.
+
+10
+00:00:32,807 --> 00:00:38,334
+Repone los productos a tránsito y la
+venta deja de contar en totales y cierres,
+
+11
+00:00:38,414 --> 00:00:40,534
+pero permanece en el historial.
+
+12
+00:00:40,614 --> 00:00:45,928
+No anule para ocultar errores: use la
+figura correcta y documente el motivo.
+
+13
+00:00:46,708 --> 00:00:48,570
+Resumen del capítulo 16.
+
+14
+00:00:48,650 --> 00:00:51,726
+Recuerde: Devolución, Merma, Anulación.
+
+15
+00:00:51,806 --> 00:00:58,119
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:00:58,199 --> 00:00:59,399
+quedó bien.
+
+17
+00:00:59,870 --> 00:01:01,648
+Fin del capítulo 16.
+
+18
+00:01:01,728 --> 00:01:07,780
+En el próximo capítulo: Caja:
+fondo, retiros, ingresos y propinas.

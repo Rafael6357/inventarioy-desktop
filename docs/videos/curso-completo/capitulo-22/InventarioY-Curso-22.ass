@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.78,Default,,0,0,0,,{\blur1.5}Capítulo 22: Pantalla\NCocina y trabajo en red.
+Dialogue: 0,0:00:03.86,0:00:09.25,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Estados,\NActualización, Otra PC o tablet.
+Dialogue: 0,0:00:10.03,0:00:14.44,Default,,0,0,0,,{\blur1.5}La pantalla Cocina muestra\Npendientes, en preparación y listas.
+Dialogue: 0,0:00:14.52,0:00:17.14,Default,,0,0,0,,{\blur1.5}Avance con Iniciar, Listo y Entregado.
+Dialogue: 0,0:00:17.22,0:00:22.41,Default,,0,0,0,,{\blur1.5}Se actualiza cada cinco segundos, así\Nque los cambios de una caja llegan a
+Dialogue: 0,0:00:22.49,0:00:23.84,Default,,0,0,0,,{\blur1.5}cocina sin recargar.
+Dialogue: 0,0:00:23.92,0:00:27.75,Default,,0,0,0,,{\blur1.5}El identificador de la comanda\Npermite ubicarla rápido.
+Dialogue: 0,0:00:28.53,0:00:33.91,Default,,0,0,0,,{\blur1.5}Desde otra PC o tablet en la misma red\Npuede abrir Cocina con la dirección de la
+Dialogue: 0,0:00:33.99,0:00:35.19,Default,,0,0,0,,{\blur1.5}PC principal.
+Dialogue: 0,0:00:34.87,0:00:38.27,Default,,0,0,0,,{\blur1.5}La PC debe estar encendida\Ny todos en la misma red.
+Dialogue: 0,0:00:38.35,0:00:43.38,Default,,0,0,0,,{\blur1.5}Configure cada dispositivo con su caja\Npara que las ventas y cierres queden
+Dialogue: 0,0:00:43.46,0:00:44.66,Default,,0,0,0,,{\blur1.5}separados.
+Dialogue: 0,0:00:44.98,0:00:46.73,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 22.
+Dialogue: 0,0:00:46.81,0:00:50.63,Default,,0,0,0,,{\blur1.5}Recuerde: Estados,\NActualización, Otra PC o tablet.
+Dialogue: 0,0:00:50.71,0:00:56.67,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:56.75,0:00:57.95,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:58.36,0:00:59.100,Default,,0,0,0,,{\blur1.5}Fin del capítulo 22.
+Dialogue: 0,0:01:00.08,0:01:05.31,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Centro\NFiltrado: encontrar y comparar.

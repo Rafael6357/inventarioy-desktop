@@ -1,0 +1,93 @@
+1
+00:00:00,050 --> 00:00:04,503
+Capítulo 32: Roles, PIN,
+auditoría y cierre del curso.
+
+2
+00:00:04,583 --> 00:00:10,967
+En este capítulo veremos Roles y PIN,
+Registro de acciones, Buenas prácticas.
+
+3
+00:00:11,747 --> 00:00:16,961
+En Control de Acceso cree un PIN por
+empleado y asigne módulos por rol.
+
+4
+00:00:17,041 --> 00:00:20,466
+Use roles del sistema o
+cree uno personalizado.
+
+5
+00:00:20,546 --> 00:00:26,357
+Cada rol debe tener solo lo necesario:
+un cocinero no necesita caja y un cajero
+
+6
+00:00:26,437 --> 00:00:27,637
+no necesita RRHH.
+
+7
+00:00:27,704 --> 00:00:30,458
+Desactive el PIN cuando alguien salga.
+
+8
+00:00:31,238 --> 00:00:37,430
+Al crear un PIN elija empleado, escriba
+cuatro dígitos y marque los módulos.
+
+9
+00:00:37,510 --> 00:00:43,289
+Al entrar a un módulo protegido la
+app pide el PIN y valida el permiso.
+
+10
+00:00:43,369 --> 00:00:49,726
+No comparta PIN ni use el del dueño para
+empleados; la trazabilidad depende de
+
+11
+00:00:49,806 --> 00:00:52,780
+que cada acción tenga un responsable.
+
+12
+00:00:53,560 --> 00:00:59,165
+Registro de Acciones guarda operaciones
+críticas con usuario, módulo y detalle.
+
+13
+00:00:59,245 --> 00:01:04,491
+Úselo para investigar una anulación,
+un cambio de precio o una devolución.
+
+14
+00:01:04,571 --> 00:01:10,249
+Combine auditoría, respaldo y cierre para
+tener control profesional del negocio.
+
+15
+00:01:11,029 --> 00:01:12,759
+Resumen del capítulo 32.
+
+16
+00:01:12,839 --> 00:01:17,438
+Recuerde: Roles y PIN, Registro
+de acciones, Buenas prácticas.
+
+17
+00:01:17,518 --> 00:01:23,399
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+18
+00:01:23,479 --> 00:01:24,679
+quedó bien.
+
+19
+00:01:25,084 --> 00:01:26,538
+Fin del capítulo 32.
+
+20
+00:01:26,618 --> 00:01:31,984
+Con estas prácticas, InventarioY
+acompaña el crecimiento de su negocio.

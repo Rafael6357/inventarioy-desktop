@@ -1,0 +1,81 @@
+1
+00:00:00,050 --> 00:00:04,129
+Capítulo 28: RRHH II: nómina y captación.
+
+2
+00:00:04,209 --> 00:00:09,505
+En este capítulo veremos
+Captación, Cálculo, Aplicar.
+
+3
+00:00:10,285 --> 00:00:12,450
+En Nómina seleccione mes y año.
+
+4
+00:00:12,530 --> 00:00:17,665
+La Captación Pre-Nómina define qué
+trabajadores aplican, sus horas, tasa
+
+5
+00:00:17,745 --> 00:00:21,431
+horaria, bonos, anticipos,
+retenciones y vacaciones.
+
+6
+00:00:21,511 --> 00:00:26,790
+Guarde la captación antes de generar;
+el cálculo usa esos datos, no lo que
+
+7
+00:00:26,870 --> 00:00:28,239
+recuerde de memoria.
+
+8
+00:00:29,019 --> 00:00:34,883
+La nómina calcula salario, horas extra,
+bonos, vacaciones, base imponible, IIP y
+
+9
+00:00:34,963 --> 00:00:36,163
+CESS.
+
+10
+00:00:35,854 --> 00:00:41,421
+En Borrador puede ajustar conceptos;
+al Aplicar queda bloqueada e inmutable.
+
+11
+00:00:41,501 --> 00:00:45,805
+Solo el dueño puede reabrirla
+y la acción queda registrada.
+
+12
+00:00:45,885 --> 00:00:49,297
+Revise impuestos y totales
+antes de certificar.
+
+13
+00:00:50,077 --> 00:00:51,891
+Resumen del capítulo 28.
+
+14
+00:00:51,971 --> 00:00:54,891
+Recuerde: Captación, Cálculo, Aplicar.
+
+15
+00:00:54,971 --> 00:01:01,128
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:01:01,208 --> 00:01:02,408
+quedó bien.
+
+17
+00:01:02,855 --> 00:01:04,739
+Fin del capítulo 28.
+
+18
+00:01:04,819 --> 00:01:11,613
+En el próximo capítulo: RRHH III:
+préstamos, liquidaciones y exportes.

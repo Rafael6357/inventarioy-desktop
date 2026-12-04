@@ -1,0 +1,73 @@
+1
+00:00:00,050 --> 00:00:04,967
+Capítulo 13: Pagos: efectivo,
+transferencia, USD y EUR.
+
+2
+00:00:05,047 --> 00:00:10,782
+En este capítulo veremos USD y
+EUR, Transferencia, Validaciones.
+
+3
+00:00:11,562 --> 00:00:16,818
+El resumen permite dividir el pago
+entre efectivo, transferencia, USD y EUR
+
+4
+00:00:16,898 --> 00:00:18,454
+según la configuración.
+
+5
+00:00:18,534 --> 00:00:23,648
+La app convierte cada moneda a CUP
+con la tasa del día y valida el total.
+
+6
+00:00:23,728 --> 00:00:28,343
+El sobrepago se muestra como vuelto;
+el faltante bloquea la venta.
+
+7
+00:00:29,123 --> 00:00:35,099
+Al marcar Cobrar en USD, el sistema usa
+el precio USD del producto si existe; si
+
+8
+00:00:35,179 --> 00:00:38,354
+no, convierte el precio en CUP por la tasa.
+
+9
+00:00:38,434 --> 00:00:41,684
+La venta guarda total USD, tasa y total CUP.
+
+10
+00:00:41,764 --> 00:00:45,847
+Así puede auditar después
+aunque la tasa haya cambiado.
+
+11
+00:00:46,627 --> 00:00:48,410
+Resumen del capítulo 13.
+
+12
+00:00:48,490 --> 00:00:52,213
+Recuerde: USD y EUR,
+Transferencia, Validaciones.
+
+13
+00:00:52,293 --> 00:00:58,344
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+14
+00:00:58,424 --> 00:00:59,624
+quedó bien.
+
+15
+00:01:00,056 --> 00:01:01,656
+Fin del capítulo 13.
+
+16
+00:01:01,736 --> 00:01:06,445
+En el próximo capítulo: Tipos
+de venta, delivery y notas.

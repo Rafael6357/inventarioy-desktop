@@ -1,0 +1,78 @@
+1
+00:00:00,050 --> 00:00:05,217
+Capítulo 29: RRHH III: préstamos,
+liquidaciones y exportes.
+
+2
+00:00:05,297 --> 00:00:11,176
+En este capítulo veremos Deducciones,
+Liquidaciones, Exportaciones.
+
+3
+00:00:11,956 --> 00:00:17,833
+En Deducciones registre préstamos,
+créditos, inasistencias, sanciones u otros.
+
+4
+00:00:17,913 --> 00:00:21,117
+Defina monto total, cuota mensual y motivo.
+
+5
+00:00:21,197 --> 00:00:25,012
+La cuota se descuenta
+automáticamente en la nómina.
+
+6
+00:00:25,092 --> 00:00:29,517
+Consulte saldo pendiente y
+estado para no cobrar dos veces.
+
+7
+00:00:30,297 --> 00:00:35,976
+Liquidaciones calcula vacaciones
+pendientes, auxilio de despido y preaviso al
+
+8
+00:00:36,056 --> 00:00:37,256
+cese.
+
+9
+00:00:36,954 --> 00:00:41,211
+Revise la fecha, el salario y
+los días antes de confirmar.
+
+10
+00:00:41,291 --> 00:00:46,970
+Al terminar, exporte la nómina a Excel,
+el modelo TA-6 y la planilla TSS para
+
+11
+00:00:47,050 --> 00:00:49,064
+sus reportes y obligaciones.
+
+12
+00:00:49,844 --> 00:00:51,630
+Resumen del capítulo 29.
+
+13
+00:00:51,710 --> 00:00:55,673
+Recuerde: Deducciones,
+Liquidaciones, Exportaciones.
+
+14
+00:00:55,753 --> 00:01:01,815
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+15
+00:01:01,895 --> 00:01:03,095
+quedó bien.
+
+16
+00:01:03,528 --> 00:01:05,206
+Fin del capítulo 29.
+
+17
+00:01:05,286 --> 00:01:09,337
+En el próximo capítulo:
+Configuración avanzada.

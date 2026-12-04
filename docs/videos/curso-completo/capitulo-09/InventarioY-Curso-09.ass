@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.59,Default,,0,0,0,,{\blur1.5}Capítulo 9: Tránsito y\Nabastecimiento interno.
+Dialogue: 0,0:00:03.67,0:00:09.18,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Lotes de\Ntránsito, Consumo FIFO, Devoluciones.
+Dialogue: 0,0:00:09.96,0:00:15.26,Default,,0,0,0,,{\blur1.5}Tránsito muestra los lotes que salieron\Ndel almacén hacia producción o cocina,
+Dialogue: 0,0:00:15.34,0:00:17.68,Default,,0,0,0,,{\blur1.5}con cantidad, consumido y restante.
+Dialogue: 0,0:00:17.76,0:00:21.19,Default,,0,0,0,,{\blur1.5}Las ventas consumen primero\Nlos lotes más antiguos.
+Dialogue: 0,0:00:21.27,0:00:26.71,Default,,0,0,0,,{\blur1.5}Así sabe exactamente qué mercancía está\Ndisponible para vender y cuánto queda de
+Dialogue: 0,0:00:26.79,0:00:27.99,Default,,0,0,0,,{\blur1.5}cada envío.
+Dialogue: 0,0:00:28.32,0:00:33.41,Default,,0,0,0,,{\blur1.5}Cuando un producto se devuelve con\Nreposición, no vuelve al almacén: entra de
+Dialogue: 0,0:00:33.49,0:00:37.57,Default,,0,0,0,,{\blur1.5}nuevo a tránsito, porque la venta\Nya había consumido tránsito.
+Dialogue: 0,0:00:37.65,0:00:38.85,Default,,0,0,0,,{\blur1.5}La merma no repone.
+Dialogue: 0,0:00:38.93,0:00:43.61,Default,,0,0,0,,{\blur1.5}Revise Tránsito antes de vender para\Ndetectar faltantes y planificar el
+Dialogue: 0,0:00:43.69,0:00:44.89,Default,,0,0,0,,{\blur1.5}siguiente envío.
+Dialogue: 0,0:00:45.47,0:00:47.16,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 9.
+Dialogue: 0,0:00:47.24,0:00:51.49,Default,,0,0,0,,{\blur1.5}Recuerde: Lotes de tránsito,\NConsumo FIFO, Devoluciones.
+Dialogue: 0,0:00:51.57,0:00:57.59,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:57.67,0:00:58.87,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:59.30,0:01:00.77,Default,,0,0,0,,{\blur1.5}Fin del capítulo 9.
+Dialogue: 0,0:01:00.85,0:01:05.66,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Recetas:\Ncosto, porciones y consumo.

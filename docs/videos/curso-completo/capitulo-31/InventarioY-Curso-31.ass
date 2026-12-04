@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.69,Default,,0,0,0,,{\blur1.5}Capítulo 31: Cajas, multi-caja y tablets.
+Dialogue: 0,0:00:03.77,0:00:08.85,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Cajas,\NRed local, Stock atómico.
+Dialogue: 0,0:00:09.63,0:00:13.29,Default,,0,0,0,,{\blur1.5}Registre cada caja o punto\Nde cobro en Configuración.
+Dialogue: 0,0:00:13.37,0:00:18.86,Default,,0,0,0,,{\blur1.5}Cada dispositivo elige su caja al conectar\Ny las ventas quedan etiquetadas para
+Dialogue: 0,0:00:18.94,0:00:20.14,Default,,0,0,0,,{\blur1.5}los reportes.
+Dialogue: 0,0:00:19.85,0:00:24.92,Default,,0,0,0,,{\blur1.5}Una caja no es un almacén: todas\Ncomparten el mismo inventario y el mismo
+Dialogue: 0,0:00:25.00,0:00:26.20,Default,,0,0,0,,{\blur1.5}tránsito.
+Dialogue: 0,0:00:26.55,0:00:31.65,Default,,0,0,0,,{\blur1.5}Las tablets y PC de la misma red\Nabren la app desde la PC principal.
+Dialogue: 0,0:00:31.73,0:00:37.53,Default,,0,0,0,,{\blur1.5}El servidor valida el stock de forma\Natómica: si dos cajas intentan vender la
+Dialogue: 0,0:00:37.61,0:00:40.04,Default,,0,0,0,,{\blur1.5}última unidad, solo una lo logra.
+Dialogue: 0,0:00:40.12,0:00:45.38,Default,,0,0,0,,{\blur1.5}La PC principal debe estar encendida;\Nsin ella, las demás no conectan.
+Dialogue: 0,0:00:46.16,0:00:47.98,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 31.
+Dialogue: 0,0:00:48.06,0:00:51.30,Default,,0,0,0,,{\blur1.5}Recuerde: Cajas, Red local, Stock atómico.
+Dialogue: 0,0:00:51.38,0:00:57.55,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:57.63,0:00:58.83,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:59.28,0:01:00.93,Default,,0,0,0,,{\blur1.5}Fin del capítulo 31.
+Dialogue: 0,0:01:01.01,0:01:06.56,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Roles,\NPIN, auditoría y cierre del curso.

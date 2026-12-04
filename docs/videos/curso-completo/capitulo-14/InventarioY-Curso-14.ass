@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:04.07,Default,,0,0,0,,{\blur1.5}Capítulo 14: Tipos de\Nventa, delivery y notas.
+Dialogue: 0,0:00:04.15,0:00:10.84,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Salón, domicilio\Ny bar, Delivery, Notas y vendedor.
+Dialogue: 0,0:00:11.62,0:00:17.22,Default,,0,0,0,,{\blur1.5}El tipo de venta clasifica la operación:\Nsalón, domicilio, bar o venta rápida.
+Dialogue: 0,0:00:17.30,0:00:20.71,Default,,0,0,0,,{\blur1.5}Esa clasificación aparece\Nen cierres y reportes.
+Dialogue: 0,0:00:20.79,0:00:25.88,Default,,0,0,0,,{\blur1.5}Seleccione también el vendedor y\Nagregue notas cuando la venta necesite
+Dialogue: 0,0:00:25.96,0:00:30.10,Default,,0,0,0,,{\blur1.5}contexto, como una dirección\No una indicación del cliente.
+Dialogue: 0,0:00:30.88,0:00:35.40,Default,,0,0,0,,{\blur1.5}Si la venta es en mesa, seleccione\Nla mesa antes de agregar productos.
+Dialogue: 0,0:00:35.48,0:00:39.09,Default,,0,0,0,,{\blur1.5}Para domicilio, registre el\Ncosto de delivery si aplica.
+Dialogue: 0,0:00:39.17,0:00:44.28,Default,,0,0,0,,{\blur1.5}Mantener el tipo correcto evita mezclar\Ningresos de salón con delivery o bar en
+Dialogue: 0,0:00:44.36,0:00:45.56,Default,,0,0,0,,{\blur1.5}los análisis.
+Dialogue: 0,0:00:45.92,0:00:47.81,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 14.
+Dialogue: 0,0:00:47.89,0:00:52.83,Default,,0,0,0,,{\blur1.5}Recuerde: Salón, domicilio y\Nbar, Delivery, Notas y vendedor.
+Dialogue: 0,0:00:52.91,0:00:59.33,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:59.41,0:01:00.61,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:01:01.10,0:01:02.70,Default,,0,0,0,,{\blur1.5}Fin del capítulo 14.
+Dialogue: 0,0:01:02.78,0:01:07.48,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Cuentas\Npendientes y Cuenta Casa.

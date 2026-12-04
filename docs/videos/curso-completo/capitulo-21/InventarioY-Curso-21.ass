@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.64,Default,,0,0,0,,{\blur1.5}Capítulo 21: Mesas y comandas.
+Dialogue: 0,0:00:02.72,0:00:08.15,Default,,0,0,0,,{\blur1.5}En este capítulo veremos Mesas,\NEnviar comanda, Agregar ítems.
+Dialogue: 0,0:00:08.93,0:00:12.49,Default,,0,0,0,,{\blur1.5}Cree mesas con nombre y\Nzona desde Configuración.
+Dialogue: 0,0:00:12.57,0:00:17.47,Default,,0,0,0,,{\blur1.5}En Ventas seleccione la mesa,\Nagregue productos y envíe la comanda.
+Dialogue: 0,0:00:17.55,0:00:20.74,Default,,0,0,0,,{\blur1.5}Cada mesa mantiene una sola comanda abierta.
+Dialogue: 0,0:00:20.82,0:00:26.53,Default,,0,0,0,,{\blur1.5}Si agrega productos después, solo se\Nenvían los nuevos, sin duplicar lo que ya
+Dialogue: 0,0:00:26.61,0:00:27.81,Default,,0,0,0,,{\blur1.5}está en cocina.
+Dialogue: 0,0:00:28.43,0:00:33.29,Default,,0,0,0,,{\blur1.5}Puede cargar una comanda existente\Npara cobrarla o seguir agregando ítems.
+Dialogue: 0,0:00:33.37,0:00:38.63,Default,,0,0,0,,{\blur1.5}Al cobrar la mesa se registra la venta,\Nse descuenta el tránsito y la comanda se
+Dialogue: 0,0:00:38.71,0:00:39.91,Default,,0,0,0,,{\blur1.5}cierra.
+Dialogue: 0,0:00:39.52,0:00:43.38,Default,,0,0,0,,{\blur1.5}Si cancela la comanda, la mesa\Nqueda libre para abrir otra.
+Dialogue: 0,0:00:44.16,0:00:45.97,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 21.
+Dialogue: 0,0:00:46.05,0:00:49.69,Default,,0,0,0,,{\blur1.5}Recuerde: Mesas, Enviar\Ncomanda, Agregar ítems.
+Dialogue: 0,0:00:49.77,0:00:55.94,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:56.02,0:00:57.22,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:57.67,0:00:59.35,Default,,0,0,0,,{\blur1.5}Fin del capítulo 21.
+Dialogue: 0,0:00:59.43,0:01:04.37,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Pantalla\NCocina y trabajo en red.

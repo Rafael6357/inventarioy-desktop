@@ -1,0 +1,81 @@
+1
+00:00:00,050 --> 00:00:03,592
+Capítulo 15: Cuentas
+pendientes y Cuenta Casa.
+
+2
+00:00:03,672 --> 00:00:09,261
+En este capítulo veremos Crear cuenta,
+Agregar ítems, Cobrar o cancelar.
+
+3
+00:00:10,041 --> 00:00:13,858
+La sección Clientes Pendientes
+agrupa las ventas no cobradas.
+
+4
+00:00:13,938 --> 00:00:18,969
+Cree una cuenta con el nombre del cliente,
+agregue productos, edite cantidades y
+
+5
+00:00:19,049 --> 00:00:20,249
+consulte el total.
+
+6
+00:00:20,199 --> 00:00:24,720
+La Cuenta Casa se usa para consumos
+internos del negocio y también queda
+
+7
+00:00:24,800 --> 00:00:27,403
+pendiente hasta que se cobra o se cancela.
+
+8
+00:00:28,183 --> 00:00:33,306
+Al cobrar una cuenta pendiente se registra
+la venta, se descuenta el tránsito y
+
+9
+00:00:33,386 --> 00:00:35,084
+se elige el método de pago.
+
+10
+00:00:35,164 --> 00:00:37,784
+Si el cliente cancela, indique el motivo.
+
+11
+00:00:37,864 --> 00:00:42,591
+Revise periódicamente las cuentas
+abiertas para evitar deudas olvidadas y
+
+12
+00:00:42,671 --> 00:00:43,908
+diferencias en caja.
+
+13
+00:00:44,688 --> 00:00:46,422
+Resumen del capítulo 15.
+
+14
+00:00:46,502 --> 00:00:50,728
+Recuerde: Crear cuenta, Agregar
+ítems, Cobrar o cancelar.
+
+15
+00:00:50,808 --> 00:00:56,697
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+16
+00:00:56,777 --> 00:00:57,977
+quedó bien.
+
+17
+00:00:58,384 --> 00:00:59,921
+Fin del capítulo 15.
+
+18
+00:01:00,001 --> 00:01:04,692
+En el próximo capítulo:
+Devoluciones y anulación de ventas.
