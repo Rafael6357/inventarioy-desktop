@@ -1,0 +1,413 @@
+1
+00:00:00,050 --> 00:00:05,041
+Capítulo 7: Importar inventario desde Excel.
+
+2
+00:00:05,121 --> 00:00:13,799
+En este capítulo vamos a profundizar
+en Plantilla, Vista previa, Duplicados.
+
+3
+00:00:13,879 --> 00:00:22,903
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+4
+00:00:22,983 --> 00:00:27,282
+qué datos mueve y cómo evitar errores.
+
+5
+00:00:28,062 --> 00:00:35,057
+En Inventario pulse Importar
+inventario y descargue la plantilla.
+
+6
+00:00:35,137 --> 00:00:41,480
+Llene una fila por producto;
+solo el nombre es obligatorio.
+
+7
+00:00:41,560 --> 00:00:46,705
+Guarde como CSV o Excel
+y seleccione el archivo.
+
+8
+00:00:46,785 --> 00:00:55,196
+La app revisa cada fila antes de importar
+y muestra los errores con su motivo.
+
+9
+00:00:55,276 --> 00:01:03,360
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+10
+00:01:03,440 --> 00:01:04,666
+continuar.
+
+11
+00:01:05,446 --> 00:01:13,641
+En la vista previa revise las filas
+válidas, los duplicados que se omiten y las
+
+12
+00:01:13,721 --> 00:01:17,307
+advertencias de unidad o decimales.
+
+13
+00:01:17,387 --> 00:01:25,163
+Los productos importados crean su stock
+inicial como movimiento de entrada.
+
+14
+00:01:25,243 --> 00:01:31,972
+Para listas grandes, importe por
+partes y haga un respaldo antes.
+
+15
+00:01:32,052 --> 00:01:39,828
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+16
+00:01:39,908 --> 00:01:41,108
+continuar.
+
+17
+00:01:41,865 --> 00:01:43,624
+Errores comunes.
+
+18
+00:01:43,704 --> 00:01:49,602
+Primero: Usar separador de
+miles y romper decimales.
+
+19
+00:01:49,682 --> 00:01:52,936
+Segundo: Importar duplicados.
+
+20
+00:01:53,016 --> 00:01:57,993
+Tercero: No revisar errores de vista previa.
+
+21
+00:01:58,073 --> 00:02:06,960
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+22
+00:02:07,040 --> 00:02:14,547
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+23
+00:02:15,327 --> 00:02:17,342
+Buenas prácticas.
+
+24
+00:02:17,422 --> 00:02:20,916
+Primero: Probar con 10 filas.
+
+25
+00:02:20,996 --> 00:02:23,997
+Segundo: Respaldar antes.
+
+26
+00:02:24,077 --> 00:02:27,448
+Tercero: Importar por lotes.
+
+27
+00:02:27,528 --> 00:02:36,444
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+28
+00:02:36,524 --> 00:02:39,032
+corrección posterior.
+
+29
+00:02:39,812 --> 00:02:41,331
+Caso práctico.
+
+30
+00:02:41,411 --> 00:02:50,355
+La bodega importa 250 productos, corrige
+12 filas con unidad inválida y deja el
+
+31
+00:02:50,435 --> 00:02:52,981
+stock inicial auditado.
+
+32
+00:02:53,061 --> 00:03:01,319
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+33
+00:03:01,399 --> 00:03:08,286
+permite explicar el resultado
+a cualquier persona del equipo.
+
+34
+00:03:09,066 --> 00:03:11,850
+Ejercicio uno: Plantilla.
+
+35
+00:03:11,930 --> 00:03:21,015
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+36
+00:03:21,095 --> 00:03:26,055
+el resultado en la pantalla y en el reporte.
+
+37
+00:03:26,135 --> 00:03:32,699
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+38
+00:03:33,479 --> 00:03:36,688
+Ejercicio dos: Vista previa.
+
+39
+00:03:36,768 --> 00:03:45,851
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+40
+00:03:45,931 --> 00:03:55,249
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+41
+00:03:55,329 --> 00:03:56,659
+lo que hizo.
+
+42
+00:03:57,439 --> 00:04:00,443
+Ejercicio tres: Duplicados.
+
+43
+00:04:00,523 --> 00:04:07,411
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+44
+00:04:07,491 --> 00:04:14,264
+Documente el resultado y compare
+con la teoría del capítulo.
+
+45
+00:04:14,344 --> 00:04:21,688
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+46
+00:04:22,468 --> 00:04:25,813
+Ejercicio final del capítulo.
+
+47
+00:04:25,893 --> 00:04:34,670
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+48
+00:04:34,750 --> 00:04:36,087
+aprendió.
+
+49
+00:04:36,167 --> 00:04:45,535
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+50
+00:04:45,615 --> 00:04:48,133
+al siguiente capítulo.
+
+51
+00:04:48,913 --> 00:04:58,091
+Antes de continuar, confirme que puede:
+Plantilla; Vista previa; Duplicados.
+
+52
+00:04:58,171 --> 00:05:07,106
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+53
+00:05:07,186 --> 00:05:14,415
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+54
+00:05:15,195 --> 00:05:16,533
+Objetivos.
+
+55
+00:05:16,613 --> 00:05:25,278
+Al terminar este capítulo usted podrá
+Plantilla; Vista previa; Duplicados.
+
+56
+00:05:25,358 --> 00:05:33,196
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+57
+00:05:33,976 --> 00:05:35,922
+Conceptos clave.
+
+58
+00:05:36,002 --> 00:05:43,010
+Repase estas ideas: Plantilla;
+Vista previa; Duplicados.
+
+59
+00:05:43,090 --> 00:05:52,630
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+60
+00:05:52,710 --> 00:05:54,149
+afecta.
+
+61
+00:05:54,929 --> 00:05:56,932
+Flujo recomendado.
+
+62
+00:05:57,012 --> 00:06:05,608
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+63
+00:06:05,688 --> 00:06:09,310
+resultado; finalmente documente.
+
+64
+00:06:09,390 --> 00:06:16,368
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+65
+00:06:17,148 --> 00:06:19,199
+Datos y auditoría.
+
+66
+00:06:19,279 --> 00:06:24,527
+Cada operación deja
+fecha, usuario y detalle.
+
+67
+00:06:24,607 --> 00:06:31,869
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+68
+00:06:31,949 --> 00:06:40,986
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+69
+00:06:41,066 --> 00:06:42,407
+evidencia.
+
+70
+00:06:43,187 --> 00:06:44,534
+Integración.
+
+71
+00:06:44,614 --> 00:06:53,213
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+72
+00:06:53,293 --> 00:07:00,704
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+73
+00:07:00,784 --> 00:07:08,075
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+74
+00:07:08,855 --> 00:07:10,896
+Control de calidad.
+
+75
+00:07:10,976 --> 00:07:19,265
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+76
+00:07:19,345 --> 00:07:27,635
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+77
+00:07:27,715 --> 00:07:32,768
+Nunca oculte un problema
+borrando información.
+
+78
+00:07:33,548 --> 00:07:36,033
+Preguntas de repaso.
+
+79
+00:07:36,113 --> 00:07:40,008
+¿Qué columnas son obligatorias?
+
+80
+00:07:40,088 --> 00:07:43,213
+¿Qué pasa con duplicados?
+
+81
+00:07:43,293 --> 00:07:45,649
+¿Cuál es el límite?
+
+82
+00:07:45,729 --> 00:07:55,907
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+83
+00:07:56,687 --> 00:07:58,410
+Práctica final.
+
+84
+00:07:58,490 --> 00:08:07,662
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+85
+00:08:07,742 --> 00:08:10,666
+resultado a un compañero.
+
+86
+00:08:10,746 --> 00:08:14,271
+Si puede enseñarlo, lo domina.
+
+87
+00:08:15,051 --> 00:08:17,819
+Resumen del capítulo 7.
+
+88
+00:08:17,899 --> 00:08:23,515
+Recuerde: Plantilla,
+Vista previa, Duplicados.
+
+89
+00:08:23,595 --> 00:08:33,297
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+90
+00:08:34,077 --> 00:08:36,637
+Fin del capítulo 7.
+
+91
+00:08:36,717 --> 00:08:45,668
+En el próximo capítulo: Movimientos:
+entradas, salidas y ajustes.

@@ -1,0 +1,107 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:05.19,Default,,0,0,0,,{\blur1.5}Capítulo 22: Pantalla\NCocina y trabajo en red.
+Dialogue: 0,0:00:05.27,0:00:13.48,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Estados, Actualización, Otra PC o
+Dialogue: 0,0:00:13.56,0:00:14.84,Default,,0,0,0,,{\blur1.5}tablet.
+Dialogue: 0,0:00:14.92,0:00:23.80,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:23.88,0:00:28.12,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:28.90,0:00:35.62,Default,,0,0,0,,{\blur1.5}La pantalla Cocina muestra\Npendientes, en preparación y listas.
+Dialogue: 0,0:00:35.70,0:00:39.72,Default,,0,0,0,,{\blur1.5}Avance con Iniciar, Listo y Entregado.
+Dialogue: 0,0:00:39.80,0:00:47.71,Default,,0,0,0,,{\blur1.5}Se actualiza cada cinco segundos, así\Nque los cambios de una caja llegan a
+Dialogue: 0,0:00:47.79,0:00:49.87,Default,,0,0,0,,{\blur1.5}cocina sin recargar.
+Dialogue: 0,0:00:49.95,0:00:55.81,Default,,0,0,0,,{\blur1.5}El identificador de la comanda\Npermite ubicarla rápido.
+Dialogue: 0,0:00:55.89,0:01:03.90,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:03.98,0:01:05.20,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:05.98,0:01:14.21,Default,,0,0,0,,{\blur1.5}Desde otra PC o tablet en la misma red\Npuede abrir Cocina con la dirección de la
+Dialogue: 0,0:01:14.29,0:01:15.56,Default,,0,0,0,,{\blur1.5}PC principal.
+Dialogue: 0,0:01:15.64,0:01:20.86,Default,,0,0,0,,{\blur1.5}La PC debe estar encendida\Ny todos en la misma red.
+Dialogue: 0,0:01:20.94,0:01:28.64,Default,,0,0,0,,{\blur1.5}Configure cada dispositivo con su caja\Npara que las ventas y cierres queden
+Dialogue: 0,0:01:28.72,0:01:29.92,Default,,0,0,0,,{\blur1.5}separados.
+Dialogue: 0,0:01:29.97,0:01:37.68,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:37.76,0:01:38.96,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:39.71,0:01:41.52,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:41.60,0:01:45.06,Default,,0,0,0,,{\blur1.5}Primero: PC principal apagada.
+Dialogue: 0,0:01:45.14,0:01:49.08,Default,,0,0,0,,{\blur1.5}Segundo: Dispositivos en otra red.
+Dialogue: 0,0:01:49.16,0:01:52.04,Default,,0,0,0,,{\blur1.5}Tercero: No asignar caja.
+Dialogue: 0,0:01:52.12,0:02:01.25,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:02:01.33,0:02:09.06,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:02:09.84,0:02:11.89,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:02:11.97,0:02:14.27,Default,,0,0,0,,{\blur1.5}Primero: Misma red.
+Dialogue: 0,0:02:14.35,0:02:17.02,Default,,0,0,0,,{\blur1.5}Segundo: PC encendida.
+Dialogue: 0,0:02:17.10,0:02:20.78,Default,,0,0,0,,{\blur1.5}Tercero: Caja por dispositivo.
+Dialogue: 0,0:02:20.86,0:02:29.93,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:02:30.01,0:02:32.57,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:02:33.35,0:02:34.73,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:02:34.81,0:02:41.41,Default,,0,0,0,,{\blur1.5}La tablet de cocina ve la comanda\Nactualizada en cinco segundos.
+Dialogue: 0,0:02:41.49,0:02:49.04,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:49.12,0:02:55.41,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:56.19,0:02:58.81,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Estados.
+Dialogue: 0,0:02:58.89,0:03:08.22,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:03:08.30,0:03:13.39,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:03:13.47,0:03:20.21,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:03:20.99,0:03:24.32,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Actualización.
+Dialogue: 0,0:03:24.40,0:03:33.51,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:03:33.59,0:03:42.93,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:03:43.01,0:03:44.34,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:03:45.12,0:03:48.83,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Otra PC o tablet.
+Dialogue: 0,0:03:48.91,0:03:55.82,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:03:55.90,0:04:02.70,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:04:02.78,0:04:10.16,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:04:10.94,0:04:14.27,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:04:14.35,0:04:23.10,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:04:23.18,0:04:24.52,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:04:24.60,0:04:33.93,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:04:34.01,0:04:36.52,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:04:37.30,0:04:45.89,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NEstados; Actualización; Otra PC o
+Dialogue: 0,0:04:45.97,0:04:47.32,Default,,0,0,0,,{\blur1.5}tablet.
+Dialogue: 0,0:04:47.40,0:04:56.11,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:04:56.19,0:05:03.23,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:05:04.01,0:05:05.28,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:05:05.36,0:05:14.13,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NEstados; Actualización; Otra PC o tablet.
+Dialogue: 0,0:05:14.21,0:05:21.63,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:05:22.41,0:05:24.28,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:05:24.36,0:05:31.69,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Estados;\NActualización; Otra PC o tablet.
+Dialogue: 0,0:05:31.77,0:05:40.92,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:05:40.100,0:05:42.38,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:05:43.16,0:05:45.21,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:05:45.29,0:05:54.09,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:05:54.17,0:05:57.88,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:05:57.96,0:06:05.11,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:06:05.89,0:06:07.95,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:06:08.03,0:06:13.30,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:06:13.38,0:06:20.67,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:06:20.75,0:06:29.82,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:06:29.90,0:06:31.25,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:06:32.03,0:06:33.37,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:06:33.45,0:06:42.02,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:06:42.10,0:06:49.48,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:06:49.56,0:06:56.83,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:06:57.61,0:06:59.65,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:06:59.73,0:07:08.06,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:07:08.14,0:07:16.47,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:07:16.55,0:07:21.62,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:07:22.40,0:07:24.90,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:07:24.98,0:07:27.87,Default,,0,0,0,,{\blur1.5}¿Cada cuánto actualiza?
+Dialogue: 0,0:07:27.95,0:07:30.97,Default,,0,0,0,,{\blur1.5}¿Qué necesita la tablet?
+Dialogue: 0,0:07:31.05,0:07:33.16,Default,,0,0,0,,{\blur1.5}¿Qué pasa sin PC?
+Dialogue: 0,0:07:33.24,0:07:43.48,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:07:44.26,0:07:45.98,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:07:46.06,0:07:55.19,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:07:55.27,0:07:58.18,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:07:58.26,0:08:01.77,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:08:02.55,0:08:05.25,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 22.
+Dialogue: 0,0:08:05.33,0:08:11.16,Default,,0,0,0,,{\blur1.5}Recuerde: Estados,\NActualización, Otra PC o tablet.
+Dialogue: 0,0:08:11.24,0:08:20.32,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:08:21.10,0:08:23.62,Default,,0,0,0,,{\blur1.5}Fin del capítulo 22.
+Dialogue: 0,0:08:23.70,0:08:31.68,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Centro\NFiltrado: encontrar y comparar.

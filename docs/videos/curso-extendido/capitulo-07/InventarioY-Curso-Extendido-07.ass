@@ -1,0 +1,104 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:05.04,Default,,0,0,0,,{\blur1.5}Capítulo 7: Importar inventario desde Excel.
+Dialogue: 0,0:00:05.12,0:00:13.80,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Plantilla, Vista previa, Duplicados.
+Dialogue: 0,0:00:13.88,0:00:22.90,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:22.98,0:00:27.28,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:28.06,0:00:35.06,Default,,0,0,0,,{\blur1.5}En Inventario pulse Importar\Ninventario y descargue la plantilla.
+Dialogue: 0,0:00:35.14,0:00:41.48,Default,,0,0,0,,{\blur1.5}Llene una fila por producto;\Nsolo el nombre es obligatorio.
+Dialogue: 0,0:00:41.56,0:00:46.70,Default,,0,0,0,,{\blur1.5}Guarde como CSV o Excel\Ny seleccione el archivo.
+Dialogue: 0,0:00:46.78,0:00:55.20,Default,,0,0,0,,{\blur1.5}La app revisa cada fila antes de importar\Ny muestra los errores con su motivo.
+Dialogue: 0,0:00:55.28,0:01:03.36,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:03.44,0:01:04.67,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:05.45,0:01:13.64,Default,,0,0,0,,{\blur1.5}En la vista previa revise las filas\Nválidas, los duplicados que se omiten y las
+Dialogue: 0,0:01:13.72,0:01:17.31,Default,,0,0,0,,{\blur1.5}advertencias de unidad o decimales.
+Dialogue: 0,0:01:17.39,0:01:25.16,Default,,0,0,0,,{\blur1.5}Los productos importados crean su stock\Ninicial como movimiento de entrada.
+Dialogue: 0,0:01:25.24,0:01:31.97,Default,,0,0,0,,{\blur1.5}Para listas grandes, importe por\Npartes y haga un respaldo antes.
+Dialogue: 0,0:01:32.05,0:01:39.83,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:39.91,0:01:41.11,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:41.87,0:01:43.62,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:43.70,0:01:49.60,Default,,0,0,0,,{\blur1.5}Primero: Usar separador de\Nmiles y romper decimales.
+Dialogue: 0,0:01:49.68,0:01:52.94,Default,,0,0,0,,{\blur1.5}Segundo: Importar duplicados.
+Dialogue: 0,0:01:53.02,0:01:57.99,Default,,0,0,0,,{\blur1.5}Tercero: No revisar errores de vista previa.
+Dialogue: 0,0:01:58.07,0:02:06.96,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:02:07.04,0:02:14.55,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:02:15.33,0:02:17.34,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:02:17.42,0:02:20.92,Default,,0,0,0,,{\blur1.5}Primero: Probar con 10 filas.
+Dialogue: 0,0:02:20.100,0:02:23.100,Default,,0,0,0,,{\blur1.5}Segundo: Respaldar antes.
+Dialogue: 0,0:02:24.08,0:02:27.45,Default,,0,0,0,,{\blur1.5}Tercero: Importar por lotes.
+Dialogue: 0,0:02:27.53,0:02:36.44,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:02:36.52,0:02:39.03,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:02:39.81,0:02:41.33,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:02:41.41,0:02:50.35,Default,,0,0,0,,{\blur1.5}La bodega importa 250 productos, corrige\N12 filas con unidad inválida y deja el
+Dialogue: 0,0:02:50.43,0:02:52.98,Default,,0,0,0,,{\blur1.5}stock inicial auditado.
+Dialogue: 0,0:02:53.06,0:03:01.32,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:03:01.40,0:03:08.29,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:03:09.07,0:03:11.85,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Plantilla.
+Dialogue: 0,0:03:11.93,0:03:21.01,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:03:21.09,0:03:26.05,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:03:26.13,0:03:32.70,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:03:33.48,0:03:36.69,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Vista previa.
+Dialogue: 0,0:03:36.77,0:03:45.85,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:03:45.93,0:03:55.25,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:03:55.33,0:03:56.66,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:03:57.44,0:04:00.44,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Duplicados.
+Dialogue: 0,0:04:00.52,0:04:07.41,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:04:07.49,0:04:14.26,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:04:14.34,0:04:21.69,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:04:22.47,0:04:25.81,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:04:25.89,0:04:34.67,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:04:34.75,0:04:36.09,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:04:36.17,0:04:45.53,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:04:45.61,0:04:48.13,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:04:48.91,0:04:58.09,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NPlantilla; Vista previa; Duplicados.
+Dialogue: 0,0:04:58.17,0:05:07.11,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:05:07.19,0:05:14.41,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:05:15.19,0:05:16.53,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:05:16.61,0:05:25.28,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NPlantilla; Vista previa; Duplicados.
+Dialogue: 0,0:05:25.36,0:05:33.20,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:05:33.98,0:05:35.92,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:05:36.00,0:05:43.01,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Plantilla;\NVista previa; Duplicados.
+Dialogue: 0,0:05:43.09,0:05:52.63,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:05:52.71,0:05:54.15,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:05:54.93,0:05:56.93,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:05:57.01,0:06:05.61,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:06:05.69,0:06:09.31,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:06:09.39,0:06:16.37,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:06:17.15,0:06:19.20,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:06:19.28,0:06:24.53,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:06:24.61,0:06:31.87,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:06:31.95,0:06:40.99,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:06:41.07,0:06:42.41,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:06:43.19,0:06:44.53,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:06:44.61,0:06:53.21,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:06:53.29,0:07:00.70,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:07:00.78,0:07:08.08,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:07:08.86,0:07:10.90,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:07:10.98,0:07:19.27,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:07:19.35,0:07:27.63,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:07:27.71,0:07:32.77,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:07:33.55,0:07:36.03,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:07:36.11,0:07:40.01,Default,,0,0,0,,{\blur1.5}¿Qué columnas son obligatorias?
+Dialogue: 0,0:07:40.09,0:07:43.21,Default,,0,0,0,,{\blur1.5}¿Qué pasa con duplicados?
+Dialogue: 0,0:07:43.29,0:07:45.65,Default,,0,0,0,,{\blur1.5}¿Cuál es el límite?
+Dialogue: 0,0:07:45.73,0:07:55.91,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:07:56.69,0:07:58.41,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:07:58.49,0:08:07.66,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:08:07.74,0:08:10.67,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:08:10.75,0:08:14.27,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:08:15.05,0:08:17.82,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 7.
+Dialogue: 0,0:08:17.90,0:08:23.51,Default,,0,0,0,,{\blur1.5}Recuerde: Plantilla,\NVista previa, Duplicados.
+Dialogue: 0,0:08:23.59,0:08:33.30,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:08:34.08,0:08:36.64,Default,,0,0,0,,{\blur1.5}Fin del capítulo 7.
+Dialogue: 0,0:08:36.72,0:08:45.67,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Movimientos:\Nentradas, salidas y ajustes.

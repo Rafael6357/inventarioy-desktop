@@ -1,0 +1,413 @@
+1
+00:00:00,050 --> 00:00:04,172
+Capítulo 26: Reportes PDF y Excel.
+
+2
+00:00:04,252 --> 00:00:12,948
+En este capítulo vamos a profundizar
+en PDF, Excel, Cierres históricos.
+
+3
+00:00:13,028 --> 00:00:22,713
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+4
+00:00:22,793 --> 00:00:27,409
+qué datos mueve y cómo evitar errores.
+
+5
+00:00:28,189 --> 00:00:36,883
+Los botones PDF de Ventas, Cierres,
+Inventario y Movimientos generan un reporte
+
+6
+00:00:36,963 --> 00:00:40,215
+listo para imprimir o guardar.
+
+7
+00:00:40,295 --> 00:00:48,767
+El reporte respeta los filtros activos,
+así que revise fecha, tipo y búsqueda
+
+8
+00:00:48,847 --> 00:00:50,877
+antes de generarlo.
+
+9
+00:00:50,957 --> 00:00:55,652
+Use PDF para archivo y Excel para análisis.
+
+10
+00:00:55,732 --> 00:01:03,982
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+11
+00:01:04,062 --> 00:01:05,314
+continuar.
+
+12
+00:01:06,094 --> 00:01:11,694
+Los reportes no sustituyen
+el cierre: son evidencia.
+
+13
+00:01:11,774 --> 00:01:20,432
+Archive el cierre del turno, el reporte
+de ventas y el de inventario en la misma
+
+14
+00:01:20,512 --> 00:01:21,743
+carpeta.
+
+15
+00:01:21,823 --> 00:01:30,154
+Así puede reconstruir cualquier día ante
+una duda del cliente o una auditoría
+
+16
+00:01:30,234 --> 00:01:31,464
+interna.
+
+17
+00:01:31,544 --> 00:01:39,657
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+18
+00:01:39,737 --> 00:01:40,967
+continuar.
+
+19
+00:01:41,747 --> 00:01:43,545
+Errores comunes.
+
+20
+00:01:43,625 --> 00:01:47,419
+Primero: Generar PDF sin filtros.
+
+21
+00:01:47,499 --> 00:01:50,824
+Segundo: No archivar cierres.
+
+22
+00:01:50,904 --> 00:01:55,284
+Tercero: Confundir reporte con cierre.
+
+23
+00:01:55,364 --> 00:02:04,441
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+24
+00:02:04,521 --> 00:02:12,188
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+25
+00:02:12,968 --> 00:02:15,051
+Buenas prácticas.
+
+26
+00:02:15,131 --> 00:02:18,231
+Primero: Revisar filtros.
+
+27
+00:02:18,311 --> 00:02:21,793
+Segundo: Archivar por fecha.
+
+28
+00:02:21,873 --> 00:02:25,482
+Tercero: Guardar PDF y Excel.
+
+29
+00:02:25,562 --> 00:02:34,769
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+30
+00:02:34,849 --> 00:02:37,440
+corrección posterior.
+
+31
+00:02:38,220 --> 00:02:39,637
+Caso práctico.
+
+32
+00:02:39,717 --> 00:02:46,264
+Se archiva cierre, ventas e
+inventario del día en una carpeta.
+
+33
+00:02:46,344 --> 00:02:54,067
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+34
+00:02:54,147 --> 00:03:00,587
+permite explicar el resultado
+a cualquier persona del equipo.
+
+35
+00:03:01,367 --> 00:03:03,527
+Ejercicio uno: PDF.
+
+36
+00:03:03,607 --> 00:03:12,955
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+37
+00:03:13,035 --> 00:03:18,141
+el resultado en la pantalla y en el reporte.
+
+38
+00:03:18,221 --> 00:03:24,977
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+39
+00:03:25,757 --> 00:03:28,179
+Ejercicio dos: Excel.
+
+40
+00:03:28,259 --> 00:03:37,474
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+41
+00:03:37,554 --> 00:03:47,007
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+42
+00:03:47,087 --> 00:03:48,437
+lo que hizo.
+
+43
+00:03:49,217 --> 00:03:53,106
+Ejercicio tres: Cierres históricos.
+
+44
+00:03:53,186 --> 00:04:00,024
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+45
+00:04:00,104 --> 00:04:06,827
+Documente el resultado y compare
+con la teoría del capítulo.
+
+46
+00:04:06,907 --> 00:04:14,198
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+47
+00:04:14,978 --> 00:04:18,359
+Ejercicio final del capítulo.
+
+48
+00:04:18,439 --> 00:04:27,307
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+49
+00:04:27,387 --> 00:04:28,739
+aprendió.
+
+50
+00:04:28,819 --> 00:04:38,285
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+51
+00:04:38,365 --> 00:04:40,910
+al siguiente capítulo.
+
+52
+00:04:41,690 --> 00:04:50,510
+Antes de continuar, confirme que
+puede: PDF; Excel; Cierres históricos.
+
+53
+00:04:50,590 --> 00:04:59,786
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+54
+00:04:59,866 --> 00:05:07,308
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+55
+00:05:08,088 --> 00:05:09,421
+Objetivos.
+
+56
+00:05:09,501 --> 00:05:17,548
+Al terminar este capítulo usted
+podrá PDF; Excel; Cierres históricos.
+
+57
+00:05:17,628 --> 00:05:25,439
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+58
+00:05:26,219 --> 00:05:28,221
+Conceptos clave.
+
+59
+00:05:28,301 --> 00:05:34,859
+Repase estas ideas: PDF;
+Excel; Cierres históricos.
+
+60
+00:05:34,939 --> 00:05:44,749
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+61
+00:05:44,829 --> 00:05:46,311
+afecta.
+
+62
+00:05:47,091 --> 00:05:49,146
+Flujo recomendado.
+
+63
+00:05:49,226 --> 00:05:58,043
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+64
+00:05:58,123 --> 00:06:01,839
+resultado; finalmente documente.
+
+65
+00:06:01,919 --> 00:06:09,075
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+66
+00:06:09,855 --> 00:06:11,920
+Datos y auditoría.
+
+67
+00:06:11,1000 --> 00:06:17,282
+Cada operación deja
+fecha, usuario y detalle.
+
+68
+00:06:17,362 --> 00:06:24,671
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+69
+00:06:24,751 --> 00:06:33,847
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+70
+00:06:33,927 --> 00:06:35,277
+evidencia.
+
+71
+00:06:36,057 --> 00:06:37,398
+Integración.
+
+72
+00:06:37,478 --> 00:06:46,046
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+73
+00:06:46,126 --> 00:06:53,508
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+74
+00:06:53,588 --> 00:07:00,852
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+75
+00:07:01,632 --> 00:07:03,705
+Control de calidad.
+
+76
+00:07:03,785 --> 00:07:12,205
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+77
+00:07:12,285 --> 00:07:20,704
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+78
+00:07:20,784 --> 00:07:25,917
+Nunca oculte un problema
+borrando información.
+
+79
+00:07:26,697 --> 00:07:29,228
+Preguntas de repaso.
+
+80
+00:07:29,308 --> 00:07:31,578
+¿Qué reportes hay?
+
+81
+00:07:31,658 --> 00:07:33,798
+¿Respeta filtros?
+
+82
+00:07:33,878 --> 00:07:35,626
+¿Dónde guardo?
+
+83
+00:07:35,706 --> 00:07:46,072
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+84
+00:07:46,852 --> 00:07:48,598
+Práctica final.
+
+85
+00:07:48,678 --> 00:07:57,972
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+86
+00:07:58,052 --> 00:08:01,016
+resultado a un compañero.
+
+87
+00:08:01,096 --> 00:08:04,668
+Si puede enseñarlo, lo domina.
+
+88
+00:08:05,448 --> 00:08:08,395
+Resumen del capítulo 26.
+
+89
+00:08:08,475 --> 00:08:13,566
+Recuerde: PDF, Excel, Cierres históricos.
+
+90
+00:08:13,646 --> 00:08:23,531
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+91
+00:08:24,311 --> 00:08:27,323
+Fin del capítulo 26.
+
+92
+00:08:27,403 --> 00:08:36,134
+En el próximo capítulo: RRHH
+I: personal y departamentos.

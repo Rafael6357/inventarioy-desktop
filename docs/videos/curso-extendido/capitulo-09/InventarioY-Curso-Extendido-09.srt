@@ -1,0 +1,434 @@
+1
+00:00:00,050 --> 00:00:05,249
+Capítulo 9: Tránsito y
+abastecimiento interno.
+
+2
+00:00:05,329 --> 00:00:13,512
+En este capítulo vamos a profundizar
+en Lotes de tránsito, Consumo FIFO,
+
+3
+00:00:13,592 --> 00:00:15,004
+Devoluciones.
+
+4
+00:00:15,084 --> 00:00:24,070
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+5
+00:00:24,150 --> 00:00:28,431
+qué datos mueve y cómo evitar errores.
+
+6
+00:00:29,211 --> 00:00:37,317
+Tránsito muestra los lotes que salieron
+del almacén hacia producción o cocina,
+
+7
+00:00:37,397 --> 00:00:40,990
+con cantidad, consumido y restante.
+
+8
+00:00:41,070 --> 00:00:46,343
+Las ventas consumen primero
+los lotes más antiguos.
+
+9
+00:00:46,423 --> 00:00:54,739
+Así sabe exactamente qué mercancía está
+disponible para vender y cuánto queda de
+
+10
+00:00:54,819 --> 00:00:56,019
+cada envío.
+
+11
+00:00:56,078 --> 00:01:03,869
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+12
+00:01:03,949 --> 00:01:05,149
+continuar.
+
+13
+00:01:05,909 --> 00:01:13,817
+Cuando un producto se devuelve con
+reposición, no vuelve al almacén: entra de
+
+14
+00:01:13,897 --> 00:01:20,249
+nuevo a tránsito, porque la venta
+ya había consumido tránsito.
+
+15
+00:01:20,329 --> 00:01:22,220
+La merma no repone.
+
+16
+00:01:22,300 --> 00:01:29,585
+Revise Tránsito antes de vender para
+detectar faltantes y planificar el
+
+17
+00:01:29,665 --> 00:01:31,245
+siguiente envío.
+
+18
+00:01:31,325 --> 00:01:39,026
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+19
+00:01:39,106 --> 00:01:40,306
+continuar.
+
+20
+00:01:41,051 --> 00:01:42,817
+Errores comunes.
+
+21
+00:01:42,897 --> 00:01:47,433
+Primero: Vender sin tránsito suficiente.
+
+22
+00:01:47,513 --> 00:01:52,971
+Segundo: Devolver al
+almacén en vez de tránsito.
+
+23
+00:01:53,051 --> 00:01:56,779
+Tercero: No revisar lotes viejos.
+
+24
+00:01:56,859 --> 00:02:05,780
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+25
+00:02:05,860 --> 00:02:13,396
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+26
+00:02:14,176 --> 00:02:16,100
+Buenas prácticas.
+
+27
+00:02:16,180 --> 00:02:21,405
+Primero: Revisar tránsito
+antes del servicio.
+
+28
+00:02:21,485 --> 00:02:24,116
+Segundo: Consumir FIFO.
+
+29
+00:02:24,196 --> 00:02:28,832
+Tercero: Reponer tránsito desde almacén.
+
+30
+00:02:28,912 --> 00:02:37,437
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+31
+00:02:37,517 --> 00:02:39,913
+corrección posterior.
+
+32
+00:02:40,693 --> 00:02:42,111
+Caso práctico.
+
+33
+00:02:42,191 --> 00:02:50,138
+Cocina recibe un lote, se consumen
+primero los más antiguos y la devolución
+
+34
+00:02:50,218 --> 00:02:52,064
+vuelve a tránsito.
+
+35
+00:02:52,144 --> 00:02:59,876
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+36
+00:02:59,956 --> 00:03:06,404
+permite explicar el resultado
+a cualquier persona del equipo.
+
+37
+00:03:07,184 --> 00:03:10,861
+Ejercicio uno: Lotes de tránsito.
+
+38
+00:03:10,941 --> 00:03:19,970
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+39
+00:03:20,050 --> 00:03:24,979
+el resultado en la pantalla y en el reporte.
+
+40
+00:03:25,059 --> 00:03:31,583
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+41
+00:03:32,363 --> 00:03:35,656
+Ejercicio dos: Consumo FIFO.
+
+42
+00:03:35,736 --> 00:03:45,052
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+43
+00:03:45,132 --> 00:03:54,689
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+44
+00:03:54,769 --> 00:03:56,135
+lo que hizo.
+
+45
+00:03:56,915 --> 00:04:00,156
+Ejercicio tres: Devoluciones.
+
+46
+00:04:00,236 --> 00:04:07,141
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+47
+00:04:07,221 --> 00:04:14,011
+Documente el resultado y compare
+con la teoría del capítulo.
+
+48
+00:04:14,091 --> 00:04:21,455
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+49
+00:04:22,235 --> 00:04:25,564
+Ejercicio final del capítulo.
+
+50
+00:04:25,644 --> 00:04:34,381
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+51
+00:04:34,461 --> 00:04:35,792
+aprendió.
+
+52
+00:04:35,872 --> 00:04:45,196
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+53
+00:04:45,276 --> 00:04:47,783
+al siguiente capítulo.
+
+54
+00:04:48,563 --> 00:04:57,374
+Antes de continuar, confirme que
+puede: Lotes de tránsito; Consumo FIFO;
+
+55
+00:04:57,454 --> 00:04:58,980
+Devoluciones.
+
+56
+00:04:59,060 --> 00:05:08,118
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+57
+00:05:08,198 --> 00:05:15,528
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+58
+00:05:16,308 --> 00:05:17,630
+Objetivos.
+
+59
+00:05:17,710 --> 00:05:25,809
+Al terminar este capítulo usted podrá
+Lotes de tránsito; Consumo FIFO;
+
+60
+00:05:25,889 --> 00:05:27,328
+Devoluciones.
+
+61
+00:05:27,408 --> 00:05:35,157
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+62
+00:05:35,937 --> 00:05:37,827
+Conceptos clave.
+
+63
+00:05:37,907 --> 00:05:45,956
+Repase estas ideas: Lotes de
+tránsito; Consumo FIFO; Devoluciones.
+
+64
+00:05:46,036 --> 00:05:55,317
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+65
+00:05:55,397 --> 00:05:56,795
+afecta.
+
+66
+00:05:57,575 --> 00:05:59,644
+Flujo recomendado.
+
+67
+00:05:59,724 --> 00:06:08,602
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+68
+00:06:08,682 --> 00:06:12,424
+resultado; finalmente documente.
+
+69
+00:06:12,504 --> 00:06:19,710
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+70
+00:06:20,490 --> 00:06:22,552
+Datos y auditoría.
+
+71
+00:06:22,632 --> 00:06:27,907
+Cada operación deja
+fecha, usuario y detalle.
+
+72
+00:06:27,987 --> 00:06:35,285
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+73
+00:06:35,365 --> 00:06:44,449
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+74
+00:06:44,529 --> 00:06:45,877
+evidencia.
+
+75
+00:06:46,657 --> 00:06:48,000
+Integración.
+
+76
+00:06:48,080 --> 00:06:56,660
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+77
+00:06:56,740 --> 00:07:04,133
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+78
+00:07:04,213 --> 00:07:11,487
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+79
+00:07:12,267 --> 00:07:14,335
+Control de calidad.
+
+80
+00:07:14,415 --> 00:07:22,814
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+81
+00:07:22,894 --> 00:07:31,293
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+82
+00:07:31,373 --> 00:07:36,493
+Nunca oculte un problema
+borrando información.
+
+83
+00:07:37,273 --> 00:07:39,705
+Preguntas de repaso.
+
+84
+00:07:39,785 --> 00:07:41,713
+¿Qué es un lote?
+
+85
+00:07:41,793 --> 00:07:45,480
+¿Por qué no vuelve al almacén?
+
+86
+00:07:45,560 --> 00:07:48,996
+¿Qué pasa si falta tránsito?
+
+87
+00:07:49,076 --> 00:07:59,040
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+88
+00:07:59,820 --> 00:08:01,573
+Práctica final.
+
+89
+00:08:01,653 --> 00:08:10,984
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+90
+00:08:11,064 --> 00:08:14,039
+resultado a un compañero.
+
+91
+00:08:14,119 --> 00:08:17,706
+Si puede enseñarlo, lo domina.
+
+92
+00:08:18,486 --> 00:08:21,210
+Resumen del capítulo 9.
+
+93
+00:08:21,290 --> 00:08:28,039
+Recuerde: Lotes de tránsito,
+Consumo FIFO, Devoluciones.
+
+94
+00:08:28,119 --> 00:08:37,672
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+95
+00:08:38,452 --> 00:08:40,788
+Fin del capítulo 9.
+
+96
+00:08:40,868 --> 00:08:48,418
+En el próximo capítulo: Recetas:
+costo, porciones y consumo.

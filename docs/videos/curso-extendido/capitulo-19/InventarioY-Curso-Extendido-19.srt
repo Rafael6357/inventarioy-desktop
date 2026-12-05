@@ -1,0 +1,414 @@
+1
+00:00:00,050 --> 00:00:04,505
+Capítulo 19: Listas de precios por rol.
+
+2
+00:00:04,585 --> 00:00:12,644
+En este capítulo vamos a profundizar
+en Listas, Roles, Predeterminada.
+
+3
+00:00:12,724 --> 00:00:21,830
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+4
+00:00:21,910 --> 00:00:26,248
+qué datos mueve y cómo evitar errores.
+
+5
+00:00:27,028 --> 00:00:35,295
+Cree listas como Minorista y Mayorista,
+marque una predeterminada y asigne qué
+
+6
+00:00:35,375 --> 00:00:37,435
+roles usan cada una.
+
+7
+00:00:37,515 --> 00:00:44,284
+En Ventas se aplica automáticamente
+la lista del rol verificado.
+
+8
+00:00:44,364 --> 00:00:51,454
+Si un producto no tiene precio en
+esa lista, se usa su precio base.
+
+9
+00:00:51,534 --> 00:00:59,479
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+10
+00:00:59,559 --> 00:01:00,763
+continuar.
+
+11
+00:01:01,543 --> 00:01:05,944
+En el producto configure
+el precio por lista.
+
+12
+00:01:06,024 --> 00:01:13,612
+Revise que cada rol tenga una lista
+coherente y que la predeterminada cubra a
+
+13
+00:01:13,692 --> 00:01:16,102
+los roles sin asignación.
+
+14
+00:01:16,182 --> 00:01:23,869
+La venta guarda el nombre de la lista
+usada para conservar el histórico aunque
+
+15
+00:01:23,949 --> 00:01:25,860
+los precios cambien.
+
+16
+00:01:25,940 --> 00:01:33,329
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+17
+00:01:33,409 --> 00:01:34,609
+continuar.
+
+18
+00:01:35,304 --> 00:01:37,039
+Errores comunes.
+
+19
+00:01:37,119 --> 00:01:41,690
+Primero: Asignar dos listas al mismo rol.
+
+20
+00:01:41,770 --> 00:01:45,660
+Segundo: Olvidar la predeterminada.
+
+21
+00:01:45,740 --> 00:01:49,177
+Tercero: No actualizar precios.
+
+22
+00:01:49,257 --> 00:01:58,025
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+23
+00:01:58,105 --> 00:02:05,513
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+24
+00:02:06,293 --> 00:02:08,279
+Buenas prácticas.
+
+25
+00:02:08,359 --> 00:02:11,682
+Primero: Revisar asignación.
+
+26
+00:02:11,762 --> 00:02:15,571
+Segundo: Definir predeterminada.
+
+27
+00:02:15,651 --> 00:02:19,096
+Tercero: Probar con cada rol.
+
+28
+00:02:19,176 --> 00:02:27,968
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+29
+00:02:28,048 --> 00:02:30,521
+corrección posterior.
+
+30
+00:02:31,301 --> 00:02:32,670
+Caso práctico.
+
+31
+00:02:32,750 --> 00:02:40,850
+Mayorista y minorista se asignan a
+supervisor y dependiente; cada POS aplica su
+
+32
+00:02:40,930 --> 00:02:42,130
+precio.
+
+33
+00:02:42,172 --> 00:02:49,651
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+34
+00:02:49,731 --> 00:02:55,967
+permite explicar el resultado
+a cualquier persona del equipo.
+
+35
+00:02:56,747 --> 00:02:59,200
+Ejercicio uno: Listas.
+
+36
+00:02:59,280 --> 00:03:08,413
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+37
+00:03:08,493 --> 00:03:13,479
+el resultado en la pantalla y en el reporte.
+
+38
+00:03:13,559 --> 00:03:20,159
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+39
+00:03:20,939 --> 00:03:23,398
+Ejercicio dos: Roles.
+
+40
+00:03:23,478 --> 00:03:32,830
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+41
+00:03:32,910 --> 00:03:42,505
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+42
+00:03:42,585 --> 00:03:43,956
+lo que hizo.
+
+43
+00:03:44,736 --> 00:03:48,180
+Ejercicio tres: Predeterminada.
+
+44
+00:03:48,260 --> 00:03:55,113
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+45
+00:03:55,193 --> 00:04:01,934
+Documente el resultado y compare
+con la teoría del capítulo.
+
+46
+00:04:02,014 --> 00:04:09,322
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+47
+00:04:10,102 --> 00:04:13,470
+Ejercicio final del capítulo.
+
+48
+00:04:13,550 --> 00:04:22,387
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+49
+00:04:22,467 --> 00:04:23,814
+aprendió.
+
+50
+00:04:23,894 --> 00:04:33,325
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+51
+00:04:33,405 --> 00:04:35,941
+al siguiente capítulo.
+
+52
+00:04:36,721 --> 00:04:45,104
+Antes de continuar, confirme que
+puede: Listas; Roles; Predeterminada.
+
+53
+00:04:45,184 --> 00:04:54,051
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+54
+00:04:54,131 --> 00:05:01,305
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+55
+00:05:02,085 --> 00:05:03,422
+Objetivos.
+
+56
+00:05:03,502 --> 00:05:11,448
+Al terminar este capítulo usted
+podrá Listas; Roles; Predeterminada.
+
+57
+00:05:11,528 --> 00:05:19,356
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+58
+00:05:20,136 --> 00:05:22,108
+Conceptos clave.
+
+59
+00:05:22,188 --> 00:05:28,521
+Repase estas ideas: Listas;
+Roles; Predeterminada.
+
+60
+00:05:28,601 --> 00:05:38,270
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+61
+00:05:38,350 --> 00:05:39,809
+afecta.
+
+62
+00:05:40,589 --> 00:05:42,633
+Flujo recomendado.
+
+63
+00:05:42,713 --> 00:05:51,483
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+64
+00:05:51,563 --> 00:05:55,259
+resultado; finalmente documente.
+
+65
+00:05:55,339 --> 00:06:02,457
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+66
+00:06:03,237 --> 00:06:05,308
+Datos y auditoría.
+
+67
+00:06:05,388 --> 00:06:10,685
+Cada operación deja
+fecha, usuario y detalle.
+
+68
+00:06:10,765 --> 00:06:18,094
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+69
+00:06:18,174 --> 00:06:27,295
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+70
+00:06:27,375 --> 00:06:28,729
+evidencia.
+
+71
+00:06:29,509 --> 00:06:30,840
+Integración.
+
+72
+00:06:30,920 --> 00:06:39,427
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+73
+00:06:39,507 --> 00:06:46,837
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+74
+00:06:46,917 --> 00:06:54,130
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+75
+00:06:54,910 --> 00:06:56,954
+Control de calidad.
+
+76
+00:06:57,034 --> 00:07:05,335
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+77
+00:07:05,415 --> 00:07:13,717
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+78
+00:07:13,797 --> 00:07:18,858
+Nunca oculte un problema
+borrando información.
+
+79
+00:07:19,638 --> 00:07:22,065
+Preguntas de repaso.
+
+80
+00:07:22,145 --> 00:07:25,325
+¿Qué pasa si no hay lista?
+
+81
+00:07:25,405 --> 00:07:27,958
+¿Cómo cambio precios?
+
+82
+00:07:28,038 --> 00:07:30,841
+¿Se guarda en la venta?
+
+83
+00:07:30,921 --> 00:07:40,871
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+84
+00:07:41,651 --> 00:07:43,391
+Práctica final.
+
+85
+00:07:43,471 --> 00:07:52,734
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+86
+00:07:52,814 --> 00:07:55,768
+resultado a un compañero.
+
+87
+00:07:55,848 --> 00:07:59,409
+Si puede enseñarlo, lo domina.
+
+88
+00:08:00,189 --> 00:08:03,069
+Resumen del capítulo 19.
+
+89
+00:08:03,149 --> 00:08:08,004
+Recuerde: Listas, Roles, Predeterminada.
+
+90
+00:08:08,084 --> 00:08:17,749
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+91
+00:08:18,529 --> 00:08:21,062
+Fin del capítulo 19.
+
+92
+00:08:21,142 --> 00:08:28,901
+En el próximo capítulo: Cobro
+en USD y precio de referencia.

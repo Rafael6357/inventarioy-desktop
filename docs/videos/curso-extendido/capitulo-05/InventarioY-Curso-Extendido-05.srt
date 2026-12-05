@@ -1,0 +1,439 @@
+1
+00:00:00,050 --> 00:00:05,142
+Capítulo 5: Almacén: control del stock real.
+
+2
+00:00:05,222 --> 00:00:13,488
+En este capítulo vamos a profundizar
+en Disponible y tránsito, Alertas,
+
+3
+00:00:13,568 --> 00:00:14,899
+Parámetros.
+
+4
+00:00:14,979 --> 00:00:24,185
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+5
+00:00:24,265 --> 00:00:28,652
+qué datos mueve y cómo evitar errores.
+
+6
+00:00:29,432 --> 00:00:36,301
+El Almacén muestra el disponible
+y el tránsito de cada producto.
+
+7
+00:00:36,381 --> 00:00:44,880
+El disponible es lo que nunca salió del
+almacén; el tránsito es lo que ya salió
+
+8
+00:00:44,960 --> 00:00:46,291
+a producción.
+
+9
+00:00:46,371 --> 00:00:54,870
+Revise las alertas de stock bajo, use
+los filtros por categoría, estado y tipo,
+
+10
+00:00:54,950 --> 00:00:58,236
+y ordene por cualquier columna.
+
+11
+00:00:58,316 --> 00:01:06,380
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+12
+00:01:06,460 --> 00:01:07,683
+continuar.
+
+13
+00:01:08,463 --> 00:01:16,482
+Cada producto guarda costo, precio base,
+precio por lista, precio USD, ROP y
+
+14
+00:01:16,562 --> 00:01:17,762
+EOQ.
+
+15
+00:01:17,841 --> 00:01:24,687
+El ROP avisa cuándo reponer; el
+EOQ ayuda a planificar la compra.
+
+16
+00:01:24,767 --> 00:01:33,106
+Mantenga el costo actualizado porque las
+recetas, la ganancia y los reportes lo
+
+17
+00:01:33,186 --> 00:01:34,386
+usan.
+
+18
+00:01:34,465 --> 00:01:42,483
+Exporte a Excel o PDF cuando necesite
+revisar el inventario fuera de la app.
+
+19
+00:01:42,563 --> 00:01:50,476
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+20
+00:01:50,556 --> 00:01:51,756
+continuar.
+
+21
+00:01:52,535 --> 00:01:54,251
+Errores comunes.
+
+22
+00:01:54,331 --> 00:01:59,979
+Primero: Mirar solo el
+disponible y no el tránsito.
+
+23
+00:02:00,059 --> 00:02:04,359
+Segundo: Ignorar alertas de stock bajo.
+
+24
+00:02:04,439 --> 00:02:07,953
+Tercero: No actualizar el costo.
+
+25
+00:02:08,033 --> 00:02:16,713
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+26
+00:02:16,793 --> 00:02:24,125
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+27
+00:02:24,905 --> 00:02:26,858
+Buenas prácticas.
+
+28
+00:02:26,938 --> 00:02:31,760
+Primero: Revisar alertas al abrir el día.
+
+29
+00:02:31,840 --> 00:02:35,825
+Segundo: Ajustar ROP según ventas.
+
+30
+00:02:35,905 --> 00:02:41,923
+Tercero: Exportar inventario
+para revisión semanal.
+
+31
+00:02:42,003 --> 00:02:50,651
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+32
+00:02:50,731 --> 00:02:53,162
+corrección posterior.
+
+33
+00:02:53,942 --> 00:02:55,387
+Caso práctico.
+
+34
+00:02:55,467 --> 00:03:03,882
+El almacén detecta aceite bajo, revisa
+tránsito y programa una compra antes de
+
+35
+00:03:03,962 --> 00:03:06,278
+quedarse sin producto.
+
+36
+00:03:06,358 --> 00:03:14,228
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+37
+00:03:14,308 --> 00:03:20,872
+permite explicar el resultado
+a cualquier persona del equipo.
+
+38
+00:03:21,652 --> 00:03:25,898
+Ejercicio uno: Disponible y tránsito.
+
+39
+00:03:25,978 --> 00:03:35,251
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+40
+00:03:35,331 --> 00:03:40,395
+el resultado en la pantalla y en el reporte.
+
+41
+00:03:40,475 --> 00:03:47,177
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+42
+00:03:47,957 --> 00:03:50,646
+Ejercicio dos: Alertas.
+
+43
+00:03:50,726 --> 00:04:00,037
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+44
+00:04:00,117 --> 00:04:09,669
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+45
+00:04:09,749 --> 00:04:11,113
+lo que hizo.
+
+46
+00:04:11,893 --> 00:04:14,903
+Ejercicio tres: Parámetros.
+
+47
+00:04:14,983 --> 00:04:21,884
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+48
+00:04:21,964 --> 00:04:28,751
+Documente el resultado y compare
+con la teoría del capítulo.
+
+49
+00:04:28,831 --> 00:04:36,189
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+50
+00:04:36,969 --> 00:04:40,319
+Ejercicio final del capítulo.
+
+51
+00:04:40,399 --> 00:04:49,188
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+52
+00:04:49,268 --> 00:04:50,607
+aprendió.
+
+53
+00:04:50,687 --> 00:05:00,067
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+54
+00:05:00,147 --> 00:05:02,669
+al siguiente capítulo.
+
+55
+00:05:03,449 --> 00:05:12,065
+Antes de continuar, confirme que
+puede: Disponible y tránsito; Alertas;
+
+56
+00:05:12,145 --> 00:05:13,535
+Parámetros.
+
+57
+00:05:13,615 --> 00:05:22,599
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+58
+00:05:22,679 --> 00:05:29,949
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+59
+00:05:30,729 --> 00:05:32,032
+Objetivos.
+
+60
+00:05:32,112 --> 00:05:39,985
+Al terminar este capítulo usted
+podrá Disponible y tránsito; Alertas;
+
+61
+00:05:40,065 --> 00:05:41,368
+Parámetros.
+
+62
+00:05:41,448 --> 00:05:49,090
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+63
+00:05:49,870 --> 00:05:51,794
+Conceptos clave.
+
+64
+00:05:51,874 --> 00:05:59,684
+Repase estas ideas: Disponible
+y tránsito; Alertas; Parámetros.
+
+65
+00:05:59,764 --> 00:06:09,202
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+66
+00:06:09,282 --> 00:06:10,705
+afecta.
+
+67
+00:06:11,485 --> 00:06:13,548
+Flujo recomendado.
+
+68
+00:06:13,628 --> 00:06:22,478
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+69
+00:06:22,558 --> 00:06:26,288
+resultado; finalmente documente.
+
+70
+00:06:26,368 --> 00:06:33,550
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+71
+00:06:34,330 --> 00:06:36,399
+Datos y auditoría.
+
+72
+00:06:36,479 --> 00:06:41,772
+Cada operación deja
+fecha, usuario y detalle.
+
+73
+00:06:41,852 --> 00:06:49,174
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+74
+00:06:49,254 --> 00:06:58,366
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+75
+00:06:58,446 --> 00:06:59,799
+evidencia.
+
+76
+00:07:00,579 --> 00:07:01,934
+Integración.
+
+77
+00:07:02,014 --> 00:07:10,662
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+78
+00:07:10,742 --> 00:07:18,194
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+79
+00:07:18,274 --> 00:07:25,606
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+80
+00:07:26,386 --> 00:07:28,445
+Control de calidad.
+
+81
+00:07:28,525 --> 00:07:36,888
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+82
+00:07:36,968 --> 00:07:45,330
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+83
+00:07:45,410 --> 00:07:50,508
+Nunca oculte un problema
+borrando información.
+
+84
+00:07:51,288 --> 00:07:53,718
+Preguntas de repaso.
+
+85
+00:07:53,798 --> 00:07:59,739
+¿Qué diferencia hay entre
+disponible y tránsito?
+
+86
+00:07:59,819 --> 00:08:01,245
+¿Qué es ROP?
+
+87
+00:08:01,325 --> 00:08:04,632
+¿Cuándo baja el disponible?
+
+88
+00:08:04,712 --> 00:08:14,669
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+89
+00:08:15,449 --> 00:08:17,200
+Práctica final.
+
+90
+00:08:17,280 --> 00:08:26,598
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+91
+00:08:26,678 --> 00:08:29,650
+resultado a un compañero.
+
+92
+00:08:29,730 --> 00:08:33,311
+Si puede enseñarlo, lo domina.
+
+93
+00:08:34,091 --> 00:08:36,882
+Resumen del capítulo 5.
+
+94
+00:08:36,962 --> 00:08:43,498
+Recuerde: Disponible y
+tránsito, Alertas, Parámetros.
+
+95
+00:08:43,578 --> 00:08:53,359
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+96
+00:08:54,139 --> 00:08:56,624
+Fin del capítulo 5.
+
+97
+00:08:56,704 --> 00:09:05,266
+En el próximo capítulo: Inventario:
+productos y materias primas.

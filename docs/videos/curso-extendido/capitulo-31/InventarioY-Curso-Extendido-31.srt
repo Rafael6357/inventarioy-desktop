@@ -1,0 +1,410 @@
+1
+00:00:00,050 --> 00:00:04,928
+Capítulo 31: Cajas, multi-caja y tablets.
+
+2
+00:00:05,008 --> 00:00:13,634
+En este capítulo vamos a profundizar
+en Cajas, Red local, Stock atómico.
+
+3
+00:00:13,714 --> 00:00:23,186
+No veremos solo dónde están los botones:
+entenderemos cuándo usar cada función,
+
+4
+00:00:23,266 --> 00:00:27,781
+qué datos mueve y cómo evitar errores.
+
+5
+00:00:28,561 --> 00:00:34,234
+Registre cada caja o punto
+de cobro en Configuración.
+
+6
+00:00:34,314 --> 00:00:42,808
+Cada dispositivo elige su caja al conectar
+y las ventas quedan etiquetadas para
+
+7
+00:00:42,888 --> 00:00:44,219
+los reportes.
+
+8
+00:00:44,299 --> 00:00:52,143
+Una caja no es un almacén: todas
+comparten el mismo inventario y el mismo
+
+9
+00:00:52,223 --> 00:00:53,445
+tránsito.
+
+10
+00:00:53,525 --> 00:01:01,586
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+11
+00:01:01,666 --> 00:01:02,888
+continuar.
+
+12
+00:01:03,668 --> 00:01:11,472
+Las tablets y PC de la misma red
+abren la app desde la PC principal.
+
+13
+00:01:11,552 --> 00:01:20,400
+El servidor valida el stock de forma
+atómica: si dos cajas intentan vender la
+
+14
+00:01:20,480 --> 00:01:24,226
+última unidad, solo una lo logra.
+
+15
+00:01:24,306 --> 00:01:32,343
+La PC principal debe estar encendida;
+sin ella, las demás no conectan.
+
+16
+00:01:32,423 --> 00:01:41,039
+Tómese el tiempo de revisar cada campo
+y de comprobar el resultado antes de
+
+17
+00:01:41,119 --> 00:01:42,430
+continuar.
+
+18
+00:01:43,210 --> 00:01:45,039
+Errores comunes.
+
+19
+00:01:45,119 --> 00:01:49,213
+Primero: Dos cajas sin identificar.
+
+20
+00:01:49,293 --> 00:01:51,837
+Segundo: Red distinta.
+
+21
+00:01:51,917 --> 00:01:54,223
+Tercero: PC apagada.
+
+22
+00:01:54,303 --> 00:02:03,527
+Cualquiera de estos errores afecta el
+inventario, el dinero o la trazabilidad.
+
+23
+00:02:03,607 --> 00:02:11,399
+Revise siempre dos veces antes de
+confirmar una operación crítica.
+
+24
+00:02:12,179 --> 00:02:14,248
+Buenas prácticas.
+
+25
+00:02:14,328 --> 00:02:18,040
+Primero: Caja por dispositivo.
+
+26
+00:02:18,120 --> 00:02:20,441
+Segundo: Misma red.
+
+27
+00:02:20,521 --> 00:02:22,969
+Tercero: Revisar IP.
+
+28
+00:02:23,049 --> 00:02:32,197
+Aplique estas rutinas en cada turno:
+la constancia vale más que cualquier
+
+29
+00:02:32,277 --> 00:02:34,851
+corrección posterior.
+
+30
+00:02:35,631 --> 00:02:37,150
+Caso práctico.
+
+31
+00:02:37,230 --> 00:02:43,1000
+Dos cajas venden a la vez y
+solo una logra la última unidad.
+
+32
+00:02:44,080 --> 00:02:52,334
+Observe cómo la decisión correcta deja
+evidencia, protege el inventario y
+
+33
+00:02:52,414 --> 00:02:59,299
+permite explicar el resultado
+a cualquier persona del equipo.
+
+34
+00:03:00,079 --> 00:03:02,438
+Ejercicio uno: Cajas.
+
+35
+00:03:02,518 --> 00:03:11,733
+Abra el módulo correspondiente, realice
+la tarea con datos de prueba y verifique
+
+36
+00:03:11,813 --> 00:03:16,845
+el resultado en la pantalla y en el reporte.
+
+37
+00:03:16,925 --> 00:03:23,584
+Si algo no coincide, no continúe:
+revise el paso anterior.
+
+38
+00:03:24,364 --> 00:03:27,298
+Ejercicio dos: Red local.
+
+39
+00:03:27,378 --> 00:03:36,704
+Repita la tarea cambiando un dato: una
+unidad, una fecha, un rol o una moneda.
+
+40
+00:03:36,784 --> 00:03:46,352
+Compruebe que el sistema valida el cambio
+y que el historial refleja exactamente
+
+41
+00:03:46,432 --> 00:03:47,799
+lo que hizo.
+
+42
+00:03:48,579 --> 00:03:51,910
+Ejercicio tres: Stock atómico.
+
+43
+00:03:51,990 --> 00:03:58,847
+Practique el flujo completo
+desde el inicio hasta el reporte.
+
+44
+00:03:58,927 --> 00:04:05,669
+Documente el resultado y compare
+con la teoría del capítulo.
+
+45
+00:04:05,749 --> 00:04:13,061
+Esta repetición es lo que convierte
+el conocimiento en habilidad.
+
+46
+00:04:13,841 --> 00:04:17,219
+Ejercicio final del capítulo.
+
+47
+00:04:17,299 --> 00:04:26,164
+Repita el flujo con un caso distinto,
+verifique los totales y documente qué
+
+48
+00:04:26,244 --> 00:04:27,595
+aprendió.
+
+49
+00:04:27,675 --> 00:04:37,137
+Si puede explicar cada paso a un compañero,
+ya domina esta función y puede pasar
+
+50
+00:04:37,217 --> 00:04:39,760
+al siguiente capítulo.
+
+51
+00:04:40,540 --> 00:04:49,292
+Antes de continuar, confirme que
+puede: Cajas; Red local; Stock atómico.
+
+52
+00:04:49,372 --> 00:04:58,369
+Si alguna tarea no le sale sin ayuda,
+repita el capítulo y los ejercicios.
+
+53
+00:04:58,449 --> 00:05:05,729
+No avance con dudas: cada
+capítulo es la base del siguiente.
+
+54
+00:05:06,509 --> 00:05:07,877
+Objetivos.
+
+55
+00:05:07,957 --> 00:05:16,329
+Al terminar este capítulo usted podrá
+Cajas; Red local; Stock atómico.
+
+56
+00:05:16,409 --> 00:05:24,418
+Tome nota de cada objetivo y
+compruébelo al final con el checklist.
+
+57
+00:05:25,198 --> 00:05:27,165
+Conceptos clave.
+
+58
+00:05:27,245 --> 00:05:33,819
+Repase estas ideas: Cajas;
+Red local; Stock atómico.
+
+59
+00:05:33,899 --> 00:05:43,545
+No memorice botones: entienda qué dato
+entra, qué se guarda y qué reporte se
+
+60
+00:05:43,625 --> 00:05:45,080
+afecta.
+
+61
+00:05:45,860 --> 00:05:47,920
+Flujo recomendado.
+
+62
+00:05:47,1000 --> 00:05:56,835
+Primero prepare los datos; después
+ejecute la operación; luego verifique el
+
+63
+00:05:56,915 --> 00:06:00,639
+resultado; finalmente documente.
+
+64
+00:06:00,719 --> 00:06:07,891
+Este orden evita duplicados,
+faltantes y ventas mal cobradas.
+
+65
+00:06:08,671 --> 00:06:10,752
+Datos y auditoría.
+
+66
+00:06:10,832 --> 00:06:16,156
+Cada operación deja
+fecha, usuario y detalle.
+
+67
+00:06:16,236 --> 00:06:23,602
+Por eso es importante usar el
+rol correcto y no compartir PIN.
+
+68
+00:06:23,682 --> 00:06:32,849
+Si algo sale mal, el historial permite
+reconstruir lo ocurrido y corregir con
+
+69
+00:06:32,929 --> 00:06:34,290
+evidencia.
+
+70
+00:06:35,070 --> 00:06:36,431
+Integración.
+
+71
+00:06:36,511 --> 00:06:45,195
+Este módulo se relaciona con almacén,
+ventas, caja, reportes y auditoría.
+
+72
+00:06:45,275 --> 00:06:52,759
+Un dato mal puesto aquí aparece
+como diferencia en otro módulo.
+
+73
+00:06:52,839 --> 00:07:00,202
+Revise siempre el efecto completo,
+no solo la pantalla actual.
+
+74
+00:07:00,982 --> 00:07:03,033
+Control de calidad.
+
+75
+00:07:03,113 --> 00:07:11,443
+Antes de cerrar el día revise totales,
+movimientos, devoluciones y alertas.
+
+76
+00:07:11,523 --> 00:07:19,853
+Si encuentra una diferencia, investigue
+el origen y registre la corrección.
+
+77
+00:07:19,933 --> 00:07:25,011
+Nunca oculte un problema
+borrando información.
+
+78
+00:07:25,791 --> 00:07:28,421
+Preguntas de repaso.
+
+79
+00:07:28,501 --> 00:07:31,267
+¿Cómo conecto tablet?
+
+80
+00:07:31,347 --> 00:07:33,570
+¿Qué pasa sin PC?
+
+81
+00:07:33,650 --> 00:07:36,009
+¿Cómo asigno caja?
+
+82
+00:07:36,089 --> 00:07:46,850
+Responda cada una en voz alta; si duda,
+vuelva al ejemplo y repita el ejercicio.
+
+83
+00:07:47,630 --> 00:07:49,352
+Práctica final.
+
+84
+00:07:49,432 --> 00:07:58,605
+Repita el flujo completo con datos
+distintos, revise el reporte y explique el
+
+85
+00:07:58,685 --> 00:08:01,609
+resultado a un compañero.
+
+86
+00:08:01,689 --> 00:08:05,214
+Si puede enseñarlo, lo domina.
+
+87
+00:08:05,994 --> 00:08:08,876
+Resumen del capítulo 31.
+
+88
+00:08:08,956 --> 00:08:14,059
+Recuerde: Cajas, Red local, Stock atómico.
+
+89
+00:08:14,139 --> 00:08:23,810
+Aplique estos pasos en su negocio, revise
+los reportes y conserve la evidencia.
+
+90
+00:08:24,590 --> 00:08:27,212
+Fin del capítulo 31.
+
+91
+00:08:27,292 --> 00:08:35,995
+En el próximo capítulo: Roles,
+PIN, auditoría y cierre del curso.
